@@ -22,11 +22,23 @@ versions:
   - rus
   cause:
     code: P000001804_
+- date: 2001-11-22
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: P010001503_
 version_date:
-  kaz: 2000-12-04
-  rus: 2000-12-04
+  kaz: 2001-11-22
+  rus: 2001-11-22
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/6323/kaz/04.12.2000
-  rus: https://zan.gov.kz/client/#!/doc/6323/rus/04.12.2000
+  kaz: https://zan.gov.kz/client/#!/doc/6323/kaz/22.11.2001
+  rus: https://zan.gov.kz/client/#!/doc/6323/rus/22.11.2001
 caused_by:
-  code: P000001804_
+  code: '10457'
+  key: P010001503_
+  requisite: Постановление Правительства Республики Казахстан от 22 ноября 2001 года N 1503
+  title:
+    rus: О внесении изменения в постановление Правительства Республики Казахстан от 3 июля 2000 года N 1006
+    kaz: Қазақстан Республикасы Yкiметiнiң 2000 жылғы 3 шiлдедегі N 1006 қаулысына өзгерiстер енгізу туралы
+  link: https://zan.gov.kz/client/#!/doc/10457/rus
