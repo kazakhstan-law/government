@@ -17,9 +17,23 @@ versions:
   languages:
   - kaz
   - rus
+- date: 2003-08-25
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: P030000868_
 version_date:
-  kaz: 2003-03-31
-  rus: 2003-03-31
+  kaz: 2003-08-25
+  rus: 2003-08-25
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/14930/kaz/31.03.2003
-  rus: https://zan.gov.kz/client/#!/doc/14930/rus/31.03.2003
+  kaz: https://zan.gov.kz/client/#!/doc/14930/kaz/25.08.2003
+  rus: https://zan.gov.kz/client/#!/doc/14930/rus/25.08.2003
+caused_by:
+  code: '16710'
+  key: P030000868_
+  requisite: Постановление Правительства Республики Казахстан от 26 августа 2003 года N 868. Утратило силу - постановлением Правительства РК от 30 апреля 2004 г. N 495 (P040495)
+  title:
+    rus: О внесении изменений и дополнений в постановление Правительства Республики Казахстан от 1 апреля 2003 года N 314
+    kaz: Қазақстан Республикасы Үкiметiнiң 2003 жылғы 1 сәуiрдегi N 314 қаулысына өзгерiстер мен толықтырулар енгiзу туралы
+  link: https://zan.gov.kz/client/#!/doc/16710/rus
