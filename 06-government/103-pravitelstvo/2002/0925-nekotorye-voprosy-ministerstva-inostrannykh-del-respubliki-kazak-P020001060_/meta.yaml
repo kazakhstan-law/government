@@ -23,3 +23,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/13239/kaz/25.09.2002
   rus: https://zan.gov.kz/client/#!/doc/13239/rus/25.09.2002
+repealed_on: 2004-10-28
+repealed_by:
+  code: '21701'
+  key: P040001118_
+  requisite: Постановление Правительства Республики Казахстан от 28 октября 2004 года № 1118
+  title:
+    rus: Вопросы Министерства иностранных дел Республики Казахстан
+    kaz: Қазақстан Республикасы Сыртқы iстер министрлiгiнiң мәселелерi
+  link: https://zan.gov.kz/client/#!/doc/21701/rus
