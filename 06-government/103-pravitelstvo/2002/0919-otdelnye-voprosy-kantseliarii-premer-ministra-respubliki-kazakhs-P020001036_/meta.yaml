@@ -1,0 +1,26 @@
+key: P020001036_
+akn: /akn/kz/act/2002-09-19/P020001036_
+act_code: '13177'
+requisite: Постановление Правительства Республики Казахстан от 20 сентября 2002 года N 1036
+title:
+  rus: Отдельные вопросы Канцелярии Премьер-Министра Республики Казахстан
+  kaz: Қазақстан Республикасы Премьер-Министрі Кеңсесінің жекелеген мәселелері туралы
+form: ПОСТ
+type_codes:
+- ИЗМ
+- ПОСТ
+approved_on: 2002-09-19
+in_force_from: 2002-09-19
+approved_by:
+- '103000000000'
+versions:
+- date: 2002-09-19
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2002-09-19
+  rus: 2002-09-19
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/13177/kaz/19.09.2002
+  rus: https://zan.gov.kz/client/#!/doc/13177/rus/19.09.2002
