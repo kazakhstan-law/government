@@ -15,7 +15,20 @@ versions:
 - date: 1996-08-21
   languages:
   - rus
+- date: 1997-06-19
+  languages:
+  - rus
+  cause:
+    code: P970000997_
 version_date:
-  rus: 1996-08-21
+  rus: 1997-06-19
 source:
-  rus: https://zan.gov.kz/client/#!/doc/97/rus/21.08.1996
+  rus: https://zan.gov.kz/client/#!/doc/97/rus/19.06.1997
+caused_by:
+  code: '82304'
+  key: P970000997_
+  requisite: Постановление Правительства Республики Казахстан от 20 июня 1997 года N 997
+  title:
+    rus: О Комитете по оборонной промышленности Министерства обороны Республики Казахстан
+    kaz: Қазақстан Республикасы Қорғаныс министрлiгiнiң Қорғаныс өнеркәсiбi жөнiндегi комитетi туралы
+  link: https://zan.gov.kz/client/#!/doc/82304/rus
