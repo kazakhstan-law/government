@@ -15,7 +15,20 @@ versions:
 - date: 1994-12-15
   languages:
   - rus
+- date: 1996-03-05
+  languages:
+  - kaz
+  cause:
+    code: P960000280_
 version_date:
-  rus: 1994-12-15
+  kaz: 1996-03-05
 source:
-  rus: https://zan.gov.kz/client/#!/doc/286/rus/15.12.1994
+  kaz: https://zan.gov.kz/client/#!/doc/286/kaz/05.03.1996
+caused_by:
+  code: '82834'
+  key: P960000280_
+  requisite: Постановление Правительства Республики Казахстан от 5 марта 1996 года № 280
+  title:
+    rus: О внесении изменений в некоторые решения Правительства Республики Казахстан
+    kaz: Қазақстан Республикасы Үкiметiнiң кейбiр шешiмдерiне өзгертулер енгiзу туралы
+  link: https://zan.gov.kz/client/#!/doc/82834/rus
