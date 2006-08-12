@@ -36,7 +36,15 @@
 
    3) Fitch;
 
-   4) Capital Intelligence.
+   4) Capital Intelligence;
+
+   5) Dominion Bond Rating Service (DBRS);
+
+   6) Japan Credit Rating Agency (JCR);
+
+   7) Rating & Investment Information (R&I).
+
+      > *Ескерту: 3-тармаққа өзгерту енгізілді - ҚР Қаржы нарығын және қаржы ұйымдарын реттеу мен қадағалау агенттігі Басқармасының 2006 жылғы 12 тамыздағы N 159 қаулысымен .*
 
 <a id="para_4"></a>
 

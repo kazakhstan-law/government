@@ -36,7 +36,15 @@
 
    3) Fitch;
 
-   4) Capital Intelligence.
+   4) Capital Intelligence;
+
+   5) Dominion Bond Rating Service (DBRS);
+
+   6) Iараn Сrеdit Rating§ Аgеnсу (IСR);
+
+   7) Rating§& Investmеnt Information (R&I).
+
+      > *Сноска. В пункт 3 внесены изменения постановлением Правления Агентства РК по регулированию и надзору фин. рынка и фин. организаций от 12 августа 2006 года N 159 (вводится в действие по истечении 14 дней со дня гос. регистрации).*
 
 <a id="para_4"></a>
 
