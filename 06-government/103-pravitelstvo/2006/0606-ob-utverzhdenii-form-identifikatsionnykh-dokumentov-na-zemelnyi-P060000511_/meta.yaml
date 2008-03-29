@@ -17,9 +17,25 @@ versions:
   languages:
   - kaz
   - rus
+- date: 2008-03-29
+  portal_date: 2008-03-18
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '38368'
+    key: P080000262_
 version_date:
-  kaz: 2006-06-06
-  rus: 2006-06-06
+  kaz: 2008-03-18
+  rus: 2008-03-18
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/28150/kaz/06.06.2006
-  rus: https://zan.gov.kz/client/#!/doc/28150/rus/06.06.2006
+  kaz: https://zan.gov.kz/client/#!/doc/28150/kaz/18.03.2008
+  rus: https://zan.gov.kz/client/#!/doc/28150/rus/18.03.2008
+caused_by:
+  code: '38368'
+  key: P080000262_
+  requisite: Постановление Правительства Республики Казахстан от 18 марта 2008 года № 262. Утратило силу постановлением Правительства Республики Казахстан от 23 декабря 2015 года № 1034
+  title:
+    rus: О внесении изменений и дополнений в некоторые решения Правительства Республики Казахстан
+    kaz: Қазақстан Республикасы Үкіметінің кейбір шешімдеріне өзгерістер мен толықтырулар енгізу туралы
+  link: https://zan.gov.kz/client/#!/doc/38368/rus
