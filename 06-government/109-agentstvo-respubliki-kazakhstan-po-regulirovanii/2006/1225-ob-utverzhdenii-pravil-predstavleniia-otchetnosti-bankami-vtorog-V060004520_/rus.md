@@ -50,9 +50,9 @@
 
 <a id="para_2-1"></a>
 
-2-1. Банк представляет в уполномоченный орган отчетность в соответствии с приложениями 1, 3, 7, 14, 17, 19, 23, 24, 25, 26, 27 к настоящим Правилам на электронном носителе ежемесячно не позднее 18.00 часов времени города Астаны седьмого рабочего дня месяца, следующего за отчетным месяцем.
+2-1. Банк представляет в уполномоченный орган отчетность в соответствии с приложениями 1, 3, 7, 9, 11, 14, 17, 18, 18-1, 19, 23, 24, 25, 26, 27 к настоящим Правилам на электронном носителе ежемесячно не позднее 18.00 часов времени города Астаны седьмого рабочего дня месяца, следующего за отчетным месяцем.
 
-> *Сноска. Пункт 2-1 дополнен постановлением Правления Агентства РК по регулированию и надзору финансового рынка и финансовых организаций от 30 ноября 2007 года N 258 (вводится в действие по истечении 14 дней со дня государственной регистрации в МЮ РК); от 26.02.2008 N 18 (порядок введения в действие см. п. 2 ); от 28.04.2008 N 59 (порядок введения в действие см. п. 2 ).*
+> *Сноска. Пункт 2-1 с изменениями, внесенными постановлениями Правления Агентства РК по регулированию и надзору финансового рынка и финансовых организаций от 30.11.2007 N 258 (вводится в действие по истечении 14 дней со дня государственной регистрации в МЮ РК); от 26.02.2008 N 18 (порядок введения в действие см. п. 2 ); от 28.04.2008 N 59 (порядок введения в действие см. п. 2 ); от 02.10.2008 N 149 (порядок введения в действие см. п. 2 ).*
 
 3\. Отчетность банка на бумажном носителе, составляемая ежеквартально, подписывается первым руководителем банка или лицом, его замещающим, главным бухгалтером банка, заверяется печатью и хранится в банке. По требованию уполномоченного органа банк не позднее двух рабочих дней со дня получения запроса представляет отчетность на бумажном носителе.
 
@@ -1428,1374 +1428,7 @@ ______________________________________________
 > *второго уровня*  
 > *Республики Казахстан*
 
-> *Сноска. Приложение 2 с изменениями, внесенными постановлением Правления Агентства РК по регулированию и надзору финансового рынка и финансовых организаций от 26.02.2008 N 18 (порядок введения в действие см. п. 2 ).*
-
-## Активы и обязательства с первоначальным сроком погашения
-
-______________________________________________
-
-(наименование банка)
-
-по состоянию на "___" "________" 200____ года
-
-(в тысяч тенге)
-
-<table>
-<tr>
-<td>Наименование</td>
-<td colspan="2">
-до
-востре-
-бования
-</td>
-<td colspan="2">
-до 1
-месяца
-</td>
-<td colspan="2">
-от 1 до 3
-месяцев
-</td>
-<td colspan="2">
-от 3 до 6
-месяцев
-</td>
-</tr>
-<tr>
-<td>Активы</td>
-<td>
-В
-с
-е
-г
-о
-</td>
-<td>
-из
-них
-в
-ино-
-стран-
-ной
-ва-
-люте
-</td>
-<td>
-В
-с
-е
-г
-о
-</td>
-<td>
-из
-них
-в ино-
-стран-
-ной ва-
-люте
-</td>
-<td>
-В
-с
-е
-г
-о
-</td>
-<td>
-из них
-в ино-
-стран-
-ной ва-
-люте
-</td>
-<td>
-В
-с
-е
-г
-о
-</td>
-<td>
-из них
-в ино-
-стран-
-ной ва-
-люте
-</td>
-</tr>
-<tr>
-<td>
-наличные
-деньги и
-аффинирован-
-ные
-драгоценные
-металлы
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Корреспон-
-дентские
-счета
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Вклады в
-других
-банках
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Ценнме
-бумаги в
-портфеле
-банка
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Банковские
-займы
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>в том числе:</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-банковские
-займы,
-предостав-
-ленные
-другим
-банкам и
-организа-
-циям,
-осуществляю-
-щим
-отдельные
-виды
-банковских
-операций
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-банковские
-займы
-клиентам,
-в том числе:
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-юридическим
-лицам
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-физическим
-лицам, в
-том числе:
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-на потре-
-бительские
-цели
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-на строи-
-тельство и
-покупку
-жилья, в
-том числе
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-ипотечные
-жилищные
-займы
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-на приобре-
-тение авто-
-транспорта
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-прочие
-банковские
-займы
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-банковские
-займы
-субъектам
-малого пред-
-приниматель-
-ства
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Операции
-&quot;Обратное
-РЕПО&quot;
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Инвестиции
-в капитал
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Резервы
-(провизии)
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Прочие
-финансовые
-активы
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Нефинансовые
-активы
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>Итого активы</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Обязатель-
-ства
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Межбанков-
-ские вклады
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Займы, в
-том числе
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-банковские
-займы,
-полученные
-от других
-банков и
-организаций,
-осуществляю-
-щих отдель-
-ные виды
-банковских
-операций
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-банковские
-займы,
-полученные
-от Прави-
-тельства
-Республики
-Казахстан
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-банковские
-займы,
-полученные
-от между-
-народных
-финансовых
-организации
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Вклады
-клиентов, в
-том числе:
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-юридических
-лиц
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-физических
-лиц
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Вклады
-дочерних
-организаций
-специального
-назначения
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Выпущенные
-в обращение
-ценные
-бумаги
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Субординиро-
-ванные долги
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Бессрочные
-финансовые
-инструменты
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Операции
-&quot;РЕПО&quot;
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Прочие
-финансовые
-обязатель-
-ства
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Нефинансовые
-обязатель-
-ства
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Итого обяза-
-тельства
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</table>
-
-продолжение таблицы
-
-<table>
-<tr>
-<td colspan="2">
-от 6 месяцев
-до 1 года
-</td>
-<td colspan="2">
-от 1 года
-до 2 лет
-</td>
-<td colspan="2">от 2 до 3 лет</td>
-<td colspan="2">от 3 до 5 лет</td>
-<td colspan="2">
-Свыше
-пяти лет
-</td>
-<td colspan="2">Всего</td>
-</tr>
-<tr>
-<td>
-Все-
-го
-</td>
-<td>
-из
-них
-в ино-
-стран-
-ной ва-
-люте
-</td>
-<td>
-Все-
-го
-</td>
-<td>
-из них
-в ино-
-стран-
-ной ва-
-люте
-</td>
-<td>
-Все-
-го
-</td>
-<td>
-из них
-в ино-
-стран-
-ной ва-
-люте
-</td>
-<td>
-Все-
-го
-</td>
-<td>
-из них
-в ино-
-стран-
-ной ва-
-люте
-</td>
-<td>
-Все-
-го
-</td>
-<td>
-из них
-в ино-
-стран-
-ной
-ва-
-люте
-</td>
-<td>
-Все-
-го
-</td>
-<td>
-из них
-в ино-
-стран-
-ной
-ва-
-люте
-</td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td>Х</td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td>Х</td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</table>
-
-Руководитель: _________________ _____________
-
-(фамилия и имя) (подпись)
-
-Главный бухгалтер: _______________ ____________
-
-(фамилия и имя) (подпись)
-
-Исполнитель: __________________________ __________ ________________
-
-(должность, фамилия и имя) (подпись) (номер телефона)
-
-Дата подписания отчета "_____" __________ 200_____ года.
-
-Место для печати
+> *Сноска. Приложение 2 исключено постановлением Правления Агентства РК по регулированию и надзору финансового рынка и финансовых организаций от 02.10.2008 N 149 (порядок введения в действие см. п. 2 ).*
 
 > *Приложение 3*  
 > *к Правилам представления*  
@@ -4161,1164 +2794,7 @@ _______________________________________
 > *второго уровня*  
 > *Республики Казахстан*
 
-> *Сноска. Приложение 4 с изменениями, внесенными постановлением Правления Агентства РК по регулированию и надзору финансового рынка и финансовых организаций от 26.02.2008 N 18 (порядок введения в действие см. п. 2 ).*
-
-## Требования к нерезидентам и обязательства перед нерезидентами с первоначальным сроком погашения
-
-_______________________________________
-
-(наименование банка)
-
-по состоянию на "___" "________" 200____ года
-
-(в тысяч тенге)
-
-<table>
-<tr>
-<td>Наименование</td>
-<td colspan="2">
-до вос-
-требования
-</td>
-<td colspan="2">
-до 1
-месяца
-</td>
-<td colspan="2">
-от 1 до 3
-месяцев
-</td>
-<td colspan="2">
-от 3 до 6
-месяцев
-</td>
-</tr>
-<tr>
-<td>Активы</td>
-<td>
-Все-
-го
-</td>
-<td>
-из
-них
-в ино-
-стран-
-ной валюте
-</td>
-<td>
-Все-
-го
-</td>
-<td>
-из них
-в ино-
-стран-
-ной ва-
-люте
-</td>
-<td>
-Все-
-го
-</td>
-<td>
-из них
-в ино-
-стран-
-ной
-валюте
-</td>
-<td>
-Все-
-го
-</td>
-<td>
-из них
-в ино-
-стран-
-ной
-ва-
-люте
-</td>
-</tr>
-<tr>
-<td>
-наличные
-деньги и
-аффинирован-
-ные
-драгоценные
-металлы
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Корреспон-
-дентские
-счета
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Вклады в
-других
-банках
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Ценнме
-бумаги в
-портфеле
-банка
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Банковские
-займы
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>в том числе:</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-банковские
-займы,
-предостав-
-ленные
-другим
-банкам и
-организа-
-циям,
-осуществляю-
-щим
-отдельные
-виды
-банковских
-операций
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-банковские
-займы
-клиентам,
-в том числе:
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-юридическим
-лицам
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-физическим
-лицам, в
-том числе:
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-на потре-
-бительские
-цели
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-на строи-
-тельство и
-покупку
-жилья, в
-том числе
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-ипотечные
-жилищные
-займы
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-на приобре-
-тение авто-
-транспорта
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-прочие
-банковские
-займы
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-банковские
-займы
-субъектам
-малого пред-
-приниматель-
-ства
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Операции
-&quot;Обратное
-РЕПО&quot;
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Инвестиции
-в капитал
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Резервы
-(провизии)
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Прочие
-финансовые
-активы
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Нефинансовые
-активы
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>Итого активы</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Обязатель-
-ства
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Межбанков-
-ские вклады
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Займы, в
-том числе
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-банковские
-займы,
-полученные
-от других
-банков и
-организаций,
-осуществляю-
-щих отдель-
-ные виды
-банковских
-операций
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-банковские
-займы,
-полученные
-от Прави-
-тельства
-Республики
-Казахстан
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-банковские
-займы,
-полученные
-от между-
-народных
-финансовых
-организации
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Вклады
-клиентов, в
-том числе:
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-юридических
-лиц
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-физических
-лиц
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Вклады
-дочерних
-организаций
-специального
-назначения
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Выпущенные
-в обращение
-ценные
-бумаги
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Субординиро-
-ванные долги
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Бессрочные
-финансовые
-инструменты
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Операции
-&quot;РЕПО&quot;
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Прочие
-финансовые
-обязатель-
-ства
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Нефинансовые
-обязатель-
-ства
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Итого обяза-
-тельства
-</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</table>
-
-продолжение таблицы
-
-<table>
-<tr>
-<td colspan="2">
-от 6 месяцев
-до 1 года
-</td>
-<td colspan="2">
-от 1 года
-до 5 лет
-</td>
-<td colspan="2">
-Свыше
-пяти лет
-</td>
-<td colspan="2">Всего</td>
-</tr>
-<tr>
-<td>Всего</td>
-<td>
-из
-них
-в ино-
-стран-
-ной
-валюте
-</td>
-<td>Всего</td>
-<td>
-из них
-в ино-
-стран-
-ной
-валюте
-</td>
-<td>Всего</td>
-<td>
-из них
-в ино-
-стран-
-ной
-валюте
-</td>
-<td>Всего</td>
-<td>
-из них
-в ино-
-стран-
-ной
-валюте
-</td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td>Х</td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td>Х</td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</table>
-
-Руководитель: _________________ _____________
-
-(фамилия и имя) (подпись)
-
-Главный бухгалтер: _______________ ____________
-
-(фамилия и имя) (подпись)
-
-Исполнитель: __________________________ __________ ________________
-
-(должность, фамилия и имя) (подпись) (номер телефона)
-
-Дата подписания отчета "_____" __________ 200_____ года.
-
-Место для печати
+> *Сноска. Приложение 4 исключено постановлением Правления Агентства РК по регулированию и надзору финансового рынка и финансовых организаций от 02.10.2008 N 149 (порядок введения в действие см. п. 2 ).*
 
 > *Приложение 5*  
 > *к Правилам представления*  
@@ -7896,7 +5372,7 @@ _______________________________________
 > *второго уровня*  
 > *Республики Казахстан*
 
-> *Сноска. Приложение 9 с изменениями, внесенными постановлением Правления Агентства РК по регулированию и надзору финансового рынка и финансовых организаций от 26.02.2008 N 18 (порядок введения в действие см. п. 2 ).*
+> *Сноска. Приложение 9 с изменениями, внесенными постановлениями Правления Агентства РК по регулированию и надзору финансового рынка и финансовых организаций от 26.02.2008 N 18 (порядок введения в действие см. п. 2 ); от 02.10.2008 N 149 (порядок введения в действие см. п. 2 ).*
 
 ## Обязательства по корреспондентским, текущим счетам и вкладам
 
@@ -7910,21 +5386,64 @@ _______________________________________
 
 <table>
 <tr>
-<td colspan="2">Виды</td>
-<td>
-Меж-
-бан-
-ковс-
-кие
-вклады
+<td colspan="2" rowspan="2">Виды</td>
+<td colspan="2">
+Банки и
+организации,
+осуществляющие
+отдельные виды
+банковских
+операций
 </td>
-<td>
+<td colspan="2">
 Физические
 лица
 </td>
-<td>
+<td colspan="2">
 Юридические
 лица
+</td>
+</tr>
+<tr>
+<td>Всего</td>
+<td>
+в том
+числе
+органи-
+зации,
+осуще-
+ствля-
+ющие
+отдель-
+ные
+виды
+бан-
+ковских
+опера-
+ций
+</td>
+<td>Всего</td>
+<td>
+в том
+числе
+инди-
+виду-
+альные
+пред-
+прини-
+матели
+</td>
+<td>Всего</td>
+<td>
+в том
+числе
+субъек-
+ты
+малого
+пред-
+прини-
+матель-
+ства
 </td>
 </tr>
 <tr>
@@ -7937,42 +5456,42 @@ _______________________________________
 в том
 числе
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>тенге</td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>
 доллар
 США
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>евро</td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>
 прочие
 валюты
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
-<td colspan="5">в том числе</td>
+<td colspan="8">в том числе</td>
 </tr>
 <tr>
 <td rowspan="5">
@@ -7987,39 +5506,39 @@ _______________________________________
 в том
 числе
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>тенге</td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>
 доллар
 США
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>евро</td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>
 прочие
 валюты
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td rowspan="5">
@@ -8034,39 +5553,39 @@ _______________________________________
 в том
 числе
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>тенге</td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>
 доллар
 США
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>евро</td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>
 прочие
 валюты
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td rowspan="5">До востребования</td>
@@ -8075,36 +5594,36 @@ _______________________________________
 в том
 числе
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>тенге</td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>доллар США</td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>евро</td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>прочие валюты</td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
-<td colspan="5">в том числе</td>
+<td colspan="8">в том числе</td>
 </tr>
 <tr>
 <td rowspan="5">
@@ -8119,39 +5638,39 @@ _______________________________________
 в том
 числе
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>тенге</td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>
 доллар
 США
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>евро</td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>
 прочие
 валюты
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td rowspan="5">
@@ -8165,33 +5684,33 @@ _______________________________________
 Всего, втом
 числе
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>тенге</td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>доллар США</td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>евро</td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>прочие валюты</td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td rowspan="5">Условные вклады</td>
@@ -8200,39 +5719,39 @@ _______________________________________
 в том
 числе
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>тенге</td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>
 доллар
 США
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>евро</td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>
 прочие
 валюты
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td rowspan="5">Срочные вклады</td>
@@ -8241,42 +5760,42 @@ _______________________________________
 в том
 числе
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>тенге</td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>
 доллар
 США
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>евро</td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>
 прочие
 валюты
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
-<td colspan="5">в том числе</td>
+<td colspan="8">в том числе</td>
 </tr>
 <tr>
 <td rowspan="5">
@@ -8289,39 +5808,39 @@ _______________________________________
 в том
 числе
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>тенге</td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>
 доллар
 США
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>евро</td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>
 прочие
 валюты
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td rowspan="5">
@@ -8334,39 +5853,39 @@ _______________________________________
 в том
 числе
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>тенге</td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>
 доллар
 США
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>евро</td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>
 прочие
 валюты
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td rowspan="5">
@@ -8379,33 +5898,33 @@ _______________________________________
 в том
 числе
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>тенге</td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>доллар США</td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>евро</td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>прочие валюты</td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td rowspan="5">
@@ -8419,39 +5938,39 @@ _______________________________________
 в том
 числе
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>тенге</td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>
 доллар
 США
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>евро</td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>
 прочие
 валюты
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td rowspan="5">
@@ -8464,80 +5983,86 @@ _______________________________________
 в том
 числе
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>тенге</td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>
 доллар
 США
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>евро</td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>
 прочие
 валюты
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
-<td rowspan="5">Прочие</td>
+<td rowspan="5">
+Вклады, выданные
+дочерним
+организациям
+специального
+назначения
+</td>
 <td>
 Всего,
 в том
 числе
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>тенге</td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>
 доллар
 США
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>евро</td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>
 прочие
 валюты
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td rowspan="5">Итого</td>
@@ -8546,39 +6071,39 @@ _______________________________________
 в том
 числе
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>тенге</td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>
 доллар
 США
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>евро</td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>
 прочие
 валюты
 </td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 </table>
 
@@ -21403,91 +18928,188 @@ cро-
 > *второго уровня*  
 > *Республики Казахстан*
 
-## Просроченные активы
+> *Сноска. Приложение 18 в редакции постановления Правления Агентства РК по регулированию и надзору финансового рынка и финансовых организаций от 02.10.2008 N 149 (порядок введения в действие см. п. 2 ).*
 
-по состоянию на "__" "_______"200__года
+## Займы, по которым имеется просроченная задолженность по основному долгу и/или по начисленному вознаграждению в деталях
 
-(в тысячах тенге)
+_________________________________
+
+(наименование банка)
+
+по состоянию на "_____" "_______________" 200___года
 
 <table>
 <tr>
-<td rowspan="2">Активы</td>
-<td colspan="2">
-1-30
+<td rowspan="2">№</td>
+<td rowspan="2">Наименование</td>
+<td rowspan="2">
+Стан-
+дарт-
+ные
+</td>
+<td rowspan="2">
+Сомни-
+тель-
+ные
+</td>
+<td colspan="7">в том числе:</td>
+</tr>
+<tr>
+<td>
+Сомни-
+тель-
+ные 1
+кате-
+гории
+</td>
+<td>
+Сомни-
+тель-
+ные 2
+кате-
+гории
+</td>
+<td>
+Сомни-
+тель-
+ные 3
+кате-
+гории
+</td>
+<td>
+Сомни-
+тель-
+ные 4
+кате-
+гории
+</td>
+<td>
+Сомни-
+тель-
+ные 5
+кате-
+гории
+</td>
+<td>
+Без-
+на-
+деж-
+ные
+</td>
+<td>
+Про-
+ви-
+зии
+</td>
+</tr>
+<tr>
+<td>1</td>
+<td>
+Межбанковские
+займы, в том
+числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>1.1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>1.2</td>
+<td>
+займы, по
+которым имеется
+просроченная
+задолженность
+по основному
+долгу и/или по
+начисленному
+вознаграждению,
+в том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>1.2.1</td>
+<td>От 1 до 7 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>1.2.2</td>
+<td>От 8 до 30 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>1.2.3</td>
+<td>
+От 31 до 60
 дней
 </td>
-<td colspan="2">
-31-90
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>1.2.4</td>
+<td>
+От 61 до 90
 дней
 </td>
-<td colspan="2">
-91-180
-дней
-</td>
-<td colspan="2">
-Свыше 180
-дней
-</td>
-</tr>
-<tr>
-<td>
-В
-с
-е
-г
-о
-</td>
-<td>
-Из них
-в инос-
-тран-
-ной валюте
-</td>
-<td>
-В
-с
-е
-г
-о
-</td>
-<td>
-Из них
-в инос-
-тран-
-ной
-валюте
-</td>
-<td>
-В
-с
-е
-г
-о
-</td>
-<td>
-Из них
-в инос-
-ран-
-ной
-валюте
-</td>
-<td>
-В
-с
-е
-г
-о
-</td>
-<td>
-Из них
-в инос-
-тран-
-ной
-валюте
-</td>
-</tr>
-<tr>
-<td>Вклады</td>
+<td></td>
 <td></td>
 <td></td>
 <td></td>
@@ -21498,32 +19120,9 @@ cро-
 <td></td>
 </tr>
 <tr>
-<td>
-Банковские
-займы:
-</td>
+<td>1.2.5</td>
+<td>Более 90 дней</td>
 <td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Банковские
-займы
-банкам и
-организа-
-циям, осу-
-ществляющим
-отдельные
-виды
-банковских
-операций
-</td>
 <td></td>
 <td></td>
 <td></td>
@@ -21534,12 +19133,13 @@ cро-
 <td></td>
 </tr>
 <tr>
+<td>2</td>
 <td>
-Банковские
-займы
+Займы, выданные
 юридическим
-лицам
+лицам в т.ч.
 </td>
+<td></td>
 <td></td>
 <td></td>
 <td></td>
@@ -21550,13 +19150,14 @@ cро-
 <td></td>
 </tr>
 <tr>
+<td>2.1</td>
 <td>
-Банковские
-займы
-физическим
-лицам в
-том числе
+на покупку и
+строительство
+недвижимости в
+т.ч.
 </td>
+<td></td>
 <td></td>
 <td></td>
 <td></td>
@@ -21567,11 +19168,2058 @@ cро-
 <td></td>
 </tr>
 <tr>
+<td>2.1.1</td>
+<td>
+- под залог
+недвижимости
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​1.​1.​1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​1.​1.​2</td>
+<td>
+Займы, по
+которым имеется
+просроченная
+задолженность
+по основному
+долгу и/или по
+начисленному
+вознаграждению, в том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​1.​1.​2.1</td>
+<td>От 1 до 7 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​1.​1.​2.2</td>
+<td>От 8 до 30 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​1.​1.​2.3</td>
+<td>
+От 31 до 60
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​1.​1.​2.4</td>
+<td>
+От 61 до 90
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​1.​1.​2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.1.2</td>
+<td>
+- под другое
+обеспечение
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​1.​2.​1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​1.​2.​2</td>
+<td>
+Займы, по
+которым имеется
+просроченная
+задолженность
+по основному
+долгу и/или по
+начисленному
+вознаграждению,
+в том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​1.​2.​2.1</td>
+<td>От 1 до 7 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​1.​2.​2.2</td>
+<td>От 8 до 30 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​1.​2.​2.3</td>
+<td>
+От 31 до 60
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​1.​2.​2.4</td>
+<td>
+От 61 до 90
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​1.​2.​2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.1.3</td>
+<td>
+- без
+обеспечения
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​1.​3.​1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​1.​3.​2</td>
+<td>
+Займы, по
+которым имеется
+просроченная
+задолженность
+по основному
+долгу и/или по
+начисленному
+вознаграждению,
+в том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​1.​3.​2.1</td>
+<td>От 1 до 7 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​1.​3.​2.2</td>
+<td>От 8 до 30 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​1.​3.​2.3</td>
+<td>
+От 31 до 60
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​1.​3.​2.4</td>
+<td>
+От 61 до 90
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​1.​3.​2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.2</td>
+<td>
+на прочие цели,
+в т.ч.
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.2.1</td>
+<td>
+- под залог
+недвижимости
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​2.​1.​1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​2.​1.​2</td>
+<td>
+Займы, по
+которым имеется
+просроченная
+задолженность
+по основному
+долгу и/или по
+начисленному
+вознаграждению,
+в том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​2.​1.​2.1</td>
+<td>От 1 до 7 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​2.​1.​2.2</td>
+<td>От 8 до 30 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​2.​1.​2.3</td>
+<td>
+От 31 до 60
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​2.​1.​2.4</td>
+<td>
+От 61 до 90
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​2.​1.​2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.2.2</td>
+<td>
+- под другое
+обеспечение
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​2.​2.​1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​2.​2.​2</td>
+<td>
+Займы, по
+которым имеется
+просроченная
+задолженность
+по основному
+долгу и/или по
+начисленному
+вознаграждению,
+в том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​2.​2.​2.1</td>
+<td>От 1 до 7 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​2.​2.​2.2</td>
+<td>От 8 до 30 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​2.​2.​2.3</td>
+<td>
+От 31 до 60
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​2.​2.​2.4</td>
+<td>
+От 61 до 90
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​2.​2.​2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.2.3</td>
+<td>
+- без
+обеспечения
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​2.​3.​1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​2.​3.​2</td>
+<td>
+Займы, по
+которым имеется
+просроченная
+задолженность
+по основному
+долгу и/или по
+начисленному
+вознаграждению,
+в том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​2.​3.​2.1</td>
+<td>От 1 до 7 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​2.​3.​2.2</td>
+<td>От 8 до 30 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​2.​3.​2.3</td>
+<td>
+От 31 до 60
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​2.​3.​2.4</td>
+<td>
+От 61 до 90
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.​2.​3.​2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>
+Займы, выданные
+субъектам
+малого предпри-
+нимательства,
+в т.ч.
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.1</td>
+<td>
+на покупку и
+строительство
+недвижимости,
+в т.ч.
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.1.1</td>
+<td>
+- под залог
+недвижимости
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​1.​1.​1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​1.​1.​2</td>
+<td>
+Займы, по
+которым
+имеется
+просроченная
+задолженность
+по основному
+долгу и/или по
+начисленному
+вознаграждению,
+в том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​1.​1.​2.1</td>
+<td>От 1 до 7 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​1.​1.​2.2</td>
+<td>От 8 до 30 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​1.​1.​2.3</td>
+<td>
+От 31 до 60
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​1.​1.​2.4</td>
+<td>
+От 61 до 90
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​1.​1.​2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.1.2</td>
+<td>
+- под другое
+обеспечение
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​1.​2.​1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​1.​2.​2</td>
+<td>
+Займы, по
+которым
+имеется
+просроченная
+задолженность
+по основному
+долгу и/или по
+начисленному
+вознаграждению,
+в том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​1.​2.​2.1</td>
+<td>От 1 до 7 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​1.​2.​2.2</td>
+<td>От 8 до 30 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​1.​2.​2.3</td>
+<td>
+От 31 до 60
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​1.​2.​2.4</td>
+<td>
+От 61 до 90
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​1.​2.​2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.1.3</td>
+<td>
+- без
+обеспечения
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​1.​3.​1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​1.​3.​2</td>
+<td>
+Займы, по
+которым
+имеется
+просроченная
+задолженность
+по основному
+долгу и/или по
+начисленному
+вознаграждению,
+в том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​1.​3.​2.1</td>
+<td>От 1 до 7 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​1.​3.​2.2</td>
+<td>От 8 до 30 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​1.​3.​2.3</td>
+<td>
+От 31 до 60
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​1.​3.​2.4</td>
+<td>
+От 61 до 90
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​1.​3.​2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.2</td>
+<td>на прочие цели</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.2.1</td>
+<td>
+- под залог
+недвижимости
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​2.​1.​1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​2.​1.​2</td>
+<td>
+Займы, по
+которым
+имеется
+просроченная
+задолженность
+по основному
+долгу и/или по
+начисленному
+вознаграждению,
+в том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​2.​1.​2.1</td>
+<td>От 1 до 7 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​2.​1.​2.2</td>
+<td>От 8 до 30 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​2.​1.​2.3</td>
+<td>
+От 31 до 60
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​2.​1.​2.4</td>
+<td>
+От 61 до 90
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​2.​1.​2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.2.2</td>
+<td>
+- под другое
+обеспечение
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​2.​2.​1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​2.​2.​2</td>
+<td>
+Займы, по
+которым
+имеется
+просроченная
+задолженность
+по основному
+долгу и/или по
+начисленному
+вознаграждению,
+в том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​2.​2.​2.1</td>
+<td>От 1 до 7 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​2.​2.​2.2</td>
+<td>От 8 до 30 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​2.​2.​2.3</td>
+<td>
+От 31 до 60
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​2.​2.​2.4</td>
+<td>
+От 61 до 90
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​2.​2.​2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.2.3</td>
+<td>
+- без
+обеспечения
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​2.​3.​1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​2.​3.​2</td>
+<td>
+Займы, по
+которым
+имеется
+просроченная
+задолженность
+по основному
+долгу и/или по
+начисленному
+вознаграждению,
+в том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​2.​3.​2.1</td>
+<td>От 1 до 7 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​2.​3.​2.2</td>
+<td>От 8 до 30 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​2.​3.​2.3</td>
+<td>
+От 31 до 60
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​2.​3.​2.4</td>
+<td>
+От 61 до 90
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.​2.​3.​2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>
+Займы,
+выданные
+физическим
+лицам, в т.ч.
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.1</td>
+<td>
+на покупку и
+строительство
+недвижимости,
+в т.ч.
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.1.1</td>
+<td>
+- под залог
+недвижимости
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​1.​1.​1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​1.​1.​2</td>
+<td>
+Займы, по
+которым
+имеется
+просроченная
+задолженность
+по основному
+долгу и/или по
+начисленному
+вознаграждению,
+в том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​1.​1.​2.1</td>
+<td>От 1 до 7 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​1.​1.​2.2</td>
+<td>От 8 до 30 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​1.​1.​2.3</td>
+<td>
+От 31 до 60
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​1.​1.​2.4</td>
+<td>
+От 61 до 90
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​1.​1.​2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.1.2</td>
+<td>
+- под другое
+обеспечение
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​1.​2.​1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​1.​2.​2</td>
+<td>
+Займы, по
+которым
+имеется
+просроченная
+задолженность
+по основному
+долгу и/или по
+начисленному
+вознаграждению,
+в том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​1.​2.​2.1</td>
+<td>От 1 до 7 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​1.​2.​2.2</td>
+<td>От 8 до 30 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​1.​2.​2.3</td>
+<td>
+От 31 до 60
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​1.​2.​2.4</td>
+<td>
+От 61 до 90
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​1.​2.​2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.1.3</td>
+<td>
+- без
+обеспечения
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​1.​3.​1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​1.​3.​2</td>
+<td>
+Займы, по
+которым
+имеется
+просроченная
+задолженность
+по основному
+долгу и/или по
+начисленному
+вознаграждению,
+в том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​1.​3.​2.1</td>
+<td>От 1 до 7 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​1.​3.​2.2</td>
+<td>От 8 до 30 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​1.​3.​2.3</td>
+<td>
+От 31 до 60
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​1.​3.​2.4</td>
+<td>
+От 61 до 90
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​1.​3.​2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.2</td>
 <td>
 на потреби-
-тельские
-цели
+тельские цели,
+в т.ч.
 </td>
+<td></td>
 <td></td>
 <td></td>
 <td></td>
@@ -21582,13 +21230,12 @@ cро-
 <td></td>
 </tr>
 <tr>
+<td>4.2.1</td>
 <td>
-на строи-
-тельство и
-покупку
-жилья в
-том числе
+- под залог
+недвижимости
 </td>
+<td></td>
 <td></td>
 <td></td>
 <td></td>
@@ -21599,11 +21246,15 @@ cро-
 <td></td>
 </tr>
 <tr>
+<td>4.​2.​1.​1</td>
 <td>
-ипотечные
-жилищные
-займы
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
 </td>
+<td></td>
 <td></td>
 <td></td>
 <td></td>
@@ -21614,11 +21265,20 @@ cро-
 <td></td>
 </tr>
 <tr>
+<td>4.​2.​1.​2</td>
 <td>
-на приобре-
-тение авто-
-транспорта
+Займы, по
+которым
+имеется
+просроченная
+задолженность
+по основному
+долгу и/или по
+начисленному
+вознаграждению,
+в том числе:
 </td>
+<td></td>
 <td></td>
 <td></td>
 <td></td>
@@ -21629,11 +21289,9 @@ cро-
 <td></td>
 </tr>
 <tr>
-<td>
-прочие
-банковские
-займы
-</td>
+<td>4.​2.​1.​2.1</td>
+<td>От 1 до 7 дней</td>
+<td></td>
 <td></td>
 <td></td>
 <td></td>
@@ -21644,14 +21302,9 @@ cро-
 <td></td>
 </tr>
 <tr>
-<td>
-Банковские
-займы
-субъектам
-малого
-предприни-
-мательства
-</td>
+<td>4.​2.​1.​2.2</td>
+<td>От 8 до 30 дней</td>
+<td></td>
 <td></td>
 <td></td>
 <td></td>
@@ -21662,10 +21315,12 @@ cро-
 <td></td>
 </tr>
 <tr>
+<td>4.​2.​1.​2.3</td>
 <td>
-Ценные
-бумаги
+От 31 до 60
+дней
 </td>
+<td></td>
 <td></td>
 <td></td>
 <td></td>
@@ -21676,11 +21331,12 @@ cро-
 <td></td>
 </tr>
 <tr>
+<td>4.​2.​1.​2.4</td>
 <td>
-Дебиторская
-задолжен-
-ность
+От 61 до 90
+дней
 </td>
+<td></td>
 <td></td>
 <td></td>
 <td></td>
@@ -21691,11 +21347,1928 @@ cро-
 <td></td>
 </tr>
 <tr>
+<td>4.​2.​1.​2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.2.2</td>
 <td>
-Итого
-просрочен-
-ных активов
+- под другое
+обеспечение
 </td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​2.​2.​1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​2.​2.​2</td>
+<td>
+Займы, по
+которым
+имеется
+просроченная
+задолженность
+по основному
+долгу и/или по
+начисленному
+вознаграждению,
+в том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​2.​2.​2.1</td>
+<td>От 1 до 7 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​2.​2.​2.2</td>
+<td>От 8 до 30 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​2.​2.​2.3</td>
+<td>
+От 31 до 60
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​2.​2.​2.4</td>
+<td>
+От 61 до 90
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​2.​2.​2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.2.3</td>
+<td>
+- без
+обеспечения
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​2.​3.​1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​2.​3.​2</td>
+<td>
+Займы, по
+которым
+имеется
+просроченная
+задолженность
+по основному
+долгу и/или по
+начисленному
+вознаграждению,
+в том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​2.​3.​2.1</td>
+<td>От 1 до 7 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​2.​3.​2.2</td>
+<td>От 8 до 30 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​2.​3.​2.3</td>
+<td>
+От 31 до 60
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​2.​3.​2.4</td>
+<td>
+От 61 до 90
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​2.​3.​2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.3</td>
+<td>
+на
+приобретение
+автотранспорта,
+в т.ч.
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.3.1</td>
+<td>
+- под залог
+недвижимости
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​3.​1.​1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​3.​1.​2</td>
+<td>
+Займы, по
+которым
+имеется
+просроченная
+задолженность
+по основному
+долгу и/или по
+начисленному
+вознаграждению,
+в том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​3.​1.​2.1</td>
+<td>От 1 до 7 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​3.​1.​2.2</td>
+<td>От 8 до 30 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​3.​1.​2.3</td>
+<td>
+От 31 до 60
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​3.​1.​2.4</td>
+<td>
+От 61 до 90
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​3.​1.​2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.3.2</td>
+<td>
+- под другое
+обеспечение
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​3.​2.​1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​3.​2.​2</td>
+<td>
+Займы, по
+которым
+имеется
+просроченная
+задолженность
+по основному
+долгу и/или по
+начисленному
+вознаграждению,
+в том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​3.​2.​2.1</td>
+<td>От 1 до 7 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​3.​2.​2.2</td>
+<td>От 8 до 30 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​3.​2.​2.3</td>
+<td>
+От 31 до 60
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​3.​2.​2.4</td>
+<td>
+От 61 до 90
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​3.​2.​2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.3.3</td>
+<td>
+- без
+обеспечения
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​3.​3.​1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​3.​3.​2</td>
+<td>
+Займы, по
+которым
+имеется
+просроченная
+задолженность
+по основному
+долгу и/или по
+начисленному
+вознаграждению,
+в том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​3.​3.​2.1</td>
+<td>От 1 до 7 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​3.​3.​2.2</td>
+<td>От 8 до 30 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​3.​3.​2.3</td>
+<td>
+От 31 до 60
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​3.​3.​2.4</td>
+<td>
+От 61 до 90
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​3.​3.​2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.4</td>
+<td>
+на прочие
+цели, в т.ч.
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.4.1</td>
+<td>
+- под залог
+недвижимости
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​4.​1.​1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​4.​1.​2</td>
+<td>
+Займы, по
+которым
+имеется
+просроченная
+задолженность
+по основному
+долгу и/или по
+начисленному
+вознаграждению,
+в том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​4.​1.​2.1</td>
+<td>От 1 до 7 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​4.​1.​2.2</td>
+<td>От 8 до 30 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​4.​1.​2.3</td>
+<td>
+От 31 до 60
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​4.​1.​2.4</td>
+<td>
+От 61 до 90
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​4.​1.​2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.4.2</td>
+<td>
+- под другое
+обеспечение
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​4.​2.​1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​4.​2.​2</td>
+<td>
+Займы, по
+которым
+имеется
+просроченная
+задолженность
+по основному
+долгу и/или по
+начисленному
+вознаграждению,
+в том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​4.​2.​2.1</td>
+<td>От 1 до 7 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​4.​2.​2.2</td>
+<td>От 8 до 30 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​4.​2.​2.3</td>
+<td>
+От 31 до 60
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​4.​2.​2.4</td>
+<td>
+От 61 до 90
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​4.​2.​2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.4.3</td>
+<td>
+- без
+обеспечения
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​4.​3.​1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​4.​3.​2</td>
+<td>
+Займы, по
+которым
+имеется
+просроченная
+задолженность
+по основному
+долгу и/или по
+начисленному
+вознаграждению,
+в том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​4.​3.​2.1</td>
+<td>От 1 до 7 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​4.​3.​2.2</td>
+<td>От 8 до 30 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​4.​3.​2.3</td>
+<td>
+От 31 до 60
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​4.​3.​2.4</td>
+<td>
+От 61 до 90
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.​4.​3.​2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td>
+Займы, выданные
+индивидуальным
+предпринимате-
+лям, в т.ч.
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.1</td>
+<td>
+на покупку и
+строительство
+недвижимости,
+в т.ч.
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.1.1</td>
+<td>
+- под залог
+недвижимости
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​1.​1.​1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​1.​1.​2</td>
+<td>
+Займы, по
+которым
+имеется
+просроченная
+задолженность
+по основному
+долгу и/или по
+начисленному
+вознаграждению,
+в том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​1.​1.​2.1</td>
+<td>От 1 до 7 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​1.​1.​2.2</td>
+<td>От 8 до 30 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​1.​1.​2.3</td>
+<td>
+От 31 до 60
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​1.​1.​2.4</td>
+<td>
+От 61 до 90
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​1.​1.​2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.1.2</td>
+<td>
+- под другое
+обеспечение
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​1.​2.​1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​1.​2.​2</td>
+<td>
+Займы, по
+которым
+имеется
+просроченная
+задолженность
+по основному
+долгу и/или по
+начисленному
+вознаграждению,
+в том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​1.​2.​2.1</td>
+<td>От 1 до 7 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​1.​2.​2.2</td>
+<td>От 8 до 30 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​1.​2.​2.3</td>
+<td>
+От 31 до 60
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​1.​2.​2.4</td>
+<td>
+От 61 до 90
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​1.​2.​2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.1.3</td>
+<td>
+- без
+обеспечения
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​1.​3.​1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​1.​3.​2</td>
+<td>
+Займы, по
+которым
+имеется
+просроченная
+задолженность
+по основному
+долгу и/или по
+начисленному
+вознаграждению,
+в том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​1.​3.​2.1</td>
+<td>От 1 до 7 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​1.​3.​2.2</td>
+<td>От 8 до 30 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​1.​3.​2.3</td>
+<td>
+От 31 до 60
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​1.​3.​2.4</td>
+<td>
+От 61 до 90
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​1.​3.​2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.2</td>
+<td>
+на прочие
+цели, в т.ч.
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.2.1</td>
+<td>
+- под залог
+недвижимости
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​2.​1.​1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​2.​1.​2</td>
+<td>
+Займы, по
+которым
+имеется
+просроченная
+задолженность
+по основному
+долгу и/или по
+начисленному
+вознаграждению,
+в том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​2.​1.​2.1</td>
+<td>От 1 до 7 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​2.​1.​2.2</td>
+<td>От 8 до 30 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​2.​1.​2.3</td>
+<td>
+От 31 до 60
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​2.​1.​2.4</td>
+<td>
+От 61 до 90
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​2.​1.​2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.2.2</td>
+<td>
+- под другое
+обеспечение
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​2.​2.​1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​2.​2.​2</td>
+<td>
+Займы, по
+которым
+имеется
+просроченная
+задолженность
+по основному
+долгу и/или по
+начисленному
+вознаграждению,
+в том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​2.​2.​2.1</td>
+<td>От 1 до 7 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​2.​2.​2.2</td>
+<td>От 8 до 30 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​2.​2.​2.3</td>
+<td>
+От 31 до 60
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​2.​2.​2.4</td>
+<td>
+От 61 до 90
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​2.​2.​2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.2.3</td>
+<td>
+- без
+обеспечения
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​2.​3.​1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​2.​3.​2</td>
+<td>
+Займы, по
+которым
+имеется
+просроченная
+задолженность
+по основному
+долгу и/или по
+начисленному
+вознаграждению,
+в том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​2.​3.​2.1</td>
+<td>От 1 до 7 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​2.​3.​2.2</td>
+<td>От 8 до 30 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​2.​3.​2.3</td>
+<td>
+От 31 до 60
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​2.​3.​2.4</td>
+<td>
+От 61 до 90
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.​2.​3.​2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>6</td>
+<td>Итого</td>
+<td></td>
 <td></td>
 <td></td>
 <td></td>
@@ -21707,28 +23280,1891 @@ cро-
 </tr>
 </table>
 
-Руководитель: _________________ _____________
+> *Приложение 18-1*  
+> *к Правилам представления*  
+> *отчетности банками*  
+> *второго уровня*  
+> *Республики Казахстан*
 
-(фамилия и имя) (подпись)
+> *Сноска. Правила дополнены приложением 18-1 в соответствии с постановлением Правления Агентства РК по регулированию и надзору финансового рынка и финансовых организаций от 02.10.2008 N 149 (порядок введения в действие см. п. 2 ).*
 
-Главный бухгалтер: _______________ ____________
+## Займы, по которым имеется просроченная задолженность по основному долгу и/или по начисленному вознаграждению по отраслям
 
-(фамилия и имя) (подпись)
+_________________________________
 
-Исполнитель: __________________________ __________ ________________
+(наименование банка)
 
-(должность, фамилия и имя) (подпись) (номер телефона)
+по состоянию на "_____" "_______________" 200___года
 
-Дата подписания отчета "_____" __________ 200_____ года.
+(в тысячах тенге)
 
-Место для печати
+<table>
+<tr>
+<td rowspan="2">№</td>
+<td rowspan="2">
+Банковские
+займы
+</td>
+<td rowspan="2">
+Стан-
+дарт-
+ные
+</td>
+<td rowspan="2">
+Сомни-
+тель-
+ные
+</td>
+<td colspan="5">в том числе:</td>
+<td rowspan="2">
+Без-
+на-
+деж-
+ные
+</td>
+<td rowspan="2">
+Про-
+визии
+</td>
+</tr>
+<tr>
+<td>
+Сомни-
+тель-
+ные 1
+кате-
+гории
+</td>
+<td>
+Сомни-
+тель-
+ные 2
+кате-
+гории
+</td>
+<td>
+Сомни-
+тель-
+ные 3
+кате-
+гории
+</td>
+<td>
+Сомни-
+тель-
+ные 4
+кате-
+гории
+</td>
+<td>
+Сомни-
+тель-
+ные 5
+кате-
+гории
+</td>
+</tr>
+<tr>
+<td>1</td>
+<td>
+Сельское
+хозяйство
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>1.1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>1.2</td>
+<td>
+Займы, по
+которым
+имеется
+просроченная
+задолженность
+по основному
+долгу и/или
+по начислен-
+ному воз-
+награждению,
+в том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>1.2.1</td>
+<td>
+От 1 до 7
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>1.2.2</td>
+<td>
+От 8 до 30
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>1.2.3</td>
+<td>
+От 31 до 60
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>1.2.4</td>
+<td>
+От 61 до 90
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>1.2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>
+Промышлен-
+ность
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.2</td>
+<td>
+Займы, по
+которым
+имеется
+просроченная
+задолженность
+по основному
+долгу и/или
+по начислен-
+ному воз-
+награждению,
+в том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.2.1</td>
+<td>
+От 1 до 7
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.2.2</td>
+<td>
+От 8 до 30
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.2.3</td>
+<td>
+От 31 до 60
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.2.4</td>
+<td>
+От 61 до 90
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Строительство</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.2</td>
+<td>
+Займы, по
+которым
+имеется
+просроченная
+задолженность по основному
+долгу и/или
+по начислен-
+ному воз-
+награждению,
+в том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.2.1</td>
+<td>
+От 1 до 7
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.2.2</td>
+<td>
+От 8 до 30
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.2.3</td>
+<td>
+От 31 до 60
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.2.4</td>
+<td>
+От 61 до 90
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Торговля</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.2</td>
+<td>
+Займы, по
+которым
+имеется
+просроченная
+задолженность
+по основному
+долгу и/или
+по начислен-
+ному воз-
+награждению,
+в том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.2.1</td>
+<td>
+От 1 до 7
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.2.2</td>
+<td>
+От 8 до 30
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.2.3</td>
+<td>
+От 31 до 60
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.2.4</td>
+<td>
+От 61 до 90
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td>
+Непроизвод-
+ственная
+сфера
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.2</td>
+<td>
+займы, по
+которым
+имеется
+просроченная
+задолженность
+по основному
+долгу и/или
+по начислен-
+ному вознаг-
+раждению, в
+том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.2.1</td>
+<td>
+От 1 до 7
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.2.2</td>
+<td>
+От 8 до 30
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.2.3</td>
+<td>
+От 31 до 60
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.2.4</td>
+<td>
+От 61 до 90
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>6</td>
+<td>Транспорт</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>6.1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>6.2</td>
+<td>
+займы, по
+которым
+имеется
+просроченная
+задолженность
+по основному
+долгу и/или
+по начислен-
+ному воз-
+награждению,
+в том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>6.2.1</td>
+<td>
+От 1 до 7
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>6.2.2</td>
+<td>
+От 8 до 30
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>6.2.3</td>
+<td>
+От 31 до 60
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>6.2.4</td>
+<td>
+От 61 до 90
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>6.2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>7</td>
+<td>Связь</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>7.1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>7.2</td>
+<td>
+Займы, по
+которым
+имеется
+просроченная
+задолженность
+по основному
+долгу и/или
+по начислен-
+ному воз-
+награждению,
+в том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>7.2.1</td>
+<td>
+От 1 до 7
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>7.2.2</td>
+<td>
+От 8 до 30
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>7.2.3</td>
+<td>
+От 31 до 60
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>7.2.4</td>
+<td>
+От 61 до 90
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>7.2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>8</td>
+<td>
+Индивидуаль-
+ная деятель-
+ность
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>8.1</td>
+<td>
+займы, по
+которым
+просроченная
+задолженность
+отсутствует
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>8.2</td>
+<td>
+займы, по
+которым
+имеется
+просроченная
+задолженность
+по основному
+долгу и/или
+по начислен-
+ному воз-
+награждению,
+в том числе:
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>8.2.1</td>
+<td>
+От 1 до 7
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>8.2.2</td>
+<td>
+От 8 до 30
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>8.2.3</td>
+<td>
+От 31 до 60
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>8.2.4</td>
+<td>
+От 61 до 90
+дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>8.2.5</td>
+<td>Более 90 дней</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>9</td>
+<td>Всего</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+
+Пояснение по заполнению Таблицы Займы, по которым имеется просроченная задолженность по основному долгу и/или по начисленному вознаграждению. При заполнении Таблицы Стандартные и классифицированные банковские займы по отраслям, укрупнение по отраслям необходимо осуществлять согласно нижеследующей таблице:
+
+<table>
+<tr>
+<td>группировка</td>
+<td>Виды экономической деятельности</td>
+<td>код</td>
+<td>Отрасль</td>
+</tr>
+<tr>
+<td></td>
+<td>
+Сельское хозяйство, охота и
+лесное хозяйство
+</td>
+<td>01-02</td>
+<td rowspan="5">
+Сельское
+хозяйство
+</td>
+</tr>
+<tr>
+<td>01</td>
+<td>
+Сельское хозяйство, охота и
+предоставление услуг в этих
+областях
+</td>
+<td></td>
+</tr>
+<tr>
+<td>02</td>
+<td>
+Лесное хозяйство и
+предоставление услуг в этой
+области
+</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Рыболовство, рыбоводство</td>
+<td>05</td>
+</tr>
+<tr>
+<td>05</td>
+<td>
+Рыболовство, рыбоводство и
+предоставление услуг в этих
+областях
+</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Горнодобывающая промышленность</td>
+<td>10-14</td>
+<td rowspan="49">Промышленность</td>
+</tr>
+<tr>
+<td></td>
+<td>
+Добыча топливно-энергетических
+полезных ископаемых
+</td>
+<td>10-12</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Добыча угля, лигнита и торфа</td>
+<td></td>
+</tr>
+<tr>
+<td>11</td>
+<td>
+Добыча сырой нефти и природного
+газа; предоставление услуг в
+этих областях
+</td>
+<td></td>
+</tr>
+<tr>
+<td>12</td>
+<td>Добыча урановой и ториевой руд</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>
+Горнодобывающая промышленность,
+кроме добычи
+топливно-энергетических полезных
+ископаемых
+</td>
+<td>13-14</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Добыча металлических руд</td>
+<td></td>
+</tr>
+<tr>
+<td>14</td>
+<td>
+Прочие отрасли горнодобывающей
+промышленности
+</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Обрабатывающая промышленность</td>
+<td>15-26</td>
+</tr>
+<tr>
+<td></td>
+<td>
+Производство пищевых продуктов,
+включая напитки, и табака
+</td>
+<td>15-16</td>
+</tr>
+<tr>
+<td>15</td>
+<td>
+Производство пищевых продуктов,
+включая напитки
+</td>
+<td></td>
+</tr>
+<tr>
+<td>16</td>
+<td>Производство табачных изделий</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>
+Текстильная и швейная
+промышленность
+</td>
+<td>17-18</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Текстильное производство</td>
+<td></td>
+</tr>
+<tr>
+<td>18</td>
+<td>
+Производство одежды; выделка и
+крашение меха
+</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>
+Производство кожи, изделий из
+кожи и производство обуви
+</td>
+<td>19</td>
+</tr>
+<tr>
+<td>19</td>
+<td>
+Производство кожи, изделий из
+кожи и производство обуви
+</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>
+Обработка древесины и
+производство изделий из дерева
+</td>
+<td>20</td>
+</tr>
+<tr>
+<td>20</td>
+<td>
+Обработка древесины и
+производство изделий из дерева и
+пробки, кроме мебели
+</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>
+Целлюлозно-бумажная
+промышленность; издательское
+дело
+</td>
+<td>21-22</td>
+</tr>
+<tr>
+<td>21</td>
+<td>
+Производство бумажной массы,
+бумаги, картона и изделий из них
+</td>
+<td></td>
+</tr>
+<tr>
+<td>22</td>
+<td>
+Издательская и полиграфическая
+деятельность, тиражирование
+записанных носителей информации
+</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>
+Производство кокса,
+нефтепродуктов и ядерных
+материалов
+</td>
+<td>23</td>
+</tr>
+<tr>
+<td>23</td>
+<td>
+Производство кокса,
+нефтепродуктов и ядерных
+материалов
+</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Химическая промышленность</td>
+<td>24</td>
+</tr>
+<tr>
+<td>24</td>
+<td>Химическая промышленность</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>
+Производство резиновых и
+пластмассовых изделий
+</td>
+<td>25</td>
+</tr>
+<tr>
+<td>25</td>
+<td>
+Производство резиновых и
+пластмассовых изделий
+</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>
+Производство прочих
+неметаллических минеральных
+продуктов
+</td>
+<td>26</td>
+</tr>
+<tr>
+<td>26</td>
+<td>
+Производство прочих
+неметаллических минеральных
+продуктов
+</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>
+Металлургическая промышленность
+и производство готовых
+металлических изделий
+</td>
+<td>27-28</td>
+</tr>
+<tr>
+<td>27</td>
+<td>Металлургическая промышленность</td>
+<td></td>
+</tr>
+<tr>
+<td>28</td>
+<td>
+Производство готовых
+металлических изделий
+</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>
+Производство машин и
+оборудования
+</td>
+<td>29</td>
+</tr>
+<tr>
+<td>29</td>
+<td>
+Производство машин и
+оборудования
+</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>
+Производство
+электрооборудования,
+электронного и оптического
+оборудования
+</td>
+<td>30-33</td>
+</tr>
+<tr>
+<td>30</td>
+<td>
+Производство офисного
+оборудования и вычислительной
+техники
+</td>
+<td></td>
+</tr>
+<tr>
+<td>31</td>
+<td>
+Производство электрических машин
+и электрооборудования
+</td>
+<td></td>
+</tr>
+<tr>
+<td>32</td>
+<td>
+Производство аппаратуры для
+радио, телевидения и связи
+</td>
+<td></td>
+</tr>
+<tr>
+<td>33</td>
+<td>
+Производство изделий медицинской
+техники, средств измерений,
+оптических приборов и
+аппаратуры, часов
+</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>
+Производство транспортных
+средств и оборудования
+</td>
+<td>34-35</td>
+</tr>
+<tr>
+<td>34</td>
+<td>
+Производство автомобилей,
+прицепов и полуприцепов
+</td>
+<td></td>
+</tr>
+<tr>
+<td>35</td>
+<td>
+Производство прочих транспортных
+средств
+</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Прочие отрасли промышленности</td>
+<td>36-37</td>
+</tr>
+<tr>
+<td>36</td>
+<td>
+Производство мебели и прочей
+продукции, не включенной в
+другие группировки
+</td>
+<td></td>
+</tr>
+<tr>
+<td>37</td>
+<td>Обработка вторичного сырья</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>
+Производство и распределение
+электроэнергии, газа и воды
+</td>
+<td>40-41</td>
+</tr>
+<tr>
+<td>40</td>
+<td>
+Производство и распределение
+электроэнергии, газа, пара и
+горячей воды
+</td>
+<td></td>
+</tr>
+<tr>
+<td>41</td>
+<td>
+Сбор, очистка и распределение
+воды
+</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Строительство</td>
+<td>45</td>
+<td rowspan="2">Строительство</td>
+</tr>
+<tr>
+<td>45</td>
+<td>Строительство</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>
+Торговля, ремонт автомобилей,
+бытовых изделий и предметов
+личного пользования
+</td>
+<td>50-52</td>
+<td rowspan="4">Торговля</td>
+</tr>
+<tr>
+<td>50</td>
+<td>
+Торговля автомобилями и
+мотоциклами, их техническое
+обслуживание и ремонт
+</td>
+<td></td>
+</tr>
+<tr>
+<td>51</td>
+<td>
+Оптовая торговля и торговля
+через агентов, кроме торговли
+автомобилями и мотоциклами
+</td>
+<td></td>
+</tr>
+<tr>
+<td>52</td>
+<td>
+Розничная торговля, кроме
+торговли автомобилями и
+мотоциклами; ремонт бытовых
+изделий и предметов личного
+пользования
+</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Гостиницы и рестораны</td>
+<td>55</td>
+<td rowspan="2">
+Непроизводст-
+венная сфера
+</td>
+</tr>
+<tr>
+<td>55</td>
+<td>
+Предоставление услуг гостиницами
+и ресторанами
+</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Транспорт и связь</td>
+<td>60-64</td>
+<td rowspan="5">Транспорт</td>
+</tr>
+<tr>
+<td>60</td>
+<td>
+Деятельность сухопутного
+транспорта
+</td>
+<td></td>
+</tr>
+<tr>
+<td>61</td>
+<td>Деятельность водного транспорта</td>
+<td></td>
+</tr>
+<tr>
+<td>62</td>
+<td>
+Деятельность воздушного
+транспорта
+</td>
+<td></td>
+</tr>
+<tr>
+<td>63</td>
+<td>
+Вспомогательная и дополнительная
+транспортная деятельность
+</td>
+<td></td>
+</tr>
+<tr>
+<td>64</td>
+<td>Связь</td>
+<td></td>
+<td>Связь</td>
+</tr>
+<tr>
+<td></td>
+<td>
+Операции с недвижимым
+имуществом, аренда и
+предоставление услуг
+потребителям
+</td>
+<td>70-74</td>
+<td rowspan="14">
+Непроизводст-
+венная сфера
+</td>
+</tr>
+<tr>
+<td>70</td>
+<td>Операции с недвижимым имуществом</td>
+<td></td>
+</tr>
+<tr>
+<td>71</td>
+<td>
+Аренда машин и оборудования без
+оператора и прокат бытовых
+изделий и предметов личного
+пользования
+</td>
+<td></td>
+</tr>
+<tr>
+<td>72</td>
+<td>
+Деятельность, связанная с
+вычислительной техникой
+</td>
+<td></td>
+</tr>
+<tr>
+<td>73</td>
+<td>Исследования и разработки</td>
+<td></td>
+</tr>
+<tr>
+<td>74</td>
+<td>
+Предоставление прочих видов
+услуг потребителям
+</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Образование</td>
+<td>80</td>
+</tr>
+<tr>
+<td>80</td>
+<td>Образование</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>
+Здравоохранение и предоставление
+социальных услуг
+</td>
+<td>85</td>
+</tr>
+<tr>
+<td>85</td>
+<td>
+Здравоохранение и предоставление
+социальных услуг
+</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>
+Предоставление коммунальных,
+социальных и персональных услуг
+</td>
+<td>90-93</td>
+</tr>
+<tr>
+<td>90</td>
+<td>
+Удаление сточных вод, отходов и
+аналогичная деятельность
+</td>
+<td></td>
+</tr>
+<tr>
+<td>91</td>
+<td>
+Деятельность общественных
+объединений
+</td>
+<td></td>
+</tr>
+<tr>
+<td>92</td>
+<td>
+Деятельность по организации
+отдыха и развлечений, культуры и
+спорта
+</td>
+<td></td>
+</tr>
+<tr>
+<td>93</td>
+<td>
+Предоставление индивидуальных
+услуг
+</td>
+<td></td>
+<td rowspan="5">
+Индивидуальная
+деятельность
+</td>
+</tr>
+<tr>
+<td></td>
+<td>
+Деятельность домашних хозяйств,
+нанимающих домашнюю прислугу и
+производящих товары и услуги для
+собственного потребления
+</td>
+<td>95-97</td>
+</tr>
+<tr>
+<td>95</td>
+<td>
+Деятельность домашних хозяйств,
+нанимающих домашнюю прислугу
+</td>
+<td></td>
+</tr>
+<tr>
+<td>96</td>
+<td>
+Деятельность домашних хозяйств
+по производству товаров для
+собственного потребления
+</td>
+<td></td>
+</tr>
+<tr>
+<td>97</td>
+<td>
+Деятельность домашних хозяйств
+по производству услуг для
+собственного потребления
+</td>
+<td></td>
+</tr>
+</table>
 
 > *Приложение 19*  
 > *к Правилам представления*  
 > *отчетности банками второго уровня*  
 > *Республики Казахстан*
 
-> *Сноска. Приложение 19 в редакции постановления Правления Агентства РК по регулированию и надзору финансового рынка и финансовых организаций от 28.04.2008 N 59 (порядок введения в действие см. п. 2 ).*
+> *Сноска. Приложение 19 в редакции постановления Правления Агентства РК по регулированию и надзору финансового рынка и финансовых организаций от 28.04.2008 N 59 (порядок введения в действие см. п. 2 ); с изменениями, внесенными постановлением Правления Агентства РК по регулированию и надзору финансового рынка и финансовых организаций от 02.10.2008 N 149 (порядок введения в действие см. п. 2 ).*
 
 ## Сведения о займах с просроченной задолженностью
 
@@ -21757,11 +25193,12 @@ _________________________________________
 просрочен-
 ная задол-
 женность
-как по
+по
 основному
-долгу, так
-и по на-
-численному
+долгу и
+(или) по
+начис-
+ленному
 вознаг-
 раждению)
 </td>
@@ -21817,12 +25254,15 @@ _________________________________________
 </tr>
 <tr>
 <td>
-Сумма займов,
-по которым
+Займы, по
+которым
+отсутствует
 просроченная
 задолженность
-составляет от
-0 до 30 дней
+по основному
+долгу и/или
+начисленному
+вознаграждению
 </td>
 <td></td>
 <td></td>
@@ -21841,7 +25281,7 @@ _________________________________________
 просроченная
 задолженность
 составляет от
-30 до 60 дней
+1 до 7 дней
 </td>
 <td></td>
 <td></td>
@@ -21860,7 +25300,7 @@ _________________________________________
 просроченная
 задолженность
 составляет от
-60 до 90 дней
+8 до 30 дней
 </td>
 <td></td>
 <td></td>
@@ -21879,7 +25319,45 @@ _________________________________________
 просроченная
 задолженность
 составляет от
-90 до 180 дней
+31 до 60 дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>
+Сумма займов,
+по которым
+просроченная
+задолженность
+составляет от
+61 до 90 дней
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>
+Сумма займов,
+по которым
+просроченная
+задолженность
+составляет от
+91 до 180 дней
 </td>
 <td></td>
 <td></td>
@@ -21911,7 +25389,10 @@ _________________________________________
 <td></td>
 </tr>
 <tr>
-<td>Итого:</td>
+<td>
+Итого ссудный
+портфель
+</td>
 <td></td>
 <td></td>
 <td></td>
@@ -21944,7 +25425,7 @@ _________________________________________
 > *к Правилам представления отчетности*  
 > *банками второго уровня Республики Казахстан*
 
-> *Сноска. Правила дополнены приложением 20 в соответствии с постановлением Правления Агентства РК по регулированию и надзору финансового рынка и финансовых организаций от 26.02.2008 N 18 (порядок введения в действие см. п. 2 ).*
+> *Сноска. Правила дополнены приложением 20 в соответствии с постановлением Правления Агентства РК по регулированию и надзору финансового рынка и финансовых организаций от 26.02.2008 N 18 (порядок введения в действие см. п. 2 ); с изменениями, внесенными постановлением Правления Агентства РК по регулированию и надзору финансового рынка и финансовых организаций от 02.10.2008 N 149 (порядок введения в действие см. п. 2 ).*
 
 ## Сведения по остаткам на балансовых счетах за вычетом специальных резервов (провизий)
 
@@ -22501,6 +25982,15 @@ _________________________________________
 </tr>
 <tr>
 <td>
+Деньги, принятые в качестве
+обеспечения (заклад, задаток)
+обязательств клиентов
+</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>
 Займы, полученные от Правительства
 Республики Казахстан и местных
 органов власти Республики Казахстан
@@ -22652,35 +26142,14 @@ _________________________________________
 </tr>
 <tr>
 <td>
-Резервы переоценки прошлых лет
-иностранной валюты
+Резервы (провизии) на общебанковские
+риски
 </td>
 <td></td>
 <td></td>
 </tr>
 <tr>
-<td>
-Резервы переоценки прошлых лет
-аффинированных драгоценных металлов
-</td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Резервы переоценки прошлых лет
-займов в тенге с фиксацией валютного
-эквивалента займов
-</td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>
-Резервы переоценки прошлых лет
-вкладов в тенге с фиксацией
-валютного эквивалента вкладов
-</td>
+<td>Корректировка на гиперинфляцию</td>
 <td></td>
 <td></td>
 </tr>
@@ -24853,9 +28322,9 @@ _________________________________________
 > *к Правилам представления отчетности*  
 > *банками второго уровня Республики Казахстан*
 
-> *Сноска. Правила дополнены приложением 25 в соответствии с постановлением Правления Агентства РК по регулированию и надзору финансового рынка и финансовых организаций от 26.02.2008 N 18 (порядок введения в действие см. п. 2 ).*
+> *Сноска. Правила дополнены приложением 25 в соответствии с постановлением Правления Агентства РК по регулированию и надзору финансового рынка и финансовых организаций от 26.02.2008 N 18 (порядок введения в действие см. п. 2 ); с изменениями, внесенными постановлением Правления Агентства РК по регулированию и надзору финансового рынка и финансовых организаций от 02.10.2008 N 149 (порядок введения в действие см. п. 2 ).*
 
-## Информация о просроченной задолженности
+## Займы с просроченной задолженностью по основному долгу и (или) начисленному вознаграждению, выданные на строительство и приобретение недвижимости
 
 _________________________________________
 
@@ -24867,87 +28336,36 @@ _________________________________________
 
 <table>
 <tr>
-<td rowspan="2">Наименование</td>
-<td colspan="2">до 30 дней</td>
-<td colspan="2">30-60 дней</td>
-<td colspan="2">60-90 дней</td>
-<td colspan="2">
+<td>Наименование</td>
+<td>1 - 7 дней</td>
+<td>8 - 30 дней</td>
+<td>31 - 60 дней</td>
+<td>
+61 - 90
+дней
+</td>
+<td>
 более
 90 дней
 </td>
-<td colspan="2">Всего</td>
+<td>Всего</td>
 </tr>
 <tr>
 <td>
-По
-ос-
-нов-
-ному
-долгу
+Всего займы с
+просроченной
+задолженностью
+по основному
+долгу и/или
+начисленному
+вознаграждению
 </td>
-<td>
-По
-воз-
-наг-
-раж-
-дению
-</td>
-<td>
-По
-ос-
-нов-
-ному
-долгу
-</td>
-<td>
-По
-воз-
-наг-
-раж-
-дению
-</td>
-<td>
-По
-ос-
-нов-
-ному
-долгу
-</td>
-<td>
-По
-воз-
-наг-
-раж-
-дению
-</td>
-<td>
-По
-ос-
-нов-
-ному
-долгу
-</td>
-<td>
-По
-воз-
-наг-
-раж-
-дению
-</td>
-<td>
-По
-ос-
-нов-
-ному
-долгу
-</td>
-<td>
-По
-воз-
-наг-
-раж-
-дению
-</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>
@@ -24967,10 +28385,6 @@ _________________________________________
 <td></td>
 <td></td>
 <td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 </tr>
 <tr>
 <td>
@@ -24978,10 +28392,6 @@ _________________________________________
 лицам, в том
 числе:
 </td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 <td></td>
 <td></td>
 <td></td>
@@ -25001,20 +28411,12 @@ _________________________________________
 <td></td>
 <td></td>
 <td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 </tr>
 <tr>
 <td>
 на долевое
 строительство
 </td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 <td></td>
 <td></td>
 <td></td>
@@ -25037,10 +28439,6 @@ _________________________________________
 <td></td>
 <td></td>
 <td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 </tr>
 <tr>
 <td>
@@ -25048,10 +28446,6 @@ _________________________________________
 жилищные займы,
 из них:
 </td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 <td></td>
 <td></td>
 <td></td>
@@ -25069,10 +28463,6 @@ _________________________________________
 Республике
 Казахстан
 </td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 <td></td>
 <td></td>
 <td></td>
@@ -25098,10 +28488,6 @@ _________________________________________
 <td></td>
 <td></td>
 <td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 </tr>
 <tr>
 <td>
@@ -25109,10 +28495,6 @@ _________________________________________
 лицам, в том
 числе:
 </td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 <td></td>
 <td></td>
 <td></td>
@@ -25133,20 +28515,12 @@ _________________________________________
 <td></td>
 <td></td>
 <td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 </tr>
 <tr>
 <td>
 коммерческой
 недвижимости
 </td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 <td></td>
 <td></td>
 <td></td>
@@ -25165,20 +28539,12 @@ _________________________________________
 <td></td>
 <td></td>
 <td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 </tr>
 <tr>
 <td>
 прочей
 недвижимости
 </td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 <td></td>
 <td></td>
 <td></td>
@@ -25198,20 +28564,12 @@ _________________________________________
 <td></td>
 <td></td>
 <td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 </tr>
 <tr>
 <td>
 коммерческой
 недвижимости
 </td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 <td></td>
 <td></td>
 <td></td>
@@ -25230,10 +28588,6 @@ _________________________________________
 <td></td>
 <td></td>
 <td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 </tr>
 <tr>
 <td>
@@ -25246,20 +28600,12 @@ _________________________________________
 <td></td>
 <td></td>
 <td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 </tr>
 <tr>
 <td>
 ипотечные
 жилищные займы
 </td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 <td></td>
 <td></td>
 <td></td>
@@ -25281,20 +28627,12 @@ _________________________________________
 <td></td>
 <td></td>
 <td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 </tr>
 <tr>
 <td>
 коммерческой
 недвижимости
 </td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 <td></td>
 <td></td>
 <td></td>
@@ -25313,20 +28651,12 @@ _________________________________________
 <td></td>
 <td></td>
 <td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 </tr>
 <tr>
 <td>
 прочей
 недвижимости
 </td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 <td></td>
 <td></td>
 <td></td>
@@ -25347,10 +28677,6 @@ _________________________________________
 <td></td>
 <td></td>
 <td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 </tr>
 <tr>
 <td>
@@ -25359,10 +28685,6 @@ _________________________________________
 жилой
 недвижимости
 </td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 <td></td>
 <td></td>
 <td></td>
@@ -25383,10 +28705,6 @@ _________________________________________
 <td></td>
 <td></td>
 <td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 </tr>
 <tr>
 <td>
@@ -25401,10 +28719,6 @@ _________________________________________
 <td></td>
 <td></td>
 <td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 </tr>
 <tr>
 <td>
@@ -25412,10 +28726,6 @@ _________________________________________
 земельных
 участков
 </td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 <td></td>
 <td></td>
 <td></td>
@@ -25437,10 +28747,6 @@ _________________________________________
 <td></td>
 <td></td>
 <td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 </tr>
 <tr>
 <td>
@@ -25448,10 +28754,6 @@ _________________________________________
 оборотных
 средств
 </td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 <td></td>
 <td></td>
 <td></td>
@@ -25467,10 +28769,6 @@ _________________________________________
 <td></td>
 <td></td>
 <td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 </tr>
 <tr>
 <td>
@@ -25478,10 +28776,6 @@ _________________________________________
 займы без
 обеспечения
 </td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 <td></td>
 <td></td>
 <td></td>
@@ -25505,10 +28799,6 @@ _________________________________________
 <td></td>
 <td></td>
 <td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 </tr>
 <tr>
 <td>
@@ -25516,10 +28806,6 @@ _________________________________________
 займы под залог
 недвижимости
 </td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 <td></td>
 <td></td>
 <td></td>
@@ -25543,12 +28829,10 @@ _________________________________________
 <td></td>
 <td></td>
 <td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 </tr>
 </table>
+
+Указывается сумма займов, по которым имеется просроченная задолженность по основному долгу и/или по начисленному вознаграждению (аналогично приложению 19 к Правилам)
 
 Руководитель: _________________ ___________
 
@@ -25570,7 +28854,7 @@ _________________________________________
 > *к Правилам представления отчетности*  
 > *банками второго уровня Республики Казахстан*
 
-> *Сноска. Правила дополнены приложением 26 в соответствии с постановлением Правления Агентства РК по регулированию и надзору финансового рынка и финансовых организаций от 26.02.2008 N 18 (порядок введения в действие см. п. 2 ).*
+> *Сноска. Правила дополнены приложением 26 в соответствии с постановлением Правления Агентства РК по регулированию и надзору финансового рынка и финансовых организаций от 26.02.2008 N 18 (порядок введения в действие см. п. 2 ); с изменениями, внесенными постановлением Правления Агентства РК по регулированию и надзору финансового рынка и финансовых организаций от 02.10.2008 N 149 (порядок введения в действие см. п. 2 ).*
 
 ## Сведения по объему погашения по займам и объему выплат по совокупным обязательствам в следующем отчетном месяце
 
@@ -25585,15 +28869,25 @@ _________________________________________
 <table>
 <tr>
 <td>
-Объем погашения по займам
-в следующем отчетном месяце
+Объем погашения
+по займам
+в следующем
+отчетном месяце
 </td>
 <td>
-Объем выплат по совокупным обязательствам
-в следующем отчетном месяце
+Объем погашений по
+прочим активам в
+следующем отчетном
+месяце
+</td>
+<td>
+Объем выплат по совокупным
+обязательствам в следующем
+отчетном месяце
 </td>
 </tr>
 <tr>
+<td></td>
 <td></td>
 <td></td>
 </tr>
@@ -25824,304 +29118,367 @@ _________________________________________
 
 (наименование банка)
 
-по состоянию на "_____" "____________________" 200__ года
+по состоянию на «_____» «____________________» 200__ года
 
 (в тысячах тенге)
 
 <table>
 <tr>
-<td>Наименование статьи</td>
-<td>Сумма</td>
+<td rowspan="2">Наименование статьи</td>
+<td rowspan="2">Всего</td>
+<td colspan="3">в том числе:</td>
+</tr>
+<tr>
+<td>со сроком до 6 месяцев</td>
+<td>со сроком более 6 месяцев</td>
+<td>без срока</td>
 </tr>
 <tr>
 <td>Гарантии и аккредитивы:</td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
 <td>Гарантии:</td>
 <td></td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>выданным</td>
 <td></td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>полученным</td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
 <td>Аккредитивы:</td>
 <td></td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>выданным</td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
 <td>полученным</td>
 <td></td>
-</tr>
-<tr>
-<td>
-Обязательства по размещению и
-получению вкладов/займов в будущем:
-</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
-<td>
-Будущие обязательства по
-предоставляемым займам
-</td>
+<td>Обязательства по размещению и получению вкладов/займов в будущем:</td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
-<td>
-Будущие обязательства по
-размещаемым вкладам
-</td>
+<td>Будущие обязательства по предоставляемым займам</td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
-<td>
-Будущие обязательства по получаемым
-займам
-</td>
+<td>Будущие обязательства по размещаемым вкладам</td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
-<td>
-Будущие обязательства по получаемым
-вкладам
-</td>
+<td>Будущие обязательства по получаемым займам</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Будущие обязательства по получаемым вкладам</td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
 <td>Условные обязательства по векселям</td>
 <td></td>
-</tr>
-<tr>
-<td>
-Обязательства по форфейтинговым
-операциям
-</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
-<td>
-Обязательства по неподвижным счетам
-клиентов
-</td>
+<td>Обязательства по форфейтинговым операциям</td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
-<td>
-Обязательства по продаже ценных
-бумаг
-</td>
+<td>Обязательства по неподвижным счетам клиентов</td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
-<td>
-Обязательства по покупке ценных
-бумаг
-</td>
+<td>Обязательства по продаже ценных бумаг</td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
-<td>
-Позиция банка по сделкам с
-аффинированными драгметаллам
-</td>
+<td>Обязательства по покупке ценных бумаг</td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
-<td>
-Позиция банка по сделкам в
-иностранной валют
-</td>
+<td>Позиция банка по сделкам с аффинированными драгметаллам</td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
-<td>
-Приобретенное соглашение о будущем
-вознаграждении
-</td>
+<td>Позиция банка по сделкам с иностранной валют</td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
-<td>
-Производные финансовые инструменты
-(в целях хеджирования)
-</td>
+<td>Приобретенное соглашение о будущем вознаграждении</td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
-<td>
-Обязательства по покупке финансовых
-фьючерсов
-</td>
+<td>Производные финансовые инструменты (в целях хеджирования)</td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
-<td>
-Обязательства по продаже финансовых
-фьючерсов
-</td>
+<td>Обязательства по покупке финансовых фьючерсов</td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
-<td>
-Покупка иностранной валюты
-&quot;форвард&quot;
-</td>
+<td>Обязательства по продаже финансовых фьючерсов</td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
-<td>
-Продажа иностранной валюты
-&quot;форвард&quot;
-</td>
+<td>Покупка иностранной валюты &quot;форвард&quot;</td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
-<td>
-Приобретенные опционные контракты
-&quot;колл&quot;
-</td>
+<td>Продажа иностранной валюты &quot;форвард&quot;</td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
-<td>
-Приобретенные опционные контракты
-&quot;пут&quot;
-</td>
+<td>Приобретенные опционные контракты &quot;колл&quot;</td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
-<td>Проданные опционные контракты &quot;пут&quot;</td>
+<td>Приобретенные опционные контракты &quot;пут&quot;</td>
 <td></td>
-</tr>
-<tr>
-<td>
-Проданные опционные контракты
-&quot;колл&quot;
-</td>
 <td></td>
-</tr>
-<tr>
-<td>Плавающий процентный своп</td>
 <td></td>
-</tr>
-<tr>
-<td>Фиксированный процентный своп</td>
-<td></td>
-</tr>
-<tr>
-<td>Приобретенный валютный своп</td>
-<td></td>
-</tr>
-<tr>
-<td>Проданный валютный своп</td>
-<td></td>
-</tr>
-<tr>
-<td>
-Условные обязательства по прочим
-производным инструментам
-</td>
-<td></td>
-</tr>
-<tr>
-<td>
-Производные финансовые инструменты
-(в прочих целях)
-</td>
-<td></td>
-</tr>
-<tr>
-<td>
-Обязательства по покупке финансовых
-фьючерсов
-</td>
-<td></td>
-</tr>
-<tr>
-<td>
-Обязательства по продаже финансовых
-фьючерсов
-</td>
-<td></td>
-</tr>
-<tr>
-<td>
-Покупка иностранной валюты
-&quot;форвард&quot;
-</td>
-<td></td>
-</tr>
-<tr>
-<td>
-Продажа иностранной валюты
-&quot;форвард&quot;
-</td>
-<td></td>
-</tr>
-<tr>
-<td>
-Приобретенные опционные контракты
-&quot;колл&quot;
-</td>
 <td></td>
 </tr>
 <tr>
 <td>Проданные опционные контракты &quot;пут&quot;</td>
 <td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Проданные опционные контракты &quot;колл&quot;</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>Плавающий процентный своп</td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
 <td>Фиксированный процентный своп</td>
 <td></td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>Приобретенный валютный своп</td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
 <td>Проданный валютный своп</td>
 <td></td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
-<td>
-Условные обязательства по прочим
-производным инструментам
-</td>
+<td>Условные обязательства по прочим производным инструментам</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Производные финансовые инструменты (в прочих целях)</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Обязательства по покупке финансовых фьючерсов</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Обязательства по продаже финансовых фьючерсов</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Покупка иностранной валюты &quot;форвард&quot;</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Продажа иностранной валюты &quot;форвард&quot;</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Приобретенные опционные контракты &quot;колл&quot;</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Проданные опционные контракты &quot;пут&quot;</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Плавающий процентный своп</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Фиксированный процентный своп</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Приобретенный валютный своп</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Проданный валютный своп</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Условные обязательства по прочим производным инструментам</td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
 <td>Прочие условные требования</td>
 <td></td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 </table>
 
-Руководитель: ________________ _________
+Руководитель: _______________________________ ________________
 
 (фамилия и имя) (подпись)
 
-Главный бухгалтер: _________________ ____________
+Главный бухгалтер: __________________________ ________________
 
 (фамилия и имя) (подпись)
 
-Исполнитель: _________________________ __________ ________________
+Исполнитель: _________________________ ______________ _________________
 
 (должность, фамилия и имя) (подпись) (номер телефона)
 
-Дата подписания отчета "____" ___________ 200 __ года.
+Дата подписания отчета «____» ___________200 __ года.
 
-Место для печати
+Место для печати.
 
 > *Приложение 2*  
 > *к постановлению Правления*  
