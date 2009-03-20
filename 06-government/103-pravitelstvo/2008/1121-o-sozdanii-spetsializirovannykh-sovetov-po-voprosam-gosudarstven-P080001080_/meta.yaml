@@ -18,9 +18,17 @@ versions:
   languages:
   - kaz
   - rus
+- date: 2009-03-20
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: P090000360_
 version_date:
-  kaz: 2008-11-21
-  rus: 2008-11-21
+  kaz: 2009-03-20
+  rus: 2009-03-20
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/42357/kaz/21.11.2008
-  rus: https://zan.gov.kz/client/#!/doc/42357/rus/21.11.2008
+  kaz: https://zan.gov.kz/client/#!/doc/42357/kaz/20.03.2009
+  rus: https://zan.gov.kz/client/#!/doc/42357/rus/20.03.2009
+caused_by:
+  code: P090000360_
