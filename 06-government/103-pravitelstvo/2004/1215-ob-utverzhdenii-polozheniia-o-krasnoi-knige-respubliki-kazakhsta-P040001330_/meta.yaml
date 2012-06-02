@@ -24,3 +24,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/22180/kaz/15.12.2004
   rus: https://zan.gov.kz/client/#!/doc/22180/rus/15.12.2004
+repealed_on: 2012-08-25
+repealed_by:
+  code: '65918'
+  key: P1200000734
+  requisite: Постановление Правительства Республики Казахстан от 2 июня 2012 года № 734.
+  title:
+    rus: Об утверждении Правил ведения Красной книги Республики Казахстан
+    kaz: Қазақстан Республикасының Қызыл кiтабын жүргізу қағидаларын бекiту туралы
+  link: https://zan.gov.kz/client/#!/doc/65918/rus
