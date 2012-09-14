@@ -1,0 +1,26 @@
+key: P1200001200
+akn: /akn/kz/act/2012-09-14/P1200001200
+act_code: '67586'
+requisite: Постановление Правительства Республики Казахстан от 14 сентября 2012 года № 1200
+title:
+  rus: Вопросы Министерства финансов Республики Казахстан
+  kaz: Қазақстан Республикасы Қаржы министрлігінің кейбір мәселелері туралы
+form: ПОСТ
+type_codes:
+- ИЗМ
+- ПОСТ
+approved_on: 2012-09-14
+in_force_from: 2012-09-14
+approved_by:
+- '103000000000'
+versions:
+- date: 2012-09-14
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2012-09-14
+  rus: 2012-09-14
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/67586/kaz/14.09.2012
+  rus: https://zan.gov.kz/client/#!/doc/67586/rus/14.09.2012
