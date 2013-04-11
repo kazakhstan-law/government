@@ -1,0 +1,26 @@
+key: P1300000339
+akn: /akn/kz/act/2013-04-11/P1300000339
+act_code: '71976'
+requisite: Постановление Правительства Республики Казахстан от 11 апреля 2013 года № 339
+title:
+  rus: О некоторых вопросах акционерного общества "КазАвтоТранс"
+  kaz: '"ҚазАвтоКөлік" акционерлік қоғамының кейбір мәселелері туралы'
+form: ПОСТ
+type_codes:
+- ИЗМ
+- ПОСТ
+approved_on: 2013-04-11
+in_force_from: 2013-04-11
+approved_by:
+- '103000000000'
+versions:
+- date: 2013-04-11
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2013-04-11
+  rus: 2013-04-11
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/71976/kaz/11.04.2013
+  rus: https://zan.gov.kz/client/#!/doc/71976/rus/11.04.2013
