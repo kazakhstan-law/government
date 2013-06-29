@@ -24,33 +24,33 @@
 
 <a id="para_20"></a>
 
-20. Для разъяснения порядка обжалования действий (бездействия) должностного лица уполномоченного органа или работника ЦОН и оказания содействия в подготовке жалобы получатель государственной услуги обращается к руководству уполномоченного органа или ЦОН по адресам и телефонам, указанным в приложениях 1 и 2 к настоящему стандарту.
+20\. Для разъяснения порядка обжалования действий (бездействия) должностного лица уполномоченного органа или работника ЦОН и оказания содействия в подготовке жалобы получатель государственной услуги обращается к руководству уполномоченного органа или ЦОН по адресам и телефонам, указанным в приложениях 1 и 2 к настоящему стандарту.
 
-    Информацию о порядке обжалования можно получить по телефону информационно-справочной службы call-центра «электронного правительства» 1414.
+Информацию о порядке обжалования можно получить по телефону информационно-справочной службы call-центра «электронного правительства» 1414.
 
 <a id="para_21"></a>
 
-21. В случае несогласия с результатами оказанной государственной услуги, жалоба на бумажном носителе подается на имя председателя Комитета транспортного контроля Министерства транспорта и коммуникаций Республики Казахстан в рабочие дни с 9.00 часов до 18.30 часов, за исключением выходных и праздничных дней, с перерывом на обед с 13.00 до 14.30 по адресу: 010000, город Астана, проспект Кабанбай батыра 32/1, здание «Транспорт Тауэр», адрес электронной почты: ktk@mtc.gov.kz.
+21\. В случае несогласия с результатами оказанной государственной услуги, жалоба на бумажном носителе подается на имя председателя Комитета транспортного контроля Министерства транспорта и коммуникаций Республики Казахстан в рабочие дни с 9.00 часов до 18.30 часов, за исключением выходных и праздничных дней, с перерывом на обед с 13.00 до 14.30 по адресу: 010000, город Астана, проспект Кабанбай батыра 32/1, здание «Транспорт Тауэр», адрес электронной почты: ktk@mtc.gov.kz.
 
 <a id="para_22"></a>
 
-22. В случае некорректного обслуживания работником ЦОН, жалоба подается на имя руководителя ЦОН по адресам и телефонам, указанным в приложении 2 к настоящему стандарту либо по адресу: 010000, город Астана, проспект Республики, дом № 43 «А», телефон: 8 (7172) 94-99-95, интернет-ресурс: www.con.gov.kz.
+22\. В случае некорректного обслуживания работником ЦОН, жалоба подается на имя руководителя ЦОН по адресам и телефонам, указанным в приложении 2 к настоящему стандарту либо по адресу: 010000, город Астана, проспект Республики, дом № 43 «А», телефон: 8 (7172) 94-99-95, интернет-ресурс: www.con.gov.kz.
 
 <a id="para_23"></a>
 
-23. В случае несогласия с результатами оказанной государственной услуги, получатель государственной услуги имеет право обратиться в суд в установленном законодательством порядке.
+23\. В случае несогласия с результатами оказанной государственной услуги, получатель государственной услуги имеет право обратиться в суд в установленном законодательством порядке.
 
 <a id="para_24"></a>
 
-24. Жалобы подаются в произвольном виде на бумажном носителе по почте.
+24\. Жалобы подаются в произвольном виде на бумажном носителе по почте.
 
 <a id="para_25"></a>
 
-25. Получателю государственной услуги в подтверждение о принятии его жалобы лицом, принявшим жалобу, выдается талон, в котором указывается номер, дата, фамилия лица, принявшего жалобу, с указанием контактных данных, а также срок и место получения ответа, контактных данных должностных лиц, у которых можно узнать о ходе рассмотрения жалобы.
+25\. Получателю государственной услуги в подтверждение о принятии его жалобы лицом, принявшим жалобу, выдается талон, в котором указывается номер, дата, фамилия лица, принявшего жалобу, с указанием контактных данных, а также срок и место получения ответа, контактных данных должностных лиц, у которых можно узнать о ходе рассмотрения жалобы.
 
 <a id="para_26"></a>
 
-26. Дополнительную информацию о государственной услуге можно получить по телефону информационно-справочной службы call-центра «электронного правительства» 1414.
+26\. Дополнительную информацию о государственной услуге можно получить по телефону информационно-справочной службы call-центра «электронного правительства» 1414.
 
 > *Приложение 1*  
 > *к стандарту государственной*  
@@ -2768,125 +2768,599 @@ ktk_ast@​mtc.​gov.​kz
 > *карточек к электронным*  
 > *(цифровым) тахографам»*
 
+> *Сноска. Приложение 4 в редакции постановления Правительства РК от 21.05.2013 № 507 (вводится в действие по истечении десяти календарных дней со дня первого официального опубликования).*
+
 <table>
 <tr>
-<td colspan="5">
+<td>
 <table>
 <tr>
-<th>КП</th>
+<td>КП</td>
 </tr>
 </table>
 </td>
-<td colspan="4">ЗАЯВЛЕНИЕ НА ИЗГОТОВЛЕНИЕ КАРТОЧКИ АВТОМОБИЛЬНОГО ПЕРЕВОЗЧИКА</td>
+<td>ЗАЯВЛЕНИЕ НА ИЗГОТОВЛЕНИЕ КАРТОЧКИ АВТОМОБИЛЬНОГО ПЕРЕВОЗЧИКА</td>
+</tr>
+</table>
+
+1\. Данные автомобильного перевозчика
+
+Наименование автомобильного перевозчика
+
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
-<td colspan="9">1. Данные автомобильного перевозчика</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+
+Местонахождение автомобильного перевозчика
+
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
-<th colspan="9">Наименование автомобильного перевозчика</th>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+
+Почтовый адрес автомобильного перевозчика
+
+<table>
+<tr>
+<td>Тел.</td>
+<td rowspan="2">
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
-<td colspan="9"></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
-<tr>
-<th colspan="9">Место нахождения автомобильного перевозчика</th>
-</tr>
-<tr>
-<td colspan="9"></td>
-</tr>
-<tr>
-<th colspan="9">Почтовый адрес автомобильного перевозчика</th>
-</tr>
-<tr>
-<td colspan="9"></td>
-</tr>
-<tr>
-<th colspan="2">
-Тел.
-Факс
-</th>
-<th colspan="7"></th>
-</tr>
-<tr>
-<th colspan="9">Свидетельство о государственной регистрации</th>
-</tr>
-<tr>
-<th colspan="5">Номер</th>
-<th colspan="4"></th>
-</tr>
-<tr>
-<th colspan="5">Дата выдачи</th>
-<th colspan="4">- -</th>
-</tr>
-<tr>
-<th colspan="5">Выдано</th>
-<th colspan="4"></th>
-</tr>
-<tr>
-<th colspan="8">Количество транспортных средств оборудованных цифровыми тахографами</th>
-<th></th>
-</tr>
-<tr>
-<th colspan="9">Руководитель предприятия</th>
-</tr>
-<tr>
-<th colspan="4">Фамилия</th>
-<th colspan="5"></th>
-</tr>
-<tr>
-<th colspan="4">Имя</th>
-<th colspan="5"></th>
-</tr>
-<tr>
-<th colspan="4">Отчество</th>
-<th colspan="5"></th>
-</tr>
-<tr>
-<td colspan="9">2. Ранее выданная карточка</td>
-</tr>
-<tr>
-<th colspan="9">Являетесь ли Вы владельцем карточки</th>
-</tr>
-<tr>
-<th colspan="9">Да Нет</th>
-</tr>
-<tr>
-<th colspan="7">Количество карточек имеющихся на предприятии</th>
-<th colspan="2"></th>
-</tr>
-<tr>
-<td colspan="9">3. Получение карточки:</td>
-</tr>
-<tr>
-<th colspan="9">1. Впервые</th>
-</tr>
-<tr>
-<th colspan="9">2. Повторное Причина:</th>
-</tr>
-<tr>
-<th colspan="6">Количество карточек</th>
-<th colspan="3"></th>
-</tr>
-<tr>
-<td colspan="9">
-Подтверждаю, что:
-- ознакомлен и согласен с правилами и условиями использования карточки предприятия;
-- указанная в заявлении и прилагающихся документах информация верная и полная.
+</table>
 </td>
 </tr>
 <tr>
-<th>Дата</th>
-<th colspan="8">- -</th>
+<td>Факс</td>
+</tr>
+</table>
+
+Справка либо свидетельство о государственной регистрации (перерегистрации)
+
+<table>
+<tr>
+<td rowspan="5"></td>
+<td>Номер</td>
+<td colspan="5">
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
-<th colspan="3">Подпись заявителя</th>
-<th colspan="6">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td></td>
+<td colspan="5"></td>
+</tr>
+<tr>
+<td>Дата выдачи</td>
+<td rowspan="2">
+<table>
+<tr>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+<td rowspan="2">
+<table>
+<tr>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+<td rowspan="2">
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+<td colspan="2"></td>
+</tr>
+<tr>
+<td>Выдано</td>
+<td colspan="2">
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td colspan="6"></td>
+</tr>
+<tr>
+<td colspan="6">Количество транспортных средств, оборудованных цифровыми тахографами</td>
+<td>
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+
+Руководитель предприятия
+
+<table>
+<tr>
+<td>Фамилия</td>
+<td>
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Имя</td>
+<td>
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Отчество</td>
+<td>
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+
+2\. Ранее выданная карточка
+
+Являетесь ли Вы владельцем карточки
+
+<table>
+<tr>
+<td>Да</td>
+<td>
 <table>
 <tr>
 <td></td>
 </tr>
 </table>
-</th>
+</td>
+<td>Нет</td>
+<td>
+<table>
+<tr>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>Количество карточек, имеющихся на предприятии</td>
+<td>
+<table>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+
+3\. Получение карточки:
+
+<table>
+<tr>
+<td>1.</td>
+<td>Впервые</td>
+<td colspan="3">
+<table>
+<tr>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td colspan="5"></td>
+</tr>
+<tr>
+<td>2.</td>
+<td>Повторное</td>
+<td>
+<table>
+<tr>
+<td></td>
+</tr>
+</table>
+</td>
+<td>Причина:</td>
+<td>
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td colspan="5">
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>Количество карточек</td>
+<td>
+<table>
+<tr>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+
+Подтверждаю, что:
+
+- ознакомлен и согласен с правилами и условиями использования карточки предприятия;
+
+- указанная в заявлении и прилагающихся документах информация верная и полная.
+
+<table>
+<tr>
+<td>Дата</td>
+<td>
+<table>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+<td></td>
+<td>
+<table>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+<td></td>
+<td>
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td colspan="6"></td>
+</tr>
+<tr>
+<td>Подпись заявителя</td>
+<td colspan="5">
+<table>
+<tr>
+<td></td>
+</tr>
+</table>
+</td>
 </tr>
 </table>
 
@@ -2896,203 +3370,1304 @@ ktk_ast@​mtc.​gov.​kz
 > *карточек к электронным*  
 > *(цифровым) тахографам»*
 
+> *Сноска. Приложение 5 в редакции постановления Правительства РК от 21.05.2013 № 507 (вводится в действие по истечении десяти календарных дней со дня первого официального опубликования).*
+
 <table>
 <tr>
-<td colspan="4">
+<td>
 <table>
 <tr>
-<th>ШК</th>
+<td>КП</td>
 </tr>
 </table>
 </td>
+<td>ЗАЯВЛЕНИЕ НА ИЗГОТОВЛЕНИЕ КАРТОЧКИ СЕРВИСНОГО ЦЕНТРА</td>
+</tr>
+</table>
+
+1\. Данные сервисного центра
+
+Наименование сервисного центра
+
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+
+Местонахождение сервисного центра
+
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+
+Почтовый адрес сервисного центра
+
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>Тел.</td>
+<td rowspan="2">
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td>Факс</td>
+</tr>
+</table>
+
+Справка либо свидетельство о государственной регистрации (перерегистрации) сервисного центра
+
+<table>
+<tr>
+<td>Номер</td>
+<td colspan="8">
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td></td>
+<td colspan="8"></td>
+</tr>
+<tr>
+<td>Дата выдачи</td>
+<td></td>
 <td>
-ЗАЯВЛЕНИЕ НА ИЗГОТОВЛЕНИЕ КАРТОЧКИ
-СЕРВИСНОГО ЦЕНТРА
-</td>
-</tr>
-<tr>
-<td colspan="5">1. Данные сервисного центра</td>
-</tr>
-<tr>
-<th colspan="5">Наименование сервисного центра</th>
-</tr>
-<tr>
-<td colspan="5"></td>
-</tr>
-<tr>
-<th colspan="5">Место нахождения сервисного центра</th>
-</tr>
-<tr>
-<td colspan="5"></td>
-</tr>
-<tr>
-<th colspan="5">Почтовый адрес сервисного центра</th>
-</tr>
-<tr>
-<td colspan="5"></td>
-</tr>
-<tr>
-<th colspan="2">
-Тел.
-Факс
-</th>
-<th colspan="3"></th>
-</tr>
-<tr>
-<th colspan="5">Свидетельство о государственной регистрации сервисного центра</th>
-</tr>
-<tr>
-<th colspan="4">Номер</th>
-<th></th>
-</tr>
-<tr>
-<th colspan="4">Дата выдачи</th>
-<th>- -</th>
-</tr>
-<tr>
-<th colspan="4">Выдано</th>
-<th></th>
-</tr>
-<tr>
-<th colspan="5">Персональные данные руководителя сервисного центра</th>
-</tr>
-<tr>
-<th colspan="3">Фамилия</th>
-<th colspan="2"></th>
-</tr>
-<tr>
-<th colspan="3">Имя</th>
-<th colspan="2"></th>
-</tr>
-<tr>
-<th colspan="3">Отчество</th>
-<th colspan="2"></th>
-</tr>
-<tr>
-<th colspan="5">Персональные данные работника сервисного центра</th>
-</tr>
-<tr>
-<th colspan="3">Фамилия</th>
-<th colspan="2"></th>
-</tr>
-<tr>
-<th colspan="3">Тегі</th>
-<th colspan="2"></th>
-</tr>
-<tr>
-<th colspan="3">Surname</th>
-<th colspan="2"></th>
-</tr>
-<tr>
-<th colspan="3">Имя</th>
-<th colspan="2"></th>
-</tr>
-<tr>
-<th colspan="3">Аты</th>
-<th colspan="2"></th>
-</tr>
-<tr>
-<th colspan="3">Given names</th>
-<th colspan="2"></th>
-</tr>
-<tr>
-<th colspan="3">Отчество</th>
-<th colspan="2"></th>
-</tr>
-<tr>
-<th colspan="3">Әкесінің аты</th>
-<th colspan="2"></th>
-</tr>
-<tr>
-<td>Дата</td>
-<td colspan="4">- -</td>
-</tr>
-<tr>
-<th colspan="3">Место рождения</th>
-<th colspan="2"></th>
-</tr>
-<tr>
-<th colspan="3">Номер документа удост. личность</th>
-<th colspan="2"></th>
-</tr>
-<tr>
-<th colspan="3">Тип документа</th>
-<th colspan="2"></th>
-</tr>
-<tr>
-<td colspan="3">Дата выдачи</td>
-<td colspan="2">- -</td>
-</tr>
-<tr>
-<th colspan="3">Орган, выдавший документ удост. личность</th>
-<th colspan="2"></th>
-</tr>
-<tr>
-<th colspan="3">
-Телефон (раб.)
-Телефон (дом)
-</th>
-<th colspan="2"></th>
-</tr>
-<tr>
-<td colspan="5">2. Ранее выданная карточка</td>
-</tr>
-<tr>
-<th colspan="5">
-Являетесь ли Вы владельцем карточки
-Да Нет
-</th>
-</tr>
-<tr>
-<th colspan="5">Если Да, то орган, выдавший карточки</th>
-</tr>
-<tr>
-<td colspan="3">Дата выдачи</td>
-<td colspan="2">- -</td>
-</tr>
-<tr>
-<td colspan="3">Действительна до</td>
-<td colspan="2">- -</td>
-</tr>
-<tr>
-<th colspan="3">Номер карточки</th>
-<th colspan="2"></th>
-</tr>
-<tr>
-<th colspan="5">Статус карточки</th>
-</tr>
-<tr>
-<th colspan="5">действительна недействительна похищена/утеряна</th>
-</tr>
-<tr>
-<td colspan="5">3. Получение карточки:</td>
-</tr>
-<tr>
-<th colspan="5">1. Впервые</th>
-</tr>
-<tr>
-<td colspan="5">2. Повторное Причина:</td>
-</tr>
-<tr>
-<td colspan="5">
-Подтверждаю, что:
-- ознакомлен и согласен с правилами и условиями использования карточки мастерской;
-- указанная в заявлении и прилагающихся документах информация верная и полная.
-</td>
-</tr>
-<tr>
-<td colspan="3">Дата</td>
-<td colspan="2">- -</td>
-</tr>
-<tr>
-<th colspan="3">Подпись руководителя сервисного центра</th>
-<th colspan="2">
 <table>
 <tr>
 <td></td>
 </tr>
 </table>
-</th>
+</td>
+<td></td>
+<td>
+<table>
+<tr>
+<td></td>
+</tr>
+</table>
+</td>
+<td></td>
+<td>
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td colspan="8"></td>
+</tr>
+<tr>
+<td>Выдано</td>
+<td colspan="8">
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+
+Персональные данные руководителя сервисного центра
+
+<table>
+<tr>
+<td>Фамилия</td>
+<td colspan="2">
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td>Имя</td>
+<td colspan="2">
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td colspan="3"></td>
+</tr>
+<tr>
+<td colspan="2">Отчество</td>
+<td>
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+
+Персональные данные работника сервисного центра
+
+<table>
+<tr>
+<td>Фамилия</td>
+<td colspan="7">
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td></td>
+<td colspan="7"></td>
+</tr>
+<tr>
+<td>Teгі</td>
+<td colspan="7">
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td></td>
+<td colspan="7"></td>
+</tr>
+<tr>
+<td>Surname</td>
+<td colspan="7">
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td></td>
+<td colspan="7"></td>
+</tr>
+<tr>
+<td>Имя</td>
+<td colspan="7">
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td></td>
+<td colspan="7"></td>
+</tr>
+<tr>
+<td>Аты</td>
+<td colspan="7">
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td></td>
+<td colspan="7"></td>
+</tr>
+<tr>
+<td>Given names</td>
+<td colspan="7">
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td></td>
+<td colspan="7"></td>
+</tr>
+<tr>
+<td>Отчество</td>
+<td colspan="7">
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td></td>
+<td colspan="7"></td>
+</tr>
+<tr>
+<td>Әкесінің аты</td>
+<td colspan="7">
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td></td>
+<td colspan="6"></td>
+<td rowspan="3"></td>
+</tr>
+<tr>
+<td>Дата рождения</td>
+<td>
+<table>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+<td></td>
+<td>
+<table>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+<td></td>
+<td colspan="2">
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td></td>
+<td colspan="2"></td>
+<td colspan="3"></td>
+<td></td>
+</tr>
+<tr>
+<td>Место рождения</td>
+<td colspan="7">
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td></td>
+<td></td>
+<td colspan="8"></td>
+</tr>
+<tr>
+<td>Номер документа, удостоверяющего личность</td>
+<td colspan="9">
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td colspan="8"></td>
+</tr>
+<tr>
+<td>Тип документа</td>
+<td colspan="9">
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td colspan="2"></td>
+<td></td>
+<td colspan="2"></td>
+<td></td>
+<td></td>
+<td rowspan="3"></td>
+</tr>
+<tr>
+<td>Дата выдачи</td>
+<td colspan="2">
+<table>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+<td></td>
+<td colspan="2">
+<table>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+<td></td>
+<td colspan="2">
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td colspan="2"></td>
+<td></td>
+<td colspan="2"></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Орган, выдавший документ, удостоверяющий личность</td>
+<td colspan="9">
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td colspan="8"></td>
+</tr>
+<tr>
+<td>Телефон (раб.)</td>
+<td colspan="9" rowspan="2">
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td>Телефон (дом.)</td>
+</tr>
+</table>
+
+2\. Ранее выданная карточка
+
+Являетесь ли Вы владельцем карточки
+
+<table>
+<tr>
+<td>Да</td>
+<td>
+<table>
+<tr>
+<td></td>
+</tr>
+</table>
+</td>
+<td>Нет</td>
+<td>
+<table>
+<tr>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+
+Если Да, то орган, выдавший карточки
+
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>Дата выдачи</td>
+<td>
+<table>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+<td>
+<table>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+<td>
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+<td colspan="2"></td>
+</tr>
+<tr>
+<td></td>
+<td colspan="5"></td>
+</tr>
+<tr>
+<td>Действительна до</td>
+<td>
+<table>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+<td>
+<table>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+<td>
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+<td colspan="2"></td>
+</tr>
+<tr>
+<td colspan="5">
+<table>
+<tr>
+<td>Номер карточки</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+<td></td>
+</tr>
+</table>
+
+Статус карточки
+
+<table>
+<tr>
+<td>действительна</td>
+<td>
+<table>
+<tr>
+<td></td>
+</tr>
+</table>
+</td>
+<td>недействительна</td>
+<td>
+<table>
+<tr>
+<td></td>
+</tr>
+</table>
+</td>
+<td>похищена/утеряна</td>
+<td>
+<table>
+<tr>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+
+3\. Получение карточки:
+
+<table>
+<tr>
+<td>1.</td>
+<td colspan="2">Впервые</td>
+<td colspan="2">
+<table>
+<tr>
+<td></td>
+</tr>
+</table>
+</td>
+<td colspan="2"></td>
+<td rowspan="3"></td>
+</tr>
+<tr>
+<td>2.</td>
+<td>Повторное</td>
+<td colspan="2">
+<table>
+<tr>
+<td></td>
+</tr>
+</table>
+</td>
+<td colspan="2">Причина:</td>
+<td>
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td colspan="7">
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+
+Подтверждаю, что;
+
+- ознакомлен и согласен с правилами и условиями использования карточки мастерской;
+
+- указанная в заявлении и прилагающихся документах информация верная и полная.
+
+<table>
+<tr>
+<td>Дата</td>
+<td>
+<table>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+<td></td>
+<td>
+<table>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+<td></td>
+<td>
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>Подпись руководителя сервисного центра</td>
+<td>
+<table>
+<tr>
+<td></td>
+</tr>
+</table>
+</td>
 </tr>
 </table>
 

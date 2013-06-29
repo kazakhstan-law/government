@@ -3329,25 +3329,29 @@ ktk_ast@​mtc.​gov.​kz
 > *мемлекеттік қызмет стандартына*  
 > *4-қосымша*
 
+> *Ескерту. 4-қосымша жаңа редакцияда - ҚР Үкіметінің 21.05.2013 № 507 қаулысымен (алғашқы ресми жарияланған күнінен бастап күнтізбелік он күн өткен соң қолданысқа енгізіледі).*
+
 <table>
 <tr>
-<td>
+<td colspan="3">
 <table>
 <tr>
 <td>ТК</td>
 </tr>
 </table>
 </td>
-<td colspan="4">АВТОМОБИЛЬ ТАСЫМАЛДАУШЫСЫНЫҢ КАРТОЧКАСЫН ЖАСАУҒА АРНАЛҒАН ӨТІНІШ</td>
+<td colspan="6">
+<strong>АВТОМОБИЛЬ ТАСЫМАЛДАУШЫСЫНЫҢ КАРТОЧКАСЫН ЖАСАУҒА АРНАЛҒАН ӨТІНІШ</strong>
+</td>
 </tr>
 <tr>
-<td colspan="5">1. Автомобиль тасымалдаушысының деректері</td>
+<td colspan="9">1. Автомобиль тасымалдаушысының деректері</td>
 </tr>
 <tr>
-<td colspan="5">Автомобиль тасымалдаушысының атауы</td>
+<td colspan="9">Автомобиль тасымалдаушысының атауы</td>
 </tr>
 <tr>
-<td colspan="5">
+<td colspan="9">
 <table>
 <tr>
 <td></td>
@@ -3391,10 +3395,10 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td colspan="5">Автомобиль тасымалдаушысының орналасқан жері</td>
+<td colspan="9">Автомобиль тасымалдаушысының орналасқан жері</td>
 </tr>
 <tr>
-<td colspan="5">
+<td colspan="9">
 <table>
 <tr>
 <td></td>
@@ -3438,10 +3442,12 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td colspan="5">Автомобиль тасымалдаушысының пошталық мекенжайы</td>
+<td colspan="9">Автомобиль тасымалдаушысының пошталық мекенжайы</td>
 </tr>
 <tr>
-<td colspan="5">
+<td></td>
+<td>Тел.</td>
+<td colspan="7" rowspan="2">
 <table>
 <tr>
 <td></td>
@@ -3452,7 +3458,8 @@ ktk_ast@​mtc.​gov.​kz
 <td></td>
 <td></td>
 <td></td>
-<td></td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
@@ -3462,10 +3469,24 @@ ktk_ast@​mtc.​gov.​kz
 <td></td>
 <td></td>
 </tr>
+</table>
+</td>
+</tr>
 <tr>
 <td></td>
-<td></td>
-<td></td>
+<td>Факс</td>
+</tr>
+<tr>
+<td colspan="9"></td>
+</tr>
+<tr>
+<td colspan="9">Мемлекеттік тіркеу (қайта тіркеу) туралы анықтама не куәлік</td>
+</tr>
+<tr>
+<td colspan="3">Нөмірі</td>
+<td colspan="6">
+<table>
+<tr>
 <td></td>
 <td></td>
 <td></td>
@@ -3485,9 +3506,22 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
+<td colspan="3">Берілген күні</td>
 <td>
-Тел.
-Факс
+<table>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+<td>
+<table>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</table>
 </td>
 <td colspan="4">
 <table>
@@ -3496,40 +3530,13 @@ ktk_ast@​mtc.​gov.​kz
 <td></td>
 <td></td>
 <td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 </tr>
 </table>
 </td>
 </tr>
 <tr>
-<td colspan="5">Мемлекеттік тіркеу туралы куәлік</td>
-</tr>
-<tr>
-<td>Нөмір</td>
-<td colspan="4">
+<td colspan="3">Берген</td>
+<td colspan="6">
 <table>
 <tr>
 <td></td>
@@ -3551,37 +3558,23 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td>Берілген күні</td>
-<td>
-<table>
-<tr>
-<td></td>
-<td></td>
-</tr>
-</table>
-</td>
-<td>
-<table>
-<tr>
-<td></td>
-<td></td>
-</tr>
-</table>
-</td>
+<td colspan="7">Цифрлық тахографтармен жабдықталған көлік құралдарының саны</td>
 <td colspan="2">
 <table>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td></td>
 </tr>
 </table>
 </td>
 </tr>
 <tr>
-<td>Берген</td>
-<td colspan="4">
+<td colspan="9">Кәсіпорын басшысы</td>
+</tr>
+<tr>
+<td colspan="3">Тегі</td>
+<td colspan="6">
 <table>
 <tr>
 <td></td>
@@ -3603,22 +3596,8 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td colspan="4">Цифрлы тахографтармен жабдықталған көлік құралдарының саны</td>
-<td>
-<table>
-<tr>
-<td></td>
-<td></td>
-</tr>
-</table>
-</td>
-</tr>
-<tr>
-<td colspan="5">Кәсіпорын басшысы</td>
-</tr>
-<tr>
-<td>Тегі</td>
-<td colspan="4">
+<td colspan="3">Аты</td>
+<td colspan="6">
 <table>
 <tr>
 <td></td>
@@ -3640,8 +3619,8 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td>Аты</td>
-<td colspan="4">
+<td colspan="3">Әкесінің аты</td>
+<td colspan="6">
 <table>
 <tr>
 <td></td>
@@ -3663,36 +3642,13 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td>Әкесінің аты</td>
-<td colspan="4">
-<table>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</table>
-</td>
+<td colspan="9">2. Бұрын берілген карточка</td>
 </tr>
 <tr>
-<td colspan="5">2. Бұрын берілген карточка</td>
+<td colspan="9">Карточканың иесі болып табыласыз ба</td>
 </tr>
 <tr>
-<td colspan="5">Карточканың иесі болып табыласыз ба</td>
-</tr>
-<tr>
-<td>Ия</td>
+<td colspan="3">Иә</td>
 <td>
 <table>
 <tr>
@@ -3701,7 +3657,7 @@ ktk_ast@​mtc.​gov.​kz
 </table>
 </td>
 <td>Жоқ</td>
-<td>
+<td colspan="3">
 <table>
 <tr>
 <td></td>
@@ -3711,8 +3667,8 @@ ktk_ast@​mtc.​gov.​kz
 <td></td>
 </tr>
 <tr>
-<td colspan="4">Кәсіпорында бар карточкалардың саны</td>
-<td>
+<td colspan="6">Кәсіпорында бар карточкалардың саны</td>
+<td colspan="3">
 <table>
 <tr>
 <td></td>
@@ -3722,10 +3678,10 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td colspan="5">3. Карточканы алу:</td>
+<td colspan="9">3. Карточканы алу:</td>
 </tr>
 <tr>
-<td>1. Алғаш рет</td>
+<td colspan="3">1. Алғаш рет</td>
 <td>
 <table>
 <tr>
@@ -3734,11 +3690,11 @@ ktk_ast@​mtc.​gov.​kz
 </table>
 </td>
 <td></td>
-<td></td>
+<td colspan="3"></td>
 <td></td>
 </tr>
 <tr>
-<td>2. Қайта</td>
+<td colspan="3">2. Қайта</td>
 <td>
 <table>
 <tr>
@@ -3747,7 +3703,7 @@ ktk_ast@​mtc.​gov.​kz
 </table>
 </td>
 <td>Себебі:</td>
-<td colspan="2">
+<td colspan="4">
 <table>
 <tr>
 <td></td>
@@ -3762,7 +3718,7 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td colspan="5">
+<td colspan="9">
 <table>
 <tr>
 <td></td>
@@ -3787,7 +3743,7 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td colspan="2">Карточкалар саны</td>
+<td colspan="4">Карточкалар саны</td>
 <td>
 <table>
 <tr>
@@ -3796,18 +3752,18 @@ ktk_ast@​mtc.​gov.​kz
 </tr>
 </table>
 </td>
-<td></td>
+<td colspan="3"></td>
 <td></td>
 </tr>
 <tr>
-<td colspan="5">
+<td colspan="9">
 Мынаны растаймын:
-- жүргізуші карточкасын пайдаланудың қағидаларымен және шарттарымен таныстым және келісемін;
-- өтініште көрсетілген және қосымша берілген құжаттардағы ақпарат дұрыс және толық.
+- кәсіпорын карточкасын пайдаланудың қағидаларымен және шарттарымен таныстым және келісемін;
+- өтініште көрсетілген және қоса берілген құжаттардағы ақпарат дұрыс және толық.
 </td>
 </tr>
 <tr>
-<td>Күні</td>
+<td colspan="3">Күні</td>
 <td>
 <table>
 <tr>
@@ -3824,7 +3780,7 @@ ktk_ast@​mtc.​gov.​kz
 </tr>
 </table>
 </td>
-<td colspan="2">
+<td colspan="4">
 <table>
 <tr>
 <td></td>
@@ -3836,8 +3792,8 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td colspan="2">Өтініш берушінің қолы</td>
-<td colspan="3">
+<td colspan="4">Өтініш берушінің қолы</td>
+<td colspan="5">
 <table>
 <tr>
 <td></td>
@@ -3852,25 +3808,29 @@ ktk_ast@​mtc.​gov.​kz
 > *мемлекеттік қызмет стандартына*  
 > *5-қосымша*
 
+> *Ескерту. 5-қосымша жаңа редакцияда - ҚР Үкіметінің 21.05.2013 № 507 қаулысымен (алғашқы ресми жарияланған күнінен бастап күнтізбелік он күн өткен соң қолданысқа енгізіледі).*
+
 <table>
 <tr>
-<td>
+<td colspan="2">
 <table>
 <tr>
 <td>ШК</td>
 </tr>
 </table>
 </td>
-<td colspan="5">СЕРВИС ОРТАЛЫҒЫНЫҢ КАРТОЧКАСЫН ЖАСАУҒА АРНАЛҒАН ӨТІНІШ</td>
+<td colspan="5">
+<strong>СЕРВИС ОРТАЛЫҒЫНЫҢ КАРТОЧКАСЫН ЖАСАУҒА АРНАЛҒАН ӨТІНІШ</strong>
+</td>
 </tr>
 <tr>
-<td colspan="6">1. Сервис орталығының деректері</td>
+<td colspan="7">1. Сервис орталығының деректері</td>
 </tr>
 <tr>
-<td colspan="6">Сервис орталығының атауы</td>
+<td colspan="7">Сервис орталығының атауы</td>
 </tr>
 <tr>
-<td colspan="6">
+<td colspan="7">
 <table>
 <tr>
 <td></td>
@@ -3914,10 +3874,10 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td colspan="6">Сервис орталығының орналасқан жері</td>
+<td colspan="7">Сервис орталығының орналасқан жері</td>
 </tr>
 <tr>
-<td colspan="6">
+<td colspan="7">
 <table>
 <tr>
 <td></td>
@@ -3961,10 +3921,10 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td colspan="6">Сервис орталығының пошталық мекен жайы</td>
+<td colspan="7">Сервис орталығының пошталық мекен-жайы</td>
 </tr>
 <tr>
-<td colspan="6">
+<td colspan="7">
 <table>
 <tr>
 <td></td>
@@ -4008,7 +3968,7 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td>
+<td colspan="2">
 Тел.
 Факс
 </td>
@@ -4048,10 +4008,10 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td colspan="6">Сервис орталығының мемлекеттік тіркеу туралы куәлігі</td>
+<td colspan="7">Сервис орталығын мемлекеттік тіркеу (қайта тіркеу) туралы анықтама не куәлік</td>
 </tr>
 <tr>
-<td>Нөмір</td>
+<td colspan="2">Нөмірі</td>
 <td colspan="5">
 <table>
 <tr>
@@ -4074,7 +4034,7 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td>Берілген күні</td>
+<td colspan="2">Берілген күні</td>
 <td>
 <table>
 <tr>
@@ -4103,7 +4063,7 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td>Берген</td>
+<td colspan="2">Берген</td>
 <td colspan="5">
 <table>
 <tr>
@@ -4126,10 +4086,10 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td colspan="6">Сервис орталығы басшысының дербес деректері</td>
+<td colspan="7">Сервис орталығы басшысының дербес деректері</td>
 </tr>
 <tr>
-<td>Тегі</td>
+<td colspan="2">Тегі</td>
 <td colspan="5">
 <table>
 <tr>
@@ -4152,7 +4112,7 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td>Аты</td>
+<td colspan="2">Аты</td>
 <td colspan="5">
 <table>
 <tr>
@@ -4175,7 +4135,7 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td>Әкесінің аты</td>
+<td colspan="2">Әкесінің аты</td>
 <td colspan="5">
 <table>
 <tr>
@@ -4198,10 +4158,10 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td colspan="6">Сервис орталығы қызметкерінің дербес деректері</td>
+<td colspan="7">Сервис орталығы қызметкерінің дербес деректері</td>
 </tr>
 <tr>
-<td>Фамилия</td>
+<td colspan="2">Тегі</td>
 <td colspan="5">
 <table>
 <tr>
@@ -4224,7 +4184,7 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td>Тегі</td>
+<td colspan="2">Фамилия</td>
 <td colspan="5">
 <table>
 <tr>
@@ -4247,7 +4207,7 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td>Surname</td>
+<td colspan="2">Surname</td>
 <td colspan="5">
 <table>
 <tr>
@@ -4270,7 +4230,7 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td>Имя</td>
+<td colspan="2">Аты</td>
 <td colspan="5">
 <table>
 <tr>
@@ -4293,7 +4253,7 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td>Аты</td>
+<td colspan="2">Имя</td>
 <td colspan="5">
 <table>
 <tr>
@@ -4316,7 +4276,7 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td>Given names</td>
+<td colspan="2">Given names</td>
 <td colspan="5">
 <table>
 <tr>
@@ -4339,7 +4299,7 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td>Отчество</td>
+<td colspan="2">Әкесінің аты</td>
 <td colspan="5">
 <table>
 <tr>
@@ -4362,7 +4322,7 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td>Әкесінің аты</td>
+<td colspan="2">Отчество</td>
 <td colspan="5">
 <table>
 <tr>
@@ -4385,7 +4345,7 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td>Туған күні</td>
+<td colspan="2">Туған күні</td>
 <td>
 <table>
 <tr>
@@ -4414,7 +4374,7 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td>Туған жері</td>
+<td colspan="2">Туған жері</td>
 <td colspan="5">
 <table>
 <tr>
@@ -4451,7 +4411,7 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td>Жеке басын куәландыратын құжаттың нөмірі</td>
+<td colspan="2">Жеке басын куәландыратын құжаттың нөмірі</td>
 <td colspan="5">
 <table>
 <tr>
@@ -4474,7 +4434,7 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td>Құжаттың түрі</td>
+<td colspan="2">Құжаттың түрі</td>
 <td colspan="5">
 <table>
 <tr>
@@ -4497,7 +4457,7 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td>Берілген күні</td>
+<td colspan="2">Берілген күні</td>
 <td>
 <table>
 <tr>
@@ -4526,7 +4486,7 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td>Жеке басын куәландыратын құжатты берген орган</td>
+<td colspan="2">Жеке басын куәландыратын құжатты берген орган</td>
 <td colspan="5">
 <table>
 <tr>
@@ -4563,7 +4523,7 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td>
+<td colspan="2">
 Телефон (жұм.)
 Телефон (үй)
 </td>
@@ -4603,17 +4563,16 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td colspan="6">2. Бұрын берілген карточка</td>
+<td colspan="7">2. Бұрын берілген карточка</td>
 </tr>
 <tr>
-<td colspan="6">Карточканың иесі болып табыласыз ба</td>
+<td colspan="7">Карточканың иесі болып табыласыз ба</td>
 </tr>
 <tr>
-<td>Ия</td>
+<td colspan="2">Иә</td>
 <td>
 <table>
 <tr>
-<td></td>
 <td></td>
 </tr>
 </table>
@@ -4623,138 +4582,122 @@ ktk_ast@​mtc.​gov.​kz
 <table>
 <tr>
 <td></td>
-<td></td>
 </tr>
 </table>
 </td>
 <td></td>
 </tr>
 <tr>
-<td colspan="6">Егер Ия болса, карточканы берген орган</td>
+<td colspan="7">Егер Иә болса, карточканы берген орган</td>
 </tr>
 <tr>
+<td colspan="7">
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td colspan="2">Берілген күні</td>
+<td>
+<table>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+<td colspan="2">
+<table>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+<td colspan="2">
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td colspan="2">Дейін жарамды</td>
+<td>
+<table>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+<td colspan="2">
+<table>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+<td colspan="2">
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td></td>
 <td colspan="6">
 <table>
 <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</table>
-</td>
-</tr>
-<tr>
-<td>Берілген күні</td>
-<td>
-<table>
-<tr>
-<td></td>
-<td></td>
-</tr>
-</table>
-</td>
-<td colspan="2">
-<table>
-<tr>
-<td></td>
-<td></td>
-</tr>
-</table>
-</td>
-<td colspan="2">
-<table>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</table>
-</td>
-</tr>
-<tr>
-<td>Мынаған дейін қолданылады</td>
-<td>
-<table>
-<tr>
-<td></td>
-<td></td>
-</tr>
-</table>
-</td>
-<td colspan="2">
-<table>
-<tr>
-<td></td>
-<td></td>
-</tr>
-</table>
-</td>
-<td colspan="2">
-<table>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</table>
-</td>
-</tr>
-<tr>
 <td>Карточканың нөмірі</td>
-<td colspan="5">
-<table>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
 <td></td>
 <td></td>
 <td></td>
@@ -4772,10 +4715,10 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td colspan="6">Карточканың мәртебесі</td>
+<td colspan="7">Карточканың мәртебесі</td>
 </tr>
 <tr>
-<td>жарамды</td>
+<td colspan="2">Жарамды</td>
 <td>
 <table>
 <tr>
@@ -4801,10 +4744,10 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td colspan="6">3. Карточканы алу:</td>
+<td colspan="7">3. Карточканы алу:</td>
 </tr>
 <tr>
-<td>1. Алғаш рет</td>
+<td colspan="2">1. Алғаш рет</td>
 <td>
 <table>
 <tr>
@@ -4816,7 +4759,7 @@ ktk_ast@​mtc.​gov.​kz
 <td colspan="2"></td>
 </tr>
 <tr>
-<td>2. Қайта</td>
+<td colspan="2">2. Қайта</td>
 <td>
 <table>
 <tr>
@@ -4837,14 +4780,14 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td colspan="6">
+<td colspan="7">
 Мынаны растаймын:
-- жүргізуші карточкасын пайдаланудың қағидаларымен және шарттарымен таныстым және келісемін;
-- өтініште көрсетілген және қосымша берілген құжаттардағы ақпарат дұрыс және толық.
+- кәсіпорын карточкасын пайдаланудың қағидаларымен және шарттарымен таныстым және келісемін;
+- өтініште көрсетілген және қосыла берілген құжаттардағы ақпарат дұрыс және толық.
 </td>
 </tr>
 <tr>
-<td>Күні</td>
+<td colspan="2">Күні</td>
 <td>
 <table>
 <tr>
@@ -4873,7 +4816,7 @@ ktk_ast@​mtc.​gov.​kz
 </td>
 </tr>
 <tr>
-<td colspan="2">Сервис орталығы басшысының қолы</td>
+<td colspan="3">Сервис орталығы басшысының қолы</td>
 <td colspan="4">
 <table>
 <tr>
