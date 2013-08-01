@@ -1,0 +1,26 @@
+key: P1300000756
+akn: /akn/kz/act/2013-08-01/P1300000756
+act_code: '73852'
+requisite: Постановление Правительства Республики Казахстан от 1 августа 2013 года № 756
+title:
+  rus: О ликвидации акционерного общества "Казнефтескважликвид"
+  kaz: '"Қазмұнайұңғымажою" акционерлік қоғамын тарату туралы'
+form: ПОСТ
+type_codes:
+- ИЗМ
+- ПОСТ
+approved_on: 2013-08-01
+in_force_from: 2013-08-01
+approved_by:
+- '103000000000'
+versions:
+- date: 2013-08-01
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2013-08-01
+  rus: 2013-08-01
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/73852/kaz/01.08.2013
+  rus: https://zan.gov.kz/client/#!/doc/73852/rus/01.08.2013
