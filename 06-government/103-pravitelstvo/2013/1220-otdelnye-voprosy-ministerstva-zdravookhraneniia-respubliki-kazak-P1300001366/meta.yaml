@@ -1,0 +1,26 @@
+key: P1300001366
+akn: /akn/kz/act/2013-12-20/P1300001366
+act_code: '76046'
+requisite: Постановление Правительства Республики Казахстан от 20 декабря 2013 года № 1366
+title:
+  rus: Отдельные вопросы Министерства здравоохранения Республики Казахстан
+  kaz: Қазақстан Республикасы Денсаулық сақтау министрлігінің жекелеген мәселелері
+form: ПОСТ
+type_codes:
+- ИЗМ
+- ПОСТ
+approved_on: 2013-12-20
+in_force_from: 2013-12-20
+approved_by:
+- '103000000000'
+versions:
+- date: 2013-12-20
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2013-12-20
+  rus: 2013-12-20
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/76046/kaz/20.12.2013
+  rus: https://zan.gov.kz/client/#!/doc/76046/rus/20.12.2013
