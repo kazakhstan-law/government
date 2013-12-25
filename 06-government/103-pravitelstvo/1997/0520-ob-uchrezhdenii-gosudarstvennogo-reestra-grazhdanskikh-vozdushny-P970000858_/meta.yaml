@@ -22,3 +22,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/1568/kaz/20.05.1997
   rus: https://zan.gov.kz/client/#!/doc/1568/rus/20.05.1997
+repealed_on: 2014-01-11
+repealed_by:
+  code: '76208'
+  key: P1300001398
+  requisite: Постановление Правительства Республики Казахстан от 25 декабря 2013 года № 1398
+  title:
+    rus: О признании утратившими силу некоторых решений Правительства Республики Казахстан
+    kaz: Қазақстан Республикасы Yкіметiнiң кейбiр шешімдерiнiң күшi жойылды деп тану туралы
+  link: https://zan.gov.kz/client/#!/doc/76208/rus
