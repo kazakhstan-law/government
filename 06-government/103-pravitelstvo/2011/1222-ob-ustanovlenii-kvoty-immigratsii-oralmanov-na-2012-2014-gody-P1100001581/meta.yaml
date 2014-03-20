@@ -23,3 +23,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/67901/kaz/22.12.2011
   rus: https://zan.gov.kz/client/#!/doc/67901/rus/22.12.2011
+repealed_on: 2014-05-26
+repealed_by:
+  code: '78178'
+  key: P1400000249
+  requisite: Постановление Правительства Республики Казахстан от 20 марта 2014 года № 249
+  title:
+    rus: О признании утратившими силу некоторых решений Правительства Республики Казахстан
+    kaz: Қазақстан Республикасы Үкiметiнiң кейбiр шешiмдерiнің күші жойылды деп тану туралы
+  link: https://zan.gov.kz/client/#!/doc/78178/rus
