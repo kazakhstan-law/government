@@ -103,17 +103,21 @@ versions:
   cause:
     code: '59252'
     key: P1100000648
+- date: 2014-04-21
+  portal_date: 2014-02-24
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '77532'
+    key: P1400000129
 version_date:
-  kaz: 2012-01-01
-  rus: 2012-01-01
+  kaz: 2014-02-24
+  rus: 2014-02-24
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/1120/kaz/01.01.2012
-  rus: https://zan.gov.kz/client/#!/doc/1120/rus/01.01.2012
+  kaz: https://zan.gov.kz/client/#!/doc/1120/kaz/24.02.2014
+  rus: https://zan.gov.kz/client/#!/doc/1120/rus/24.02.2014
 caused_by:
-  code: '59252'
-  key: P1100000648
-repealed_on: 2014-07-01
-repealed_by:
   code: '77532'
   key: P1400000129
   requisite: Постановление Правительства Республики Казахстан от 24 февраля 2014 года № 129. Утратило силу постановлением Правительства Республики Казахстан от 29 августа 2023 года № 733 (вводится в действие по истечении десяти календарных дней после дня его первого официального опубликования)
