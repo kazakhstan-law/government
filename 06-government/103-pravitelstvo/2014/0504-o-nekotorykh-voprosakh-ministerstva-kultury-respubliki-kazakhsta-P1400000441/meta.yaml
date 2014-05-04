@@ -1,0 +1,27 @@
+key: P1400000441
+akn: /akn/kz/act/2014-05-04/P1400000441
+act_code: '79532'
+requisite: Постановление Правительства Республики Казахстан от 4 мая 2014 года № 441
+title:
+  rus: О некоторых вопросах Министерства культуры Республики Казахстан
+  kaz: Қазақстан Республикасы Мәдениет министрлігінің кейбір мәселелері туралы
+form: ПОСТ
+type_codes:
+- ДОП
+- ИЗМ
+- ПОСТ
+approved_on: 2014-05-04
+in_force_from: 2014-05-04
+approved_by:
+- '103000000000'
+versions:
+- date: 2014-05-04
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2014-05-04
+  rus: 2014-05-04
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/79532/kaz/04.05.2014
+  rus: https://zan.gov.kz/client/#!/doc/79532/rus/04.05.2014
