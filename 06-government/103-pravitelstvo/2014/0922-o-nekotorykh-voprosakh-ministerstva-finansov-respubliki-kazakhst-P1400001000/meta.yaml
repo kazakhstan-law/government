@@ -1,0 +1,27 @@
+key: P1400001000
+akn: /akn/kz/act/2014-09-22/P1400001000
+act_code: '83296'
+requisite: Постановление Правительства Республики Казахстан от 22 сентября 2014 года № 1000
+title:
+  rus: О некоторых вопросах Министерства финансов Республики Казахстан
+  kaz: Қазақстан Республикасы Қаржы министрлiгiнiң кейбiр мәселелерi туралы
+form: ПОСТ
+type_codes:
+- ДОП
+- ИЗМ
+- ПОСТ
+approved_on: 2014-09-22
+in_force_from: 2014-09-22
+approved_by:
+- '103000000000'
+versions:
+- date: 2014-09-22
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2014-09-22
+  rus: 2014-09-22
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/83296/kaz/22.09.2014
+  rus: https://zan.gov.kz/client/#!/doc/83296/rus/22.09.2014
