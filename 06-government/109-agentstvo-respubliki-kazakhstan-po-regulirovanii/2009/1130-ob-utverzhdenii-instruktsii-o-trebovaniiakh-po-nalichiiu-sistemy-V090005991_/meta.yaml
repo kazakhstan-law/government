@@ -17,9 +17,25 @@ versions:
   languages:
   - kaz
   - rus
+- date: 2014-11-16
+  portal_date: 2014-08-27
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '83955'
+    key: V14Y0009796
 version_date:
-  kaz: 2009-11-30
-  rus: 2009-11-30
+  kaz: 2014-08-27
+  rus: 2014-08-27
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/50080/kaz/30.11.2009
-  rus: https://zan.gov.kz/client/#!/doc/50080/rus/30.11.2009
+  kaz: https://zan.gov.kz/client/#!/doc/50080/kaz/27.08.2014
+  rus: https://zan.gov.kz/client/#!/doc/50080/rus/27.08.2014
+caused_by:
+  code: '83955'
+  key: V14Y0009796
+  requisite: Постановление Правления Национального Банка Республики Казахстан от 27 августа 2014 года № 168. Зарегистрировано в Министерстве юстиции Республики Казахстан 14 октября 2014 года № 9796
+  title:
+    rus: О внесении изменений и дополнений в некоторые нормативные правовые акты Республики Казахстан
+    kaz: Қазақстан Республикасының кейбір нормативтік құқықтық актілеріне өзгерістер мен толықтырулар енгізу туралы
+  link: https://zan.gov.kz/client/#!/doc/83955/rus
