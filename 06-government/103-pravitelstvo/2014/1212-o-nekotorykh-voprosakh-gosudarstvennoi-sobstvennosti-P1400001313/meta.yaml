@@ -1,0 +1,26 @@
+key: P1400001313
+akn: /akn/kz/act/2014-12-12/P1400001313
+act_code: '85110'
+requisite: Постановление Правительства Республики Казахстан от 12 декабря 2014 года № 1313
+title:
+  rus: О некоторых вопросах государственной собственности
+  kaz: Мемлекеттік меншіктің кейбір мәселелері туралы
+form: ПОСТ
+type_codes:
+- ИЗМ
+- ПОСТ
+approved_on: 2014-12-12
+in_force_from: 2014-12-12
+approved_by:
+- '103000000000'
+versions:
+- date: 2014-12-12
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2014-12-12
+  rus: 2014-12-12
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/85110/kaz/12.12.2014
+  rus: https://zan.gov.kz/client/#!/doc/85110/rus/12.12.2014
