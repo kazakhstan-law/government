@@ -19,9 +19,24 @@ versions:
   languages:
   - kaz
   - rus
+- date: 2014-12-19
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '106095'
+    key: P1400001330
 version_date:
-  kaz: 2012-05-21
-  rus: 2012-05-21
+  kaz: 2014-12-19
+  rus: 2014-12-19
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/65648/kaz/21.05.2012
-  rus: https://zan.gov.kz/client/#!/doc/65648/rus/21.05.2012
+  kaz: https://zan.gov.kz/client/#!/doc/65648/kaz/19.12.2014
+  rus: https://zan.gov.kz/client/#!/doc/65648/rus/19.12.2014
+caused_by:
+  code: '106095'
+  key: P1400001330
+  requisite: Постановление Правительства Республики Казахстан от 19 декабря 2014 года № 1330
+  title:
+    rus: О вопросах создания некоммерческого акционерного общества "Казахский национальный исследовательский технический университет имени К.И. Сатпаева"
+    kaz: '"Қ.И. Сәтбаев атындағы Қазақ ұлттық техникалық зерттеу университеті" коммерциялық емес акционерлік қоғамын құру мәселелері туралы'
+  link: https://zan.gov.kz/client/#!/doc/106095/rus
