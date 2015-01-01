@@ -42,12 +42,19 @@ versions:
   cause:
     code: '78913'
     key: P1400000279
+- date: 2015-01-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '78913'
+    key: P1400000279
 version_date:
-  kaz: 2014-03-31
-  rus: 2014-03-31
+  kaz: 2015-01-01
+  rus: 2015-01-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/65162/kaz/31.03.2014
-  rus: https://zan.gov.kz/client/#!/doc/65162/rus/31.03.2014
+  kaz: https://zan.gov.kz/client/#!/doc/65162/kaz/01.01.2015
+  rus: https://zan.gov.kz/client/#!/doc/65162/rus/01.01.2015
 caused_by:
   code: '78913'
   key: P1400000279
