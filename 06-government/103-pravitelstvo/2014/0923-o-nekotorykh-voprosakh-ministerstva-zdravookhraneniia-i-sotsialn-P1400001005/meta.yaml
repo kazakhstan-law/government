@@ -28,17 +28,24 @@ versions:
   cause:
     code: '12034'
     key: P1400001403
+- date: 2015-01-26
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '86434'
+    key: P1500000018
 version_date:
-  kaz: 2014-12-30
-  rus: 2014-12-30
+  kaz: 2015-01-26
+  rus: 2015-01-26
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/83288/kaz/30.12.2014
-  rus: https://zan.gov.kz/client/#!/doc/83288/rus/30.12.2014
+  kaz: https://zan.gov.kz/client/#!/doc/83288/kaz/26.01.2015
+  rus: https://zan.gov.kz/client/#!/doc/83288/rus/26.01.2015
 caused_by:
-  code: '12034'
-  key: P1400001403
-  requisite: Постановление Правительства Республики Казахстан от 30 декабря 2014 года № 1403
+  code: '86434'
+  key: P1500000018
+  requisite: Постановление Правительства Республики Казахстан от 26 января 2015 года № 18
   title:
-    rus: О некоторых вопросах судебной экспертизы
-    kaz: Сот сараптамасының кейбір мәселелері туралы
-  link: https://zan.gov.kz/client/#!/doc/12034/rus
+    rus: О внесении изменений и дополнения в некоторые решения Правительства Республики Казахстан
+    kaz: Қазақстан Республикасы Үкіметінің кейбір шешімдеріне өзгерістер мен толықтыру енгізу туралы
+  link: https://zan.gov.kz/client/#!/doc/86434/rus
