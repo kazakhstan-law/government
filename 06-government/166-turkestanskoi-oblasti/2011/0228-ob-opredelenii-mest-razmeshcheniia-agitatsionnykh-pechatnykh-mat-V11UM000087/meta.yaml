@@ -15,7 +15,10 @@ versions:
 - date: 2011-02-28
   languages:
   - rus
+- date: 2015-03-17
+  languages:
+  - rus
 version_date:
-  rus: 2011-02-28
+  rus: 2015-03-17
 source:
-  rus: https://zan.gov.kz/client/#!/doc/57487/rus/28.02.2011
+  rus: https://zan.gov.kz/client/#!/doc/57487/rus/17.03.2015
