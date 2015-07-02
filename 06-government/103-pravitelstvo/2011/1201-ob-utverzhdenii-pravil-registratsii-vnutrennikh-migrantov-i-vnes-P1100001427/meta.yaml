@@ -109,17 +109,24 @@ versions:
   cause:
     code: '90259'
     key: P1500000408
+- date: 2015-07-02
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '91287'
+    key: P1500000501
 version_date:
-  kaz: 2015-06-05
-  rus: 2015-06-05
+  kaz: 2015-07-02
+  rus: 2015-07-02
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/61837/kaz/05.06.2015
-  rus: https://zan.gov.kz/client/#!/doc/61837/rus/05.06.2015
+  kaz: https://zan.gov.kz/client/#!/doc/61837/kaz/02.07.2015
+  rus: https://zan.gov.kz/client/#!/doc/61837/rus/02.07.2015
 caused_by:
-  code: '90259'
-  key: P1500000408
-  requisite: Постановление Правительства Республики Казахстан от 5 июня 2015 года № 408
+  code: '91287'
+  key: P1500000501
+  requisite: Постановление Правительства Республики Казахстан от 2 июля 2015 года № 501
   title:
     rus: О признании утратившими силу некоторых решений Правительства Республики Казахстан
     kaz: Қазақстан Республикасы Үкіметінің кейбір шешімдерінің күші жойылды деп тану туралы
-  link: https://zan.gov.kz/client/#!/doc/90259/rus
+  link: https://zan.gov.kz/client/#!/doc/91287/rus
