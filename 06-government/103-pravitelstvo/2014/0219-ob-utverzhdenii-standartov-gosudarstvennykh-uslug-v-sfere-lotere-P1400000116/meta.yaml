@@ -19,9 +19,25 @@ versions:
   languages:
   - kaz
   - rus
+- date: 2015-08-06
+  portal_date: 2015-07-23
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '92022'
+    key: P1500000579
 version_date:
-  kaz: 2014-02-19
-  rus: 2014-02-19
+  kaz: 2015-07-23
+  rus: 2015-07-23
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/77491/kaz/19.02.2014
-  rus: https://zan.gov.kz/client/#!/doc/77491/rus/19.02.2014
+  kaz: https://zan.gov.kz/client/#!/doc/77491/kaz/23.07.2015
+  rus: https://zan.gov.kz/client/#!/doc/77491/rus/23.07.2015
+caused_by:
+  code: '92022'
+  key: P1500000579
+  requisite: Постановление Правительства Республики Казахстан от 23 июля 2015 года № 579
+  title:
+    rus: О признании утратившими силу некоторых решений Правительства Республики Казахстан
+    kaz: Қазақстан Республикасы Үкіметінің кейбір шешімдерінің күші жойылды деп тану туралы
+  link: https://zan.gov.kz/client/#!/doc/92022/rus
