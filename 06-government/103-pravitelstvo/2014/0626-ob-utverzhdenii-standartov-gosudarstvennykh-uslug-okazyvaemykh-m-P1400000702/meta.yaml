@@ -28,17 +28,25 @@ versions:
   cause:
     code: '93487'
     key: P1500000745
+- date: 2015-10-17
+  portal_date: 2015-10-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '94332'
+    key: P1500000808
 version_date:
-  kaz: 2015-09-04
-  rus: 2015-09-04
+  kaz: 2015-10-01
+  rus: 2015-10-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/80953/kaz/04.09.2015
-  rus: https://zan.gov.kz/client/#!/doc/80953/rus/04.09.2015
+  kaz: https://zan.gov.kz/client/#!/doc/80953/kaz/01.10.2015
+  rus: https://zan.gov.kz/client/#!/doc/80953/rus/01.10.2015
 caused_by:
-  code: '93487'
-  key: P1500000745
-  requisite: Постановление Правительства Республики Казахстан от 4 сентября 2015 года № 745
+  code: '94332'
+  key: P1500000808
+  requisite: Постановление Правительства Республики Казахстан от 1 октября 2015 года № 808
   title:
     rus: О признании утратившими силу некоторых решений Правительства Республики Казахстан
     kaz: Қазақстан Республикасы Үкіметінің кейбір шешімдерінің күші жойылды деп тану туралы
-  link: https://zan.gov.kz/client/#!/doc/93487/rus
+  link: https://zan.gov.kz/client/#!/doc/94332/rus
