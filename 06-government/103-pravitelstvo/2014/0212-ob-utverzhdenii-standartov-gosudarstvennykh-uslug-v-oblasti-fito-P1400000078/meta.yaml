@@ -19,9 +19,25 @@ versions:
   languages:
   - kaz
   - rus
+- date: 2015-11-30
+  portal_date: 2015-10-31
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '95382'
+    key: P1500000870
 version_date:
-  kaz: 2014-02-12
-  rus: 2014-02-12
+  kaz: 2015-10-31
+  rus: 2015-10-31
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/77332/kaz/12.02.2014
-  rus: https://zan.gov.kz/client/#!/doc/77332/rus/12.02.2014
+  kaz: https://zan.gov.kz/client/#!/doc/77332/kaz/31.10.2015
+  rus: https://zan.gov.kz/client/#!/doc/77332/rus/31.10.2015
+caused_by:
+  code: '95382'
+  key: P1500000870
+  requisite: Постановление Правительства Республики Казахстан от 31 октября 2015 года № 870
+  title:
+    rus: О признании утратившими силу некоторых решений Правительства Республики Казахстан
+    kaz: Қазақстан Республикасы Үкiметiнiң кейбiр шешiмдерiнiң күшi жойылды деп тану туралы
+  link: https://zan.gov.kz/client/#!/doc/95382/rus

@@ -36,17 +36,25 @@ versions:
   cause:
     code: '94332'
     key: P1500000808
+- date: 2015-11-30
+  portal_date: 2015-10-31
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '95382'
+    key: P1500000870
 version_date:
-  kaz: 2015-10-01
-  rus: 2015-10-01
+  kaz: 2015-10-31
+  rus: 2015-10-31
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/80953/kaz/01.10.2015
-  rus: https://zan.gov.kz/client/#!/doc/80953/rus/01.10.2015
+  kaz: https://zan.gov.kz/client/#!/doc/80953/kaz/31.10.2015
+  rus: https://zan.gov.kz/client/#!/doc/80953/rus/31.10.2015
 caused_by:
-  code: '94332'
-  key: P1500000808
-  requisite: Постановление Правительства Республики Казахстан от 1 октября 2015 года № 808
+  code: '95382'
+  key: P1500000870
+  requisite: Постановление Правительства Республики Казахстан от 31 октября 2015 года № 870
   title:
     rus: О признании утратившими силу некоторых решений Правительства Республики Казахстан
-    kaz: Қазақстан Республикасы Үкіметінің кейбір шешімдерінің күші жойылды деп тану туралы
-  link: https://zan.gov.kz/client/#!/doc/94332/rus
+    kaz: Қазақстан Республикасы Үкiметiнiң кейбiр шешiмдерiнiң күшi жойылды деп тану туралы
+  link: https://zan.gov.kz/client/#!/doc/95382/rus
