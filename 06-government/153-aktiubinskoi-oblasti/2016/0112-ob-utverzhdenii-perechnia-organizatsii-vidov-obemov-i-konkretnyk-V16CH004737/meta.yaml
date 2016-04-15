@@ -23,3 +23,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/98876/kaz/12.01.2016
   rus: https://zan.gov.kz/client/#!/doc/98876/rus/12.01.2016
+repealed_on: 2016-04-19
+repealed_by:
+  code: '101326'
+  key: G16CH00152A
+  requisite: Постановление акимата Мартукского района Актюбинской области от 15 апреля 2016 года № 152
+  title:
+    rus: О признании утратившим силу нормативного правового акта
+    kaz: Нормативтік құқықтық актінің күші жойылды деп тану туралы
+  link: https://zan.gov.kz/client/#!/doc/101326/rus
