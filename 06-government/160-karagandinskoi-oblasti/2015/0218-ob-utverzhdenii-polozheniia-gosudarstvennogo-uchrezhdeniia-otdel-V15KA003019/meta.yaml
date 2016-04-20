@@ -23,3 +23,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/87266/kaz/18.02.2015
   rus: https://zan.gov.kz/client/#!/doc/87266/rus/18.02.2015
+repealed_on: 2016-04-30
+repealed_by:
+  code: '101816'
+  key: G16KA01616A
+  requisite: Постановление акимата города Караганды от 20 апреля 2016 года № 16/16
+  title:
+    rus: О признании утратившими силу некоторых постановлений акимата города Караганды
+    kaz: Қарағанды қаласы әкімдігінің кейбір қаулыларының күші жойылды деп тану туралы
+  link: https://zan.gov.kz/client/#!/doc/101816/rus
