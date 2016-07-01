@@ -86,12 +86,24 @@ versions:
   cause:
     code: '103218'
     key: P1600000339
+- date: 2016-07-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '103218'
+    key: P1600000339
+  also_caused_by:
+  - code: '103907'
+    key: P1600000389
+  - code: '104148'
+    key: P1600000391
 version_date:
-  kaz: 2016-06-08
-  rus: 2016-06-08
+  kaz: 2016-07-01
+  rus: 2016-07-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/83288/kaz/08.06.2016
-  rus: https://zan.gov.kz/client/#!/doc/83288/rus/08.06.2016
+  kaz: https://zan.gov.kz/client/#!/doc/83288/kaz/01.07.2016
+  rus: https://zan.gov.kz/client/#!/doc/83288/rus/01.07.2016
 caused_by:
   code: '103218'
   key: P1600000339
