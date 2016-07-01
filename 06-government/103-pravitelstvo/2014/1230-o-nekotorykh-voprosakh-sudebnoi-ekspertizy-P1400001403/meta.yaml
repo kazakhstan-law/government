@@ -33,17 +33,25 @@ versions:
   cause:
     code: '103759'
     key: P1500000766
+- date: 2016-07-01
+  portal_date: 2016-06-28
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '44562'
+    key: P1600000378
 version_date:
-  kaz: 2015-09-10
-  rus: 2015-09-10
+  kaz: 2016-06-28
+  rus: 2016-06-28
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/12034/kaz/10.09.2015
-  rus: https://zan.gov.kz/client/#!/doc/12034/rus/10.09.2015
+  kaz: https://zan.gov.kz/client/#!/doc/12034/kaz/28.06.2016
+  rus: https://zan.gov.kz/client/#!/doc/12034/rus/28.06.2016
 caused_by:
-  code: '103759'
-  key: P1500000766
-  requisite: Постановление Правительства Республики Казахстан от 10 сентября 2015 года № 766
+  code: '44562'
+  key: P1600000378
+  requisite: Постановление Правительства Республики Казахстан от 28 июня 2016 года № 378
   title:
     rus: О некоторых вопросах судебной экспертизы
     kaz: Сот сараптамасының кейбір мәселелері туралы
-  link: https://zan.gov.kz/client/#!/doc/103759/rus
+  link: https://zan.gov.kz/client/#!/doc/44562/rus
