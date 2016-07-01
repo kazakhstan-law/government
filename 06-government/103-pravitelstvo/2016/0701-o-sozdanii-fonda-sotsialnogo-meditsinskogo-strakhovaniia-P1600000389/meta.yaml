@@ -1,0 +1,26 @@
+key: P1600000389
+akn: /akn/kz/act/2016-07-01/P1600000389
+act_code: '103907'
+requisite: Постановление Правительства Республики Казахстан от 1 июля 2016 года № 389
+title:
+  rus: О создании фонда социального медицинского страхования
+  kaz: Әлеуметтік медициналық сақтандыру қорын құру туралы
+form: ПОСТ
+type_codes:
+- ДОП
+- ПОСТ
+approved_on: 2016-07-01
+in_force_from: 2016-07-16
+approved_by:
+- '103000000000'
+versions:
+- date: 2016-07-01
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2016-07-01
+  rus: 2016-07-01
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/103907/kaz/01.07.2016
+  rus: https://zan.gov.kz/client/#!/doc/103907/rus/01.07.2016
