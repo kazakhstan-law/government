@@ -23,3 +23,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/64338/kaz/03.02.2012
   rus: https://zan.gov.kz/client/#!/doc/64338/rus/03.02.2012
+repealed_on: 2016-09-09
+repealed_by:
+  code: '106123'
+  key: G16DF00137A
+  requisite: Постановление акимата Балхашского района Алматинской области от 8 сентября 2016 года № 137
+  title:
+    rus: О признаний утратившим силу некоторых постановлений акимата района
+    kaz: Аудан әкімдігінің кейбір қаулыларын күші жойылды деп тану туралы
+  link: https://zan.gov.kz/client/#!/doc/106123/rus
