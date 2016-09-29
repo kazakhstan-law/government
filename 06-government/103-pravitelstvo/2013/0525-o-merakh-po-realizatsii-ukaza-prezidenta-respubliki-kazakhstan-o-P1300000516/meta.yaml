@@ -61,11 +61,24 @@ versions:
   - rus
   cause:
     code: P1600000423
+- date: 2016-09-29
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '106726'
+    key: P1600000551
 version_date:
-  kaz: 2016-07-22
-  rus: 2016-07-22
+  kaz: 2016-09-29
+  rus: 2016-09-29
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/72788/kaz/22.07.2016
-  rus: https://zan.gov.kz/client/#!/doc/72788/rus/22.07.2016
+  kaz: https://zan.gov.kz/client/#!/doc/72788/kaz/29.09.2016
+  rus: https://zan.gov.kz/client/#!/doc/72788/rus/29.09.2016
 caused_by:
-  code: P1600000423
+  code: '106726'
+  key: P1600000551
+  requisite: Постановление Правительства Республики Казахстан от 29 сентября 2016 года № 551
+  title:
+    rus: О внесении изменений в некоторые решения Правительства Республики Казахстан
+    kaz: Қазақстан Республикасы Үкіметінің кейбір шешімдеріне өзгерістер енгізу туралы
+  link: https://zan.gov.kz/client/#!/doc/106726/rus
