@@ -87,6 +87,12 @@
 <td>от 19 сентября 2014 года № 995</td>
 </tr>
 </table>
+<table>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</table>
 </td>
 </tr>
 </table>
