@@ -54,17 +54,21 @@ versions:
   cause:
     code: '89403'
     key: P1500000288
+- date: 2017-01-04
+  portal_date: 2016-12-23
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '108506'
+    key: P1600000846
 version_date:
-  kaz: 2015-04-24
-  rus: 2015-04-24
+  kaz: 2016-12-23
+  rus: 2016-12-23
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/51352/kaz/24.04.2015
-  rus: https://zan.gov.kz/client/#!/doc/51352/rus/24.04.2015
+  kaz: https://zan.gov.kz/client/#!/doc/51352/kaz/23.12.2016
+  rus: https://zan.gov.kz/client/#!/doc/51352/rus/23.12.2016
 caused_by:
-  code: '89403'
-  key: P1500000288
-repealed_on: 2017-05-05
-repealed_by:
   code: '108506'
   key: P1600000846
   requisite: Постановление Правительства Республики Казахстан от 23 декабря 2016 года № 846
