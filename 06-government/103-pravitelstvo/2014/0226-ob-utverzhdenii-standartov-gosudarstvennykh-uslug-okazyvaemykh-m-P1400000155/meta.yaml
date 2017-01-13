@@ -35,17 +35,25 @@ versions:
   cause:
     code: '96808'
     key: P1500001063
+- date: 2017-01-13
+  portal_date: 2016-12-29
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '108770'
+    key: P1600000901
 version_date:
-  kaz: 2015-12-25
-  rus: 2015-12-25
+  kaz: 2016-12-29
+  rus: 2016-12-29
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/77187/kaz/25.12.2015
-  rus: https://zan.gov.kz/client/#!/doc/77187/rus/25.12.2015
+  kaz: https://zan.gov.kz/client/#!/doc/77187/kaz/29.12.2016
+  rus: https://zan.gov.kz/client/#!/doc/77187/rus/29.12.2016
 caused_by:
-  code: '96808'
-  key: P1500001063
-  requisite: Постановление Правительства Республики Казахстан от 25 декабря 2015 года № 1063
+  code: '108770'
+  key: P1600000901
+  requisite: Постановление Правительства Республики Казахстан от 29 декабря 2016 года № 901
   title:
     rus: О признании утратившими силу некоторых решений Правительства Республики Казахстан
-    kaz: Қазақстан Республикасы Үкіметінің кейбір шешімдерінің күші жойылды деп тану туралы
-  link: https://zan.gov.kz/client/#!/doc/96808/rus
+    kaz: Қазақстан Республикасы Үкiметiнiң кейбір шешімдерінің күші жойылды деп тану туралы
+  link: https://zan.gov.kz/client/#!/doc/108770/rus
