@@ -218,17 +218,17 @@ versions:
   cause:
     code: '112207'
     key: P1700000276
+- date: 2017-05-24
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: P1700000286
 version_date:
-  kaz: 2017-05-19
-  rus: 2017-05-19
+  kaz: 2017-05-24
+  rus: 2017-05-24
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/83297/kaz/19.05.2017
-  rus: https://zan.gov.kz/client/#!/doc/83297/rus/19.05.2017
+  kaz: https://zan.gov.kz/client/#!/doc/83297/kaz/24.05.2017
+  rus: https://zan.gov.kz/client/#!/doc/83297/rus/24.05.2017
 caused_by:
-  code: '112207'
-  key: P1700000276
-  requisite: Постановление Правительства Республики Казахстан от 19 мая 2017 года № 276
-  title:
-    rus: Некоторые вопросы Министерства по инвестициям и развитию Республики Казахстан
-    kaz: Қазақстан Республикасы Инвестициялар және даму министрлігінің кейбір мәселелері туралы
-  link: https://zan.gov.kz/client/#!/doc/112207/rus
+  code: P1700000286
