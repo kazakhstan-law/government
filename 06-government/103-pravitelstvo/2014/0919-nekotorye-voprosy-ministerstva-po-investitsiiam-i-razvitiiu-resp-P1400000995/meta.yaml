@@ -224,11 +224,24 @@ versions:
   - rus
   cause:
     code: P1700000286
+- date: 2017-05-25
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '112341'
+    key: P1700000291
 version_date:
-  kaz: 2017-05-24
-  rus: 2017-05-24
+  kaz: 2017-05-25
+  rus: 2017-05-25
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/83297/kaz/24.05.2017
-  rus: https://zan.gov.kz/client/#!/doc/83297/rus/24.05.2017
+  kaz: https://zan.gov.kz/client/#!/doc/83297/kaz/25.05.2017
+  rus: https://zan.gov.kz/client/#!/doc/83297/rus/25.05.2017
 caused_by:
-  code: P1700000286
+  code: '112341'
+  key: P1700000291
+  requisite: Постановление Правительства Республики Казахстан от 25 мая 2017 года № 291
+  title:
+    rus: О ликвидации товарищества с ограниченной ответственностью «Координатор КТРМ»
+    kaz: «ТРМК Координатор» жауапкершілігі шектеулі серіктестігін тарату туралы
+  link: https://zan.gov.kz/client/#!/doc/112341/rus
