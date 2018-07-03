@@ -55,17 +55,24 @@ versions:
   cause:
     code: '121879'
     key: P1800000289
+- date: 2018-07-03
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '123227'
+    key: P1800000405
 version_date:
-  kaz: 2018-05-24
-  rus: 2018-05-24
+  kaz: 2018-07-03
+  rus: 2018-07-03
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/107614/kaz/24.05.2018
-  rus: https://zan.gov.kz/client/#!/doc/107614/rus/24.05.2018
+  kaz: https://zan.gov.kz/client/#!/doc/107614/kaz/03.07.2018
+  rus: https://zan.gov.kz/client/#!/doc/107614/rus/03.07.2018
 caused_by:
-  code: '121879'
-  key: P1800000289
-  requisite: Постановление Правительства Республики Казахстан от 24 мая 2018 года № 289
+  code: '123227'
+  key: P1800000405
+  requisite: Постановление Правительства Республики Казахстан от 3 июля 2018 года № 405
   title:
-    rus: О признании утратившими силу некоторых решений Правительства Республики Казахстан
-    kaz: Қазақстан Республикасы Үкіметінің кейбір шешімдерінің күші жойылды деп тану туралы
-  link: https://zan.gov.kz/client/#!/doc/121879/rus
+    rus: О некоторых вопросах акционерного общества «Национальная компания «Казахстан инжиниринг» (Kazakhstan Engineering)»
+    kaz: «Қазақстан инжиниринг» (Kazakhstan Engineering)» ұлттық компаниясы» акционерлік қоғамының кейбір мәселелері туралы
+  link: https://zan.gov.kz/client/#!/doc/123227/rus
