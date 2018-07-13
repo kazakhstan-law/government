@@ -1,0 +1,26 @@
+key: P1800000425
+akn: /akn/kz/act/2018-07-13/P1800000425
+act_code: '123395'
+requisite: Постановление Правительства Республики Казахстан от 13 июля 2018 года № 425
+title:
+  rus: О некоторых вопросах Министерства юстиции Республики Казахстан
+  kaz: Қазақстан Республикасы Әділет министрлiгiнiң кейбір мәселелерi туралы
+form: ПОСТ
+type_codes:
+- ИЗМ
+- ПОСТ
+approved_on: 2018-07-13
+in_force_from: 2018-07-13
+approved_by:
+- '103000000000'
+versions:
+- date: 2018-07-13
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2018-07-13
+  rus: 2018-07-13
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/123395/kaz/13.07.2018
+  rus: https://zan.gov.kz/client/#!/doc/123395/rus/13.07.2018
