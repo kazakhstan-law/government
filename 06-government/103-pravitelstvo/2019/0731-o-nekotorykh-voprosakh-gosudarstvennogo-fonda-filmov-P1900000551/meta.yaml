@@ -1,0 +1,26 @@
+key: P1900000551
+akn: /akn/kz/act/2019-07-31/P1900000551
+act_code: '133574'
+requisite: Постановление Правительства Республики Казахстан от 31 июля 2019 года № 551
+title:
+  rus: О некоторых вопросах Государственного фонда фильмов
+  kaz: Мемлекеттік фильмдер қорының кейбір мәселелері туралы
+form: ПОСТ
+type_codes:
+- ИЗМ
+- ПОСТ
+approved_on: 2019-07-31
+in_force_from: 2019-08-02
+approved_by:
+- '103000000000'
+versions:
+- date: 2019-07-31
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2019-07-31
+  rus: 2019-07-31
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/133574/kaz/31.07.2019
+  rus: https://zan.gov.kz/client/#!/doc/133574/rus/31.07.2019
