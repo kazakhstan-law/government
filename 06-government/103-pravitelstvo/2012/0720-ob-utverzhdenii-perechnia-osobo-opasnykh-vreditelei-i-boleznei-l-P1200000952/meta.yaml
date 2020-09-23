@@ -26,3 +26,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/66724/kaz/20.07.2012
   rus: https://zan.gov.kz/client/#!/doc/66724/rus/20.07.2012
+repealed_on: 2020-10-09
+repealed_by:
+  code: '146622'
+  key: P2000000603
+  requisite: Постановление Правительства Республики Казахстан от 23 сентября 2020 года № 603
+  title:
+    rus: О признании утратившими силу некоторых решений Правительства Республики Казахстан
+    kaz: Қазақстан Республикасы Yкiметiнiң кейбiр шешiмдерiнің күші жойылды деп тану туралы
+  link: https://zan.gov.kz/client/#!/doc/146622/rus
