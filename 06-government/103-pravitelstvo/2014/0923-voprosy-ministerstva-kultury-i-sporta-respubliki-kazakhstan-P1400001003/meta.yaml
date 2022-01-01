@@ -360,12 +360,19 @@ versions:
   cause:
     code: '158431'
     key: P2100000624
+- date: 2022-01-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '158431'
+    key: P2100000624
 version_date:
-  kaz: 2021-09-09
-  rus: 2021-09-09
+  kaz: 2022-01-01
+  rus: 2022-01-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/83326/kaz/09.09.2021
-  rus: https://zan.gov.kz/client/#!/doc/83326/rus/09.09.2021
+  kaz: https://zan.gov.kz/client/#!/doc/83326/kaz/01.01.2022
+  rus: https://zan.gov.kz/client/#!/doc/83326/rus/01.01.2022
 caused_by:
   code: '158431'
   key: P2100000624
