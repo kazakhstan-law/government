@@ -134,12 +134,19 @@ versions:
   cause:
     code: '164387'
     key: P2100000992
+- date: 2022-01-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '164387'
+    key: P2100000992
 version_date:
-  kaz: 2021-12-31
-  rus: 2021-12-31
+  kaz: 2022-01-01
+  rus: 2022-01-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/133207/kaz/31.12.2021
-  rus: https://zan.gov.kz/client/#!/doc/133207/rus/31.12.2021
+  kaz: https://zan.gov.kz/client/#!/doc/133207/kaz/01.01.2022
+  rus: https://zan.gov.kz/client/#!/doc/133207/rus/01.01.2022
 caused_by:
   code: '164387'
   key: P2100000992
