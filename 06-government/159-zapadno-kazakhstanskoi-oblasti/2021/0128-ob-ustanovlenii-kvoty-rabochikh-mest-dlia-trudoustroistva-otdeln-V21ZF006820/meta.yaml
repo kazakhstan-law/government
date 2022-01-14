@@ -23,3 +23,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/152571/kaz/28.01.2021
   rus: https://zan.gov.kz/client/#!/doc/152571/rus/28.01.2021
+repealed_on: 2022-01-24
+repealed_by:
+  code: '163692'
+  key: G22ZF00002A
+  requisite: Постановление акимата Жанибекского района Западно-Казахстанской области от 14 января 2022 года № 2
+  title:
+    rus: Об установлении квоты рабочих мест по Жанибекскому району на 2022 год
+    kaz: Жәнібек ауданы бойынша 2022 жылға жұмыс орындарына квота белгілеу туралы
+  link: https://zan.gov.kz/client/#!/doc/163692/rus
