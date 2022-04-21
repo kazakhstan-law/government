@@ -23,3 +23,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/69646/kaz/14.12.2012
   rus: https://zan.gov.kz/client/#!/doc/69646/rus/14.12.2012
+repealed_on: 2022-05-06
+repealed_by:
+  code: '167356'
+  key: P220000004S
+  requisite: Нормативное постановление Верховного Суда Республики Казахстан от 21 апреля 2022 года № 4
+  title:
+    rus: О применении судами законодательства о государственных закупках
+    kaz: Соттардың мемлекеттік сатып алу жөніндегі заңнаманы қолдануы туралы
+  link: https://zan.gov.kz/client/#!/doc/167356/rus
