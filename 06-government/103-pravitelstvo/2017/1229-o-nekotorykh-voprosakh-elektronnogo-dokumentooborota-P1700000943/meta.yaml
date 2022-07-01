@@ -27,12 +27,19 @@ versions:
   cause:
     code: '168401'
     key: P2200000355
+- date: 2022-07-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '168401'
+    key: P2200000355
 version_date:
-  kaz: 2022-06-02
-  rus: 2022-06-02
+  kaz: 2022-07-01
+  rus: 2022-07-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/117816/kaz/02.06.2022
-  rus: https://zan.gov.kz/client/#!/doc/117816/rus/02.06.2022
+  kaz: https://zan.gov.kz/client/#!/doc/117816/kaz/01.07.2022
+  rus: https://zan.gov.kz/client/#!/doc/117816/rus/01.07.2022
 caused_by:
   code: '168401'
   key: P2200000355
