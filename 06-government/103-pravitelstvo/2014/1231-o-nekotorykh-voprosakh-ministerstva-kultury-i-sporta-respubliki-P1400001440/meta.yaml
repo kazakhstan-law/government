@@ -34,17 +34,24 @@ versions:
   cause:
     code: '98379'
     key: P1600000027
+- date: 2022-08-19
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '170948'
+    key: P2200000581
 version_date:
-  kaz: 2016-01-27
-  rus: 2016-01-27
+  kaz: 2022-08-19
+  rus: 2022-08-19
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/85733/kaz/27.01.2016
-  rus: https://zan.gov.kz/client/#!/doc/85733/rus/27.01.2016
+  kaz: https://zan.gov.kz/client/#!/doc/85733/kaz/19.08.2022
+  rus: https://zan.gov.kz/client/#!/doc/85733/rus/19.08.2022
 caused_by:
-  code: '98379'
-  key: P1600000027
-  requisite: Постановление Правительства Республики Казахстан от 27 января 2016 года № 27
+  code: '170948'
+  key: P2200000581
+  requisite: Постановление Правительства Республики Казахстан от 19 августа 2022 года № 581
   title:
-    rus: О некоторых вопросах республиканской собственности
-    kaz: Республикалық меншіктің кейбір мәселелері туралы
-  link: https://zan.gov.kz/client/#!/doc/98379/rus
+    rus: Некоторые вопросы Министерства просвещения Республики Казахстан
+    kaz: Қазақстан Республикасы Оқу-ағарту министрлiгінің кейбiр мәселелерi
+  link: https://zan.gov.kz/client/#!/doc/170948/rus
