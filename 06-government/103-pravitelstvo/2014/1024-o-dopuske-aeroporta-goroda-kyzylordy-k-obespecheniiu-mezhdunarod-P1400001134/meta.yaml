@@ -19,9 +19,25 @@ versions:
   languages:
   - kaz
   - rus
+- date: 2022-08-22
+  portal_date: 2022-08-18
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '170754'
+    key: P2200000571
 version_date:
-  kaz: 2014-10-24
-  rus: 2014-10-24
+  kaz: 2022-08-18
+  rus: 2022-08-18
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/106108/kaz/24.10.2014
-  rus: https://zan.gov.kz/client/#!/doc/106108/rus/24.10.2014
+  kaz: https://zan.gov.kz/client/#!/doc/106108/kaz/18.08.2022
+  rus: https://zan.gov.kz/client/#!/doc/106108/rus/18.08.2022
+caused_by:
+  code: '170754'
+  key: P2200000571
+  requisite: Постановление Правительства Республики Казахстан от 18 августа 2022 года № 571
+  title:
+    rus: О признании утратившими силу некоторых решений Правительства Республики Казахстан
+    kaz: Қазақстан Республикасы Үкіметінің кейбір шешімдерінің күші жойылды деп тану туралы
+  link: https://zan.gov.kz/client/#!/doc/170754/rus
