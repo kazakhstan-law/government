@@ -23,3 +23,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/175514/kaz/07.12.2022
   rus: https://zan.gov.kz/client/#!/doc/175514/rus/07.12.2022
+repealed_on: 2023-10-29
+repealed_by:
+  code: '187313'
+  key: G23UK00240A
+  requisite: Постановление акимата Сарыагашского района Туркестанской области от 14 августа 2023 года № 240
+  title:
+    rus: О признании утратившими силу некоторых постановлений
+    kaz: Кейбір қаулылардың күші жойылды деп тану туралы
+  link: https://zan.gov.kz/client/#!/doc/187313/rus
