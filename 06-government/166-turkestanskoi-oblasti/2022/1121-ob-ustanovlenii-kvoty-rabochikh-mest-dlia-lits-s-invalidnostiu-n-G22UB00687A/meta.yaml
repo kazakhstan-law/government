@@ -23,3 +23,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/173970/kaz/21.11.2022
   rus: https://zan.gov.kz/client/#!/doc/173970/rus/21.11.2022
+repealed_on: 2023-10-02
+repealed_by:
+  code: '186315'
+  key: G23UB00487A
+  requisite: Постановление акимата города Арыс Туркестанской области от 15 сентября 2023 года № 487
+  title:
+    rus: О признании утратившими силу некоторых постановлений
+    kaz: Кейбір қаулылардың күші жойылды деп тану туралы
+  link: https://zan.gov.kz/client/#!/doc/186315/rus
