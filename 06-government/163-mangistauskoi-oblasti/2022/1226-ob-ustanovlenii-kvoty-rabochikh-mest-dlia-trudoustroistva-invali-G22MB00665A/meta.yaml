@@ -23,3 +23,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/176467/kaz/26.12.2022
   rus: https://zan.gov.kz/client/#!/doc/176467/rus/26.12.2022
+repealed_on: 2023-11-27
+repealed_by:
+  code: '188300'
+  key: G23MB00539A
+  requisite: Постановление акимата города Жанаозен Мангистауской области от 14 ноября 2023 года № 539
+  title:
+    rus: О признании утратившими силу некоторых постановлений акимата города Жанаозен
+    kaz: Жаңаөзен қаласы әкімдігінің кейбір қаулыларының күшін жою деп тану туралы
+  link: https://zan.gov.kz/client/#!/doc/188300/rus
