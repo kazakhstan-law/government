@@ -23,3 +23,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/175143/kaz/01.12.2022
   rus: https://zan.gov.kz/client/#!/doc/175143/rus/01.12.2022
+repealed_on: 2024-02-09
+repealed_by:
+  code: '192921'
+  key: G23CB00348A
+  requisite: Постановление акимата Айтекебийского района Актюбинской области от 6 декабря 2023 года № 348
+  title:
+    rus: О признании утратившим силу некоторых постановлений акимата Айтекебийского района
+    kaz: Әйтеке би ауданы әкімдігінің кейбір қаулыларының күшін жою туралы
+  link: https://zan.gov.kz/client/#!/doc/192921/rus
