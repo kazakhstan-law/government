@@ -23,3 +23,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/174640/kaz/29.11.2022
   rus: https://zan.gov.kz/client/#!/doc/174640/rus/29.11.2022
+repealed_on: 2024-01-09
+repealed_by:
+  code: '191135'
+  key: G23FA01090A
+  requisite: Постановление акимата города Семей области Абай от 27 декабря 2023 года № 1090
+  title:
+    rus: О признании утратившими силу некоторых постановлений акимата города Семей
+    kaz: Семей қаласы әкімдігінің кейбір қаулыларының күші жойылды деп тану туралы
+  link: https://zan.gov.kz/client/#!/doc/191135/rus
