@@ -240,12 +240,19 @@ versions:
   cause:
     code: '190756'
     key: P2300001089
+- date: 2024-01-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '190756'
+    key: P2300001089
 version_date:
-  kaz: 2023-12-07
-  rus: 2023-12-07
+  kaz: 2024-01-01
+  rus: 2024-01-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/133479/kaz/07.12.2023
-  rus: https://zan.gov.kz/client/#!/doc/133479/rus/07.12.2023
+  kaz: https://zan.gov.kz/client/#!/doc/133479/kaz/01.01.2024
+  rus: https://zan.gov.kz/client/#!/doc/133479/rus/01.01.2024
 caused_by:
   code: '190756'
   key: P2300001089
