@@ -23,3 +23,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/153292/kaz/01.03.2021
   rus: https://zan.gov.kz/client/#!/doc/153292/rus/01.03.2021
+repealed_on: 2024-02-12
+repealed_by:
+  code: '193208'
+  key: G24CI00028A
+  requisite: Постановление акимата Мугалжарского района Актюбинской области от 9 февраля 2024 года № 28
+  title:
+    rus: Об установлении публичного сервитута
+    kaz: Қауымдық сервитут белгілеу туралы
+  link: https://zan.gov.kz/client/#!/doc/193208/rus
