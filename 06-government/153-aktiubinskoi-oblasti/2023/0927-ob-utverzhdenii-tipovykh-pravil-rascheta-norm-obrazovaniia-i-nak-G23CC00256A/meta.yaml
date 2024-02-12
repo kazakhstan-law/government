@@ -23,3 +23,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/186911/kaz/27.09.2023
   rus: https://zan.gov.kz/client/#!/doc/186911/rus/27.09.2023
+repealed_on: 2024-02-14
+repealed_by:
+  code: '193247'
+  key: G24CC00028A
+  requisite: Постановление акимата Алгинского района Актюбинской области от 12 февраля 2024 года № 28
+  title:
+    rus: О признании утратившим силу некоторых постановлений акимата Алгинского района
+    kaz: Алға ауданы әкімдігінің күші жойылды деп танылған кейбір қаулыларының тізбесі
+  link: https://zan.gov.kz/client/#!/doc/193247/rus
