@@ -23,3 +23,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/159910/kaz/28.10.2021
   rus: https://zan.gov.kz/client/#!/doc/159910/rus/28.10.2021
+repealed_on: 2024-06-18
+repealed_by:
+  code: '197323'
+  key: G24SJ00166A
+  requisite: Постановление акимата Мамлютского района Северо-Казахстанской области от 4 июня 2024 года № 166
+  title:
+    rus: Об утверждении Правил предоставления коммунальных услуг
+    kaz: Коммуналдық көрсетілетін қызметтерді ұсынудың қағидаларын бекіту туралы
+  link: https://zan.gov.kz/client/#!/doc/197323/rus
