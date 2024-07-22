@@ -317,12 +317,19 @@ versions:
   cause:
     code: '198647'
     key: P2400000538
+- date: 2024-07-22
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '198647'
+    key: P2400000538
 version_date:
-  kaz: 2024-07-09
-  rus: 2024-07-09
+  kaz: 2024-07-22
+  rus: 2024-07-22
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/133207/kaz/09.07.2024
-  rus: https://zan.gov.kz/client/#!/doc/133207/rus/09.07.2024
+  kaz: https://zan.gov.kz/client/#!/doc/133207/kaz/22.07.2024
+  rus: https://zan.gov.kz/client/#!/doc/133207/rus/22.07.2024
 caused_by:
   code: '198647'
   key: P2400000538
