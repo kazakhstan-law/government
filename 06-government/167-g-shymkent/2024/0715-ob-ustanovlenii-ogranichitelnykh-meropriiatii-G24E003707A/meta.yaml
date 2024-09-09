@@ -23,3 +23,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/198799/kaz/15.07.2024
   rus: https://zan.gov.kz/client/#!/doc/198799/rus/15.07.2024
+repealed_on: 2024-09-16
+repealed_by:
+  code: '200614'
+  key: G24E004709A
+  requisite: Постановление акимата города Шымкент от 9 сентября 2024 года № 4709
+  title:
+    rus: О снятии ограничительных мероприятий
+    kaz: Шектеу іс-шараларын тоқтату туралы
+  link: https://zan.gov.kz/client/#!/doc/200614/rus
