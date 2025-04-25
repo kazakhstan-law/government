@@ -1,0 +1,26 @@
+key: P2500000268
+akn: /akn/kz/act/2025-04-25/P2500000268
+act_code: '209527'
+requisite: Постановление Правительства Республики Казахстан от 25 апреля 2025 года № 268
+title:
+  rus: О некоторых вопросах Национальной гвардии Республики Казахстан
+  kaz: Қазақстан Республикасы Ұлттық ұланының кейбір мәселелері туралы
+form: ПОСТ
+type_codes:
+- ДОП
+- ПОСТ
+approved_on: 2025-04-25
+in_force_from: 2025-04-25
+approved_by:
+- '103000000000'
+versions:
+- date: 2025-04-25
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2025-04-25
+  rus: 2025-04-25
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/209527/kaz/25.04.2025
+  rus: https://zan.gov.kz/client/#!/doc/209527/rus/25.04.2025
