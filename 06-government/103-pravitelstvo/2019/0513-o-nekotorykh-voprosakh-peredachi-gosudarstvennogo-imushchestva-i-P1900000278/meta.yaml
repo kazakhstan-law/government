@@ -18,9 +18,24 @@ versions:
   languages:
   - kaz
   - rus
+- date: 2025-08-26
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '213590'
+    key: P2500000681
 version_date:
-  kaz: 2019-05-13
-  rus: 2019-05-13
+  kaz: 2025-08-26
+  rus: 2025-08-26
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/131326/kaz/13.05.2019
-  rus: https://zan.gov.kz/client/#!/doc/131326/rus/13.05.2019
+  kaz: https://zan.gov.kz/client/#!/doc/131326/kaz/26.08.2025
+  rus: https://zan.gov.kz/client/#!/doc/131326/rus/26.08.2025
+caused_by:
+  code: '213590'
+  key: P2500000681
+  requisite: Постановление Правительства Республики Казахстан от 26 августа 2025 года № 681
+  title:
+    rus: Об определении перечня водохозяйственных сооружений, находящихся в республиканской собственности
+    kaz: Республикалық меншіктегі су шаруашылығы құрылысжайларының тізбесін айқындау туралы
+  link: https://zan.gov.kz/client/#!/doc/213590/rus
