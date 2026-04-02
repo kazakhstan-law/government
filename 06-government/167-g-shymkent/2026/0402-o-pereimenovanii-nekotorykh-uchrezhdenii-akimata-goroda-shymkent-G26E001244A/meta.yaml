@@ -1,0 +1,27 @@
+key: G26E001244A
+akn: /akn/kz/act/2026-04-02/G26E001244A
+act_code: '223876'
+requisite: Постановление акимата города Шымкент от 2 апреля 2026 года № 1244
+title:
+  rus: О переименовании некоторых учреждений акимата города Шымкент
+  kaz: Шымкент қаласы әкімдігінің кейбір мекемелерін қайта атау туралы
+form: ПОСТ
+type_codes:
+- ДОП
+- ИЗМ
+- ПОСТ
+approved_on: 2026-04-02
+in_force_from: 2026-04-13
+approved_by:
+- '167000000001'
+versions:
+- date: 2026-04-02
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-04-02
+  rus: 2026-04-02
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/223876/kaz/02.04.2026
+  rus: https://zan.gov.kz/client/#!/doc/223876/rus/02.04.2026
