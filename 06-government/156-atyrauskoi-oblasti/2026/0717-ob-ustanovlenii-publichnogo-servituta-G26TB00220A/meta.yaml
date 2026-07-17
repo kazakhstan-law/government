@@ -1,0 +1,25 @@
+key: G26TB00220A
+akn: /akn/kz/act/2026-07-17/G26TB00220A
+act_code: '232523'
+requisite: Постановление акимата Жылыойского района Атырауской области от 17 июля 2026 года № 220
+title:
+  rus: Об установлении публичного сервитута
+  kaz: Жария сервитутты белгілеу туралы
+form: ПОСТ
+type_codes:
+- ПОСТ
+approved_on: 2026-07-17
+in_force_from: 2026-12-04
+approved_by:
+- '156009000001'
+versions:
+- date: 2026-07-17
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-07-17
+  rus: 2026-07-17
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/232523/kaz/17.07.2026
+  rus: https://zan.gov.kz/client/#!/doc/232523/rus/17.07.2026
