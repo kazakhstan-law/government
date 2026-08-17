@@ -2,7 +2,9 @@
 
 > *Ескерту. Тақырып жаңа редакцияда - ҚР Үкіметінің 2012.11.07 N 1413 (алғашқы ресми жарияланғанынан кейін күнтізбелік он күн өткен соң қолданысқа енгізіледі) Қаулысымен.*
 
-"Ерекше қорғалатын табиғи аумақтар туралы" Қазақстан Республикасының 2006 жылғы 7 шiлдедегi Заңына сәйкес Қазақстан Республикасының Үкiметi ҚАУЛЫ ЕТЕДI :
+«Ерекше қорғалатын табиғи аумақтар туралы» Қазақстан Республикасының Заңына сәйкес Қазақстан Республикасының Үкіметі ҚАУЛЫ ЕТЕДІ:
+
+> *Ескерту. Кіріспе жаңа редакцияда - ҚР Үкіметінің 17.08.2026 № 726 (қол қойылған күнінен бастап қолданысқа енгізіледі) қаулысымен.*
 
 <a id="para_1"></a>
 
@@ -2482,21 +2484,16 @@ Lichenes
 > *Қазақстан Республикасы*  
 > *Үкіметінің*  
 > *2006 жылғы 31 қазандағы*  
-> *N 1034 қаулысымен*  
+> *№ 1034 қаулысымен*  
 > *бекітілген*
-
-> *Утвержден*  
-> *постановлением Правительства*  
-> *Республики Казахстан*  
-> *от 31 октября 2006 года N 1034*
 
 ## Жануарлардың сирек кездесетiн және құрып кету қаупi төнген түрлерiнiң тiзбесi Перечень редких и находящихся под угрозой исчезновения видов животных
 
-> *Ескерту. Тізбе жаңа редакцияда - ҚР Үкіметінің 2012.11.07 № 1413 (алғашқы ресми жарияланғанынан кейін күнтізбелік он күн өткен соң қолданысқа енгізіледі); өзгерістер енгізілді - ҚР Үкіметінің 09.11.2020 № 746 (алғашқы ресми жарияланған күнінен кейін күнтізбелік он күн өткен соң қолданысқа енгізіледі); 05.04.2021 № 207 (алғашқы ресми жарияланған күнінен бастап күнтізбелік он күн өткен соң қолданысқа енгізіледі); 16.09.2022 № 706 (алғашқы ресми жарияланған күнінен кейін күнтізбелік он күн өткен соң қолданысқа енгізіледі) қаулыларымен.*
+> *Ескерту. Тізбе жаңа редакцияда - ҚР Үкіметінің 17.08.2026 № 726 (қол қойылған күнінен бастап қолданысқа енгізіледі) қаулысымен.*
 
 <table>
 <tr>
-<td colspan="5">Атауы/Наименование</td>
+<td colspan="4">Атауы/Наименование</td>
 </tr>
 <tr>
 <td>
@@ -2505,7 +2502,7 @@ Lichenes
 №
 п/п
 </td>
-<td colspan="2">
+<td>
 Қазақ тiлiнде
 На казахском языке
 </td>
@@ -2519,1541 +2516,1641 @@ Lichenes
 </td>
 </tr>
 <tr>
-<th>1</th>
-<th colspan="2">2</th>
-<th>3</th>
-<th>4</th>
-</tr>
-<tr>
-<td colspan="5">
-Жануарлар
-Түр тармағы - Омыртқалылар
-Дөңгелекауыздылар класы
-Animals
-Vertebrates
-Cyclostomata
-Животные
-Подтип - Позвоночные
-Класс - Круглоротые
+<td colspan="4">
+Жануарлар дүниесі
+Омыртқасыздар тобы
+Буылтық құрттар типі
+Азқылшықтылар класы
+Люмбрикоморфалар отряды
+Regnum animalia
+Group invertebrates
+Typus annelida
+Classis oligochaeta
+Ordo lumbricomorpha
+Животный мир
+Группа беспозвоночные
+Тип кольчатые черви
+Класс малощетинковые
+Отряд люмбрикоморфа
 </td>
 </tr>
 <tr>
 <td>1</td>
-<td colspan="2">Каспий тiлтiсi</td>
-<td>Caspiomyzon wagneri Kessler</td>
-<td>Каспийская минога</td>
-</tr>
-<tr>
-<td colspan="5">
-Сүйектi балықтар класы
-Osteichthyes
-Класс - Костные рыбы
-</td>
-</tr>
-<tr>
-<td>2</td>
-<td colspan="2">Ciбip бeкipeci</td>
-<td>Acipenser baeri</td>
-<td>Сибирский осетр</td>
-</tr>
-<tr>
-<td>3</td>
-<td colspan="2">Пiлмай (арал және iле популяциясы)</td>
-<td>Acipenser nudiventris</td>
-<td>Шип (аральская и илийская популяции)</td>
-</tr>
-<tr>
-<td>4</td>
-<td colspan="2">Сырдария тасбекiресi</td>
-<td>Pseudocaphirhynchus fedtschenkoi</td>
-<td>Сырдарьинский лжелопатонос</td>
-</tr>
-<tr>
-<td>5</td>
-<td colspan="2">Волга көп аталықты майшабағы</td>
-<td>Alosa kessleri volgensis</td>
-<td>Волжская многотычинковая сельдь</td>
-</tr>
-<tr>
-<td>6</td>
-<td colspan="2">Каспий албырты</td>
-<td>Salmo trutta caspius</td>
-<td>Каспийский лосось</td>
-</tr>
-<tr>
-<td>7</td>
-<td colspan="2">Арал албырты</td>
-<td>Salmo trutta aralensis</td>
-<td>Аральский лосось</td>
-</tr>
-<tr>
-<td>8</td>
-<td colspan="2">Таймен</td>
-<td>Hucho taimen</td>
-<td>Таймень</td>
-</tr>
-<tr>
-<td>9</td>
-<td colspan="2">Сылан</td>
-<td>Stenodus leucichthys nelma</td>
-<td>Нельма</td>
-</tr>
-<tr>
-<td>10</td>
-<td colspan="2">Ақбалық</td>
-<td>Stenodus leucichthys leucichthys</td>
-<td>Белорыбица</td>
-</tr>
-<tr>
-<td>11</td>
-<td colspan="4">алып тасталды - ҚР Үкіметінің 16.09.2022 № 706 (алғашқы ресми жарияланған күнінен кейін күнтізбелік он күн өткен соң қолданысқа енгізіледі) қаулысымен</td>
-</tr>
-<tr>
-<td>12</td>
-<td colspan="2">Шортан тектес ақмарқа</td>
-<td>Aspiolusius esocinus</td>
-<td>Щуковидный жерех (лысач)</td>
-</tr>
-<tr>
-<td>13</td>
-<td colspan="2">Арал қаязы</td>
-<td>Barbus brachycephalus brachycephalus</td>
-<td>Аральский усач</td>
-</tr>
-<tr>
-<td>14</td>
-<td colspan="2">Түркiстан қаязы</td>
-<td>Barbus capito conocephalus</td>
-<td>Туркестанский усач</td>
-</tr>
-<tr>
-<td>15</td>
-<td colspan="2">Iле қарабалығы (iле популяциясы)</td>
-<td>Schizothorax argentatus pseudaksaiensis</td>
-<td>Илийская маринка (илийская популяция)</td>
-</tr>
-<tr>
-<td>16</td>
-<td colspan="2">Шу сүйрiкқанаты</td>
-<td>Capoetobrama kuschakewitschi orientalis</td>
-<td>Чуйская остролучка</td>
-</tr>
-<tr>
-<td>17</td>
-<td colspan="2">Балқаш алабұғасы (балқаш-iле популяциясы)</td>
-<td>Perca schrenki</td>
-<td>Балхашский окунь (балхаш-илийская популяция)</td>
-</tr>
-<tr>
-<td>18</td>
-<td colspan="2">Шатқалдық тас тасалағыш</td>
-<td>Cottus jaxartensis</td>
-<td>Чаткальский подкаменщик</td>
-</tr>
-<tr>
-<td colspan="5">
-Қосмекендiлер класы
-Amphibia
-Класс - Земноводные
-</td>
-</tr>
-<tr>
-<td>19</td>
-<td colspan="2">Жетiсу бақатiсi</td>
-<td>Ranodon sibiricus</td>
-<td>Семиреченский лягушкозуб</td>
-</tr>
-<tr>
-<td>20</td>
-<td colspan="2">Даната құрбақасы</td>
-<td>Bufo danatensis</td>
-<td>Данатинская жаба</td>
-</tr>
-<tr>
-<td>21</td>
-<td colspan="2">Қызылаяқ бақа</td>
-<td>Rana amurensis</td>
-<td>Сибирская лягушка</td>
-</tr>
-<tr>
-<td colspan="5">
-Бауырымен жорғалаушылар класы
-Reptilia
-Класс - Пресмыкающиеся
-</td>
-</tr>
-<tr>
-<td>22</td>
-<td colspan="2">Шұбар батбат кесiртке</td>
-<td>Phrynocephalus versicolor</td>
-<td>Пестрая круглоголовка</td>
-</tr>
-<tr>
-<td>23</td>
-<td colspan="2">Зайсан батбат кecipткeci</td>
-<td>Phrynocephalus melanurus</td>
-<td>Зайсанская круглоголовка</td>
-</tr>
-<tr>
-<td>24</td>
-<td colspan="2">Кесел, алабажақ кесiртке</td>
-<td>Varanus griseus</td>
-<td>Серый варан</td>
-</tr>
-<tr>
-<td>25</td>
-<td colspan="2">Сары бауыр кесiртке</td>
-<td>Ophisaurus apodus</td>
-<td>Желтопузик</td>
-</tr>
-<tr>
-<td>26</td>
-<td colspan="2">Үлкен көз кесiртке</td>
-<td>Eremias multiocellata</td>
-<td>Глазчатая ящурка</td>
-</tr>
-<tr>
-<td>27</td>
-<td colspan="2">Шұбар кесiртке</td>
-<td>Eremias vermiculata</td>
-<td>Центральноазиатская ящурка</td>
-</tr>
-<tr>
-<td>28</td>
-<td colspan="2">Қызылжолақ абжылан</td>
-<td>Coluber rhodorhachis</td>
-<td>Краснополосый полоз</td>
-</tr>
-<tr>
-<td>29</td>
-<td colspan="2">Сарықұрсақ абжылан</td>
-<td>Coluber caspius</td>
-<td>Желтобрюхий полоз</td>
-</tr>
-<tr>
-<td>30</td>
-<td colspan="2">Төрт жолақты абжылан</td>
-<td>Elaphe quatuorlineata</td>
-<td>Четырехполосый полоз</td>
-</tr>
-<tr>
-<td>31</td>
-<td colspan="2">Жолақты абжылан</td>
-<td>Coluber spinalis</td>
-<td>Полосатый полоз</td>
-</tr>
-<tr>
-<td colspan="5">
-Құстар класы
-Aves
-Класс - Птицы
-</td>
-</tr>
-<tr>
-<td>32</td>
-<td colspan="2">Қызғылт бiрқазан</td>
-<td>Pelecanus onocrotalus</td>
-<td>Розовый пеликан</td>
-</tr>
-<tr>
-<td>33</td>
-<td colspan="2">Бұйра бiрқазан</td>
-<td>Pelecanus crispus</td>
-<td>Кудрявый пеликан</td>
-</tr>
-<tr>
-<td>34</td>
-<td colspan="2">Сарықұтан</td>
-<td>Ardeola ralloides</td>
-<td>Желтая цапля</td>
-</tr>
-<tr>
-<td>35</td>
-<td colspan="2">Кiшкене аққұтан</td>
-<td>Egretta garzetta</td>
-<td>Малая белая цапля</td>
-</tr>
-<tr>
-<td>36</td>
-<td colspan="2">Жалбағай, қалбағай</td>
-<td>Platalea leucorodia</td>
-<td>Колпица</td>
-</tr>
-<tr>
-<td>37</td>
-<td colspan="2">Қарабай</td>
-<td>Plegadis falcinellus</td>
-<td>Каравайка</td>
-</tr>
-<tr>
-<td>38</td>
-<td colspan="2">Түркiстан ақ дегелегi</td>
-<td>Ciconia ciconia asiatica</td>
-<td>Туркестанский белый аист</td>
-</tr>
-<tr>
-<td>39</td>
-<td colspan="2">Қара дегелек</td>
-<td>Ciconia nigra</td>
-<td>Черный аист</td>
-</tr>
-<tr>
-<td>40</td>
-<td colspan="2">Қоқиқаз</td>
-<td>Phoenicopterus roseus</td>
-<td>Фламинго</td>
-</tr>
-<tr>
-<td>41</td>
-<td colspan="2">Шиқылдақ қаз</td>
-<td>Anser erythropus</td>
-<td>Гусь пискулька</td>
-</tr>
-<tr>
-<td>42</td>
-<td colspan="2">Қутұмсық қаз</td>
-<td>Cygnopsis cygnoides</td>
-<td>Гусь-сухонос</td>
-</tr>
-<tr>
-<td>43</td>
-<td colspan="2">Қызылжемсаулы қарашақаз</td>
-<td>Rufibrenta ruficollis</td>
-<td>Краснозобая казарка</td>
-</tr>
-<tr>
-<td>44</td>
-<td colspan="2">Сұңқылдақ аққу</td>
-<td>Cygnus cygnus</td>
-<td>Лебедь-кликун</td>
-</tr>
-<tr>
-<td>45</td>
-<td colspan="2">Кiшi аққу</td>
-<td>Cygnus bewickii</td>
-<td>Малый лебедь</td>
-</tr>
-<tr>
-<td>46</td>
-<td colspan="2">Мәрмәр шүрегей</td>
-<td>Anas angustirostris</td>
-<td>Мраморный чирок</td>
-</tr>
-<tr>
-<td>47</td>
-<td colspan="2">Алакөз қаралаүйрек</td>
-<td>Aythya nyroca</td>
-<td>Белоглазая чернеть</td>
-</tr>
-<tr>
-<td>48</td>
-<td colspan="2">Дентұмсық тұрпан</td>
-<td>Mellanitta deglandi</td>
-<td>Горбоносый турпан</td>
-</tr>
-<tr>
-<td>49</td>
-<td colspan="2">Қара тұрпан</td>
-<td>Melanitta fusca</td>
-<td>Черный турпан</td>
-</tr>
-<tr>
-<td>50</td>
-<td colspan="2">Ақбас үйрек</td>
-<td>Oxyura leucocephala</td>
-<td>Савка</td>
-</tr>
-<tr>
-<td>51</td>
-<td colspan="2">Балықшы тұйғын</td>
-<td>Pandion haliaetus</td>
-<td>Скопа</td>
-</tr>
-<tr>
-<td>52</td>
-<td colspan="2">Жыланшы қыран, бүркiт</td>
-<td>Circaetus gallicus</td>
-<td>Змееяд</td>
-</tr>
-<tr>
-<td>53</td>
-<td colspan="2">Бақалтақ қыран</td>
-<td>Aquila pennatus</td>
-<td>Орел-карлик</td>
-</tr>
-<tr>
-<td>54</td>
-<td colspan="2">Дала қыраны</td>
-<td>Aquila rapax</td>
-<td>Степной орел</td>
-</tr>
-<tr>
-<td>55</td>
-<td colspan="2">Қарақұс</td>
-<td>Aquila heliaca</td>
-<td>Могильник</td>
-</tr>
-<tr>
-<td>56</td>
-<td colspan="2">Бүркiт</td>
-<td>Aquila chrysaetus</td>
-<td>Беркут</td>
-</tr>
-<tr>
-<td>57</td>
-<td colspan="2">Ақиық субүркiт</td>
-<td>Haliaeetus leucoryphus</td>
-<td>Орлан-долгохвост</td>
-</tr>
-<tr>
-<td>58</td>
-<td colspan="2">Аққұйрықты субүркiт</td>
-<td>Haliaeetus albicilla</td>
-<td>Орлан-белохвост</td>
-</tr>
-<tr>
-<td>59</td>
-<td colspan="2">Сақалтай, қозықұмай</td>
-<td>Gypaetus barbatus</td>
-<td>Бородач</td>
-</tr>
-<tr>
-<td>60</td>
-<td colspan="2">Жұртшы</td>
-<td>Neophron percnopterus</td>
-<td>Стервятник</td>
-</tr>
-<tr>
-<td>61</td>
-<td colspan="2">Құмай</td>
-<td>Gyps himalayensis</td>
-<td>Кумай</td>
-</tr>
-<tr>
-<td>62</td>
-<td colspan="2">Ақсұңқар</td>
-<td>Falco rusticolus</td>
-<td>Кречет</td>
-</tr>
-<tr>
-<td>63</td>
-<td colspan="2">Ителгi</td>
-<td>Falco cherrug</td>
-<td>Балобан</td>
-</tr>
-<tr>
-<td>64</td>
-<td colspan="2">Бидайық</td>
-<td>Falco pelegrinoides</td>
-<td>Шахин</td>
-</tr>
-<tr>
-<td>65</td>
-<td colspan="2">Лашын</td>
-<td>Falco peregrinus</td>
-<td>Сапсан</td>
-</tr>
-<tr>
-<td>66</td>
-<td colspan="2">Алтай ұлары</td>
-<td>Tetraogallus altaicus</td>
-<td>Алтайский улар</td>
-</tr>
-<tr>
-<td>67</td>
-<td colspan="2">Ақтырна</td>
-<td>Grus leucogeranus</td>
-<td>Стерх</td>
-</tr>
-<tr>
-<td>68</td>
-<td colspan="2">Тазтырна</td>
-<td>Grus grus</td>
-<td>Серый журавль</td>
-</tr>
-<tr>
-<td>69</td>
-<td colspan="2">Ақбас тырна</td>
-<td>Anthropoides virgo</td>
-<td>Журавль-красавка</td>
-</tr>
-<tr>
-<td>70</td>
-<td colspan="2">Көңмаңдай</td>
-<td>Porphyrio роrphyrio</td>
-<td>Султанка</td>
-</tr>
-<tr>
-<td>71</td>
-<td colspan="2">Дуадақ</td>
-<td>Otis tarda</td>
-<td>Дрофа</td>
-</tr>
-<tr>
-<td>72</td>
-<td colspan="2">Безгелдек</td>
-<td>Otis tetrax</td>
-<td>Стрепет</td>
-</tr>
-<tr>
-<td>73</td>
-<td colspan="2">Жек дуадақ</td>
-<td>Chlamydotis undulata</td>
-<td>Джек</td>
-</tr>
-<tr>
-<td>74</td>
-<td colspan="2">Тарғақ</td>
-<td>Chettusia gregaria</td>
-<td>Кречетка</td>
-</tr>
-<tr>
-<td>75</td>
-<td colspan="2">Орақтұмсық</td>
-<td>Ibidorhyncha struthersii</td>
-<td>Серпоклюв</td>
-</tr>
-<tr>
-<td>76</td>
-<td colspan="2">Кiшi шалшықшы құс</td>
-<td>Numenius minutus</td>
-<td>Кроншнеп-малютка</td>
-</tr>
-<tr>
-<td>77</td>
-<td colspan="2">Сүйiр тұмсықты шалшықшы құс</td>
-<td>Numenius tenuirostris</td>
-<td>Тонкоклювый кроншнеп</td>
-</tr>
-<tr>
-<td>78</td>
-<td colspan="2">Азиялық тарбаң шырғалақ</td>
-<td>Limnodromus semipalmamatus</td>
-<td>Азиатский бекасовидный веретенник</td>
-</tr>
-<tr>
-<td>79</td>
-<td colspan="2">Қарабас өгiз шағала</td>
-<td>Larus ichthyaetus</td>
-<td>Черноголовый хохотун</td>
-</tr>
-<tr>
-<td>80</td>
-<td colspan="2">Қарамойнақ шағала</td>
-<td>Larus relictus</td>
-<td>Реликтовая чайка</td>
-</tr>
-<tr>
-<td>81</td>
-<td colspan="2">Қарабауыр бұлдырық</td>
-<td>Pterocles orientalis</td>
-<td>Чернобрюхий рябок</td>
-</tr>
-<tr>
-<td>82</td>
-<td colspan="2">Ақбауыр бұлдырық</td>
-<td>Pterocles alchata</td>
-<td>Белобрюхий рябок</td>
-</tr>
-<tr>
-<td>83</td>
-<td colspan="2">Ұбақ, қолаңтөс</td>
-<td>Syrrhaptes paradoxus</td>
-<td>Саджа</td>
-</tr>
-<tr>
-<td>84</td>
-<td colspan="2">Қоңыр кептер</td>
-<td>Columba eversmanni</td>
-<td>Бурый голубь</td>
-</tr>
-<tr>
-<td>85</td>
-<td colspan="2">Yкi</td>
-<td>Bubo bubo</td>
-<td>Филин</td>
-</tr>
-<tr>
-<td>86</td>
-<td colspan="2">Iле жорға торғайы</td>
-<td>Podoces panderi ilensis</td>
-<td>Илийская саксаульная сойка</td>
-</tr>
-<tr>
-<td>87</td>
-<td colspan="2">Көкқұс</td>
-<td>Myophonus coeruleus</td>
-<td>Синяя птица</td>
-</tr>
-<tr>
-<td>88</td>
-<td colspan="2">Үлкен құралайқұс</td>
-<td>Carpodacus rubicilla</td>
-<td>Большая чечевица</td>
-</tr>
-<tr>
-<td colspan="5">
-Сүт қоректiлер класы
-Mammalia
-Класс - Млекопитающие
-</td>
-</tr>
-<tr>
-<td>89</td>
-<td colspan="2">Көптiстi жертесер</td>
-<td>Suncus etruscus</td>
-<td>Белозубка малютка</td>
-</tr>
-<tr>
-<td>90</td>
-<td colspan="2">Жұпар тышқан</td>
-<td>Desmana moschata</td>
-<td>Выхухоль</td>
-</tr>
-<tr>
-<td>91</td>
-<td colspan="2">Иконников жарқанаты</td>
-<td>Myotis ikonnikovy</td>
-<td>Ночница Иконникова</td>
-</tr>
-<tr>
-<td>92</td>
-<td colspan="2">Азия жалпаққұлақты жарқанаты</td>
-<td>Barbastella leucomelas</td>
-<td>Азиатская широкоушка</td>
-</tr>
-<tr>
-<td>93</td>
-<td colspan="2">Бобринский жарқанаты</td>
-<td>Eptesicus bobrinskii</td>
-<td>Кожанок Бобринского</td>
-</tr>
-<tr>
-<td>94</td>
-<td colspan="2">Ақбауыр жарқанат</td>
-<td>Otonycteris hemprichi</td>
-<td>Белобрюхий стрелоух</td>
-</tr>
-<tr>
-<td>95</td>
-<td colspan="2">Бүрме ерiндi жарқанат</td>
-<td>Tadarida teniotis</td>
-<td>Широкоухий складчатогуб</td>
-</tr>
-<tr>
-<td>96</td>
-<td colspan="2">Қызыл қасқыр</td>
-<td>Cuon alpinus</td>
-<td>Красный волк</td>
-</tr>
-<tr>
-<td>97</td>
-<td colspan="2">Тянь-Шань қоңыр аюы</td>
-<td>Ursus arctos isabellinus</td>
-<td>Тянь-шаньский бурый медведь</td>
-</tr>
-<tr>
-<td>98</td>
-<td colspan="2">Тас сусары</td>
-<td>Martes foina Erxleben</td>
-<td>Каменная куница</td>
-</tr>
-<tr>
-<td>99</td>
-<td colspan="2">Орман сусары</td>
-<td>Martes martes</td>
-<td>Лесная куница</td>
-</tr>
-<tr>
-<td>100</td>
-<td colspan="2">Еуропа күзенi</td>
-<td>Mustela lutreola</td>
-<td>Европейская норка</td>
-</tr>
-<tr>
-<td>101</td>
-<td colspan="2">Шұбар күзенi</td>
-<td>Vormela peregusna</td>
-<td>Перевязка</td>
-</tr>
-<tr>
-<td>102</td>
-<td colspan="2">Балжегiш аю</td>
-<td>Mellivora capensis</td>
-<td>Медоед</td>
-</tr>
-<tr>
-<td>103</td>
-<td colspan="2">Орта Азиялық өзен кәмшаты</td>
-<td>Lutra lutra seistanica</td>
-<td>Среднеазиатская речная выдра</td>
-</tr>
-<tr>
-<td>104</td>
-<td colspan="2">Қабылан</td>
-<td>Acinonyx jubatus</td>
-<td>Гепард</td>
-</tr>
-<tr>
-<td>105</td>
-<td colspan="2">Шағыл мысығы</td>
-<td>Felis margarita</td>
-<td>Барханный кот</td>
-</tr>
-<tr>
-<td>106</td>
-<td colspan="2">Сабаншы</td>
-<td>Felis manul</td>
-<td>Манул</td>
-</tr>
-<tr>
-<td>107</td>
-<td colspan="2">Қарақал</td>
-<td>Lynx caracal</td>
-<td>Каракал</td>
-</tr>
-<tr>
-<td>108</td>
-<td colspan="2">Орта Азия немесе түркiстан сiлеусiнi</td>
-<td>Lynx lynx isabellinus</td>
-<td>Центральноазиатская или туркестанская рысь</td>
-</tr>
-<tr>
-<td>109</td>
-<td colspan="2">Барыс</td>
-<td>Uncia uncia Schreber</td>
-<td>Снежный барс</td>
-</tr>
-<tr>
-<td>110</td>
-<td colspan="2">Түрiкмен құланы</td>
-<td>Equus hemionus onager</td>
-<td>Туркменский кулан</td>
-</tr>
-<tr>
-<td>111</td>
-<td colspan="2">Тоғай кермаралы</td>
-<td>Cervus elaphus bactrianus</td>
-<td>Тугайный благородный олень</td>
-</tr>
-<tr>
-<td>112</td>
-<td colspan="2">Қарақұйрық</td>
-<td>Gazella subgutturosa</td>
-<td>Джейран</td>
-</tr>
-<tr>
-<td>113</td>
-<td colspan="2">Ycтipт арқары</td>
-<td>Ovis vignei arkal</td>
-<td>Устюртский горный баран</td>
-</tr>
-<tr>
-<td>114</td>
-<td colspan="2">Алтай арқары</td>
-<td>Ovis ammon ammon</td>
-<td>Алтайский горный баран</td>
-</tr>
-<tr>
-<td>115</td>
-<td colspan="2">Қызылқұм арқары</td>
-<td>Ovis ammon severtzovi</td>
-<td>Кызылкумский горный баран</td>
-</tr>
-<tr>
-<td>116</td>
-<td colspan="2">Қазақстан арқары</td>
-<td>Ovisammon collium</td>
-<td>Казахстанский горный баран</td>
-</tr>
-<tr>
-<td>117</td>
-<td colspan="2">Тянь-шань арқары</td>
-<td>Ovis ammon karelini</td>
-<td>Тянь-шаньский горный баран</td>
-</tr>
-<tr>
-<td>118</td>
-<td colspan="2">Қаратау арқары</td>
-<td>Ovis ammon nigrimontana</td>
-<td>Каратауский горный баран</td>
-</tr>
-<tr>
-<td>119</td>
-<td colspan="2">Мензбир суыры</td>
-<td>Marmota menzbieri</td>
-<td>Сурок Мензбира</td>
-</tr>
-<tr>
-<td>120</td>
-<td colspan="2">Үндi жайрасы</td>
-<td>Hystrix indica</td>
-<td>Индийский дикобраз</td>
-</tr>
-<tr>
-<td>121</td>
-<td colspan="2">Жалман</td>
-<td>Selevinia betpakdalensis</td>
-<td>Селевиния</td>
-</tr>
-<tr>
-<td>122</td>
-<td colspan="2">Бессаусақты ергежейлi қосаяқ</td>
-<td>Cardiocranius paradoxus</td>
-<td>Пятипалый карликовый тушканчик</td>
-</tr>
-<tr>
-<td>123</td>
-<td colspan="2">Гептнер ергежейлi қосаяғы</td>
-<td>Salpingotus heptneri</td>
-<td>Карликовый тушканчик Гептнера</td>
-</tr>
-<tr>
-<td>124</td>
-<td colspan="2">Ергежейлi боз қосаяқ</td>
-<td>Salpingotus pallidus</td>
-<td>Бледный карликовый тушканчик</td>
-</tr>
-<tr>
-<td>125</td>
-<td colspan="2">Ергежейлi майқұйрық қосаяқ</td>
-<td>Salpingotus crasicauda</td>
-<td>Жирнохвостый карликовый тушканчик</td>
-</tr>
-<tr>
-<td>126</td>
-<td colspan="2">Үлкен көртышқан</td>
-<td>Spalax giganteus</td>
-<td>Гигантский слепыш</td>
-</tr>
-<tr>
-<td>127</td>
-<td colspan="2">Роборовский атжалманы</td>
-<td>Phodopus roborovskii</td>
-<td>Хомячок Роборовского</td>
-</tr>
-<tr>
-<td>128</td>
-<td colspan="2">Сары алақоржын</td>
-<td>Lagurus luteus</td>
-<td>Желтая пеструшка</td>
-</tr>
-<tr>
-<td>128-1</td>
-<td colspan="2">Каспий итбалығы</td>
-<td>Pusa caspica</td>
-<td>Каспийский тюлень</td>
-</tr>
-<tr>
-<td>128-2</td>
-<td colspan="2">Жолбарыс</td>
-<td>Panthera tigris Linnaeus</td>
-<td>Тигр</td>
-</tr>
-<tr>
-<td>128-3</td>
-<td colspan="2">Оңтүстік-Батыс Азия қабыланы</td>
-<td>Panthera pardus saxicolor</td>
-<td>Переднеазиатский леопард</td>
-</tr>
-<tr>
-<td>128-4</td>
-<td colspan="2">Керқұлан</td>
-<td>Equus przewalskii Poljakov</td>
-<td>Лошадь Пржевальского</td>
-</tr>
-<tr>
-<td colspan="5">
-Түр тармағы - Омыртқасыздар
-Tүpi - Буылтық құрттар
-Аз қылшықтылар класы
-Люмбрикоморфа отряды
-Invertebrates
-Annelida
-Oligochaeta
-Lumbricomorpha
-Подтип - Беспозвоночные
-Тип - Кольчатые черви
-Класс - Малощетинковые
-Отряд - Люмбрикоморфа
-</td>
-</tr>
-<tr>
-<td>129</td>
-<td colspan="2">Жылан тәрiздi перелия</td>
+<td>Жылантәрiздi перелия</td>
 <td>Perelia ophiomorpha</td>
 <td>Перелия змеевидная</td>
 </tr>
 <tr>
-<td>130</td>
-<td colspan="2">Керемет эйзения</td>
+<td>2</td>
+<td>Ірі эйзения</td>
 <td>Eisenia magnifica</td>
 <td>Эйзения великолепная</td>
 </tr>
 <tr>
-<td colspan="5">
-Tүpi - Моллюскалар
+<td colspan="4">
+Моллюскалар типі
 Бауыраяқтылар класы
-Құрлықтағылар отряды
-Mollusca
-Gastropoda
-Geophila
-Тип - Моллюски
-Класс - Брюхоногие
-Отряд - Наземные
+Cабақшакөзділер отряды
+Typus mollusca
+Classis gastropoda
+Ordo stylommatophora
+Тип моллюски
+Класс брюхоногие
+Отряд стебельчатоглазые
 </td>
 </tr>
 <tr>
-<td colspan="2">131</td>
-<td>Теель гастрокоптасы</td>
-<td>Gastrocopta theeli</td>
-<td>Гастрокопта Тееля</td>
-</tr>
-<tr>
-<td colspan="2">132</td>
-<td>Сол бұрандалы брадибена</td>
-<td>Bradybaena sinisrorsa</td>
-<td>Брадибена синистрорза</td>
-</tr>
-<tr>
-<td colspan="2">133</td>
+<td>3</td>
 <td>Шнитников псеудонапэусы</td>
 <td>Pseudonapaeus schnitnikovi</td>
-<td>Псеудонапэус Шнитникова</td>
+<td>Псевдонапеус Шнитникова</td>
 </tr>
 <tr>
-<td colspan="2">134</td>
+<td>4</td>
 <td>Түркiстан туркомилаксы</td>
 <td>Turcomilax turkestanus</td>
 <td>Туркомилакс туркестанский</td>
 </tr>
 <tr>
-<td colspan="2">135</td>
+<td>5</td>
 <td>Цветков туркомилаксы</td>
 <td>Turcomilax tzvetkovi</td>
 <td>Туркомилакс Цветкова</td>
 </tr>
 <tr>
-<td colspan="2">136</td>
-<td>Монахоидес акулеата</td>
-<td>Monachoides aculeate</td>
+<td>6</td>
+<td>Монахоидес акулеатасы</td>
+<td>Monachoides aculeata</td>
 <td>Монахоидес акулеата</td>
 </tr>
 <tr>
-<td colspan="5">
-Tүpi - Буынаяқтылар
-Шаян тәрiздiлер класы
-Он аяқтылар отряды
-Arthropoda
-Crustacea
-Decapoda
-Тип - Членистоногие
-Класс - Ракообразные
-Отряд - Десятиногие
+<td colspan="4">
+Буынаяқтылар типі
+Шаянтәрiздiлер класы
+Онаяқтылар отряды
+Typus arthropoda
+Classis crustacea
+Ordo decapoda
+Тип членистоногие
+Класс ракообразные
+Отряд десятиногие
 </td>
 </tr>
 <tr>
-<td colspan="2">137</td>
+<td>7</td>
 <td>Түркiстан шаяны</td>
 <td>Astacus kessleri</td>
 <td>Туркестанский рак</td>
 </tr>
 <tr>
-<td colspan="5">
-Өрмекшi тәрiздiлер класы
+<td colspan="4">
+Өрмекшiтәрiздiлер класы
 Сольпугалар отряды
-Arachnida
-Solifugae
-Класс - Паукообразные
-Отряд - Сольпуги
+Classis Arachnida
+Ordo Solifugae
+Класс Паукообразные
+Отряд Сольпуги
 </td>
 </tr>
 <tr>
-<td colspan="2">138</td>
+<td>8</td>
 <td>Рикмерс сольпугасы</td>
 <td>Gylippus rickmersi</td>
 <td>Сольпуга Рикмерса</td>
 </tr>
 <tr>
-<td colspan="5">
-Сары шаяндар отряды
-Scorpiones
-Отряд - Скорпионы
+<td colspan="4">
+Сарышаяндар отряды
+Ordo Scorpionei
+Отряд Скорпионы
 </td>
 </tr>
 <tr>
-<td colspan="2">139</td>
-<td>Рикмерс сары шаяны</td>
-<td>Anomalobuthus rickmersi</td>
-<td>Скорпион Рикмерса</td>
+<td>9</td>
+<td>Лоу сарышаяны</td>
+<td>Anomalobuthus lowei</td>
+<td>Скорпион Лоу</td>
 </tr>
 <tr>
-<td colspan="5">
+<td>10</td>
+<td>Кривохатский сарышаяны</td>
+<td>Anomalobuthus krivochatskyi</td>
+<td>Скорпион Кривохатского</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Павловский сарышаяны</td>
+<td>Anomalobuthus pavlovskyi</td>
+<td>Скорпион Павловского</td>
+</tr>
+<tr>
+<td colspan="4">
 Жәндіктер класы
 Инелiктер отряды
-Insecta
-Odonata
-Класс - Насекомые
-Отряд - Стрекозы
+Classis Insecta
+Ordo Odonata
+Класс Насекомые
+Отряд Стрекозы
 </td>
 </tr>
 <tr>
-<td colspan="2">140</td>
-<td>Арал жiңiшке құйрықты инелiгi</td>
-<td>Ischnura aralenais</td>
+<td>12</td>
+<td>Арал жiңiшкеқұйрықты инелiгi</td>
+<td>Ischnura aralensis</td>
 <td>Тонкохвост аральский</td>
 </tr>
 <tr>
-<td colspan="2">141</td>
-<td>Көрнектi шоқпар қарынды инелiк</td>
+<td>13</td>
+<td>Көрнектi шоқпарқарынды инелiк</td>
 <td>Cordulegaster insignis</td>
 <td>Булавобрюх заметный</td>
 </tr>
 <tr>
-<td colspan="2">142</td>
+<td>14</td>
 <td>Кириченко инелiгi</td>
 <td>Anormogomphus kiritschenkoi</td>
-<td>Лето детка Кириченко</td>
+<td>Летодетка Кириченко</td>
 </tr>
 <tr>
-<td colspan="2">143</td>
+<td>15</td>
 <td>Әдемiқыз инелiк</td>
 <td>Calopteryx virgo</td>
-<td>Красотка девушка</td>
+<td>Красотка-девушка</td>
 </tr>
 <tr>
-<td colspan="2">144</td>
-<td>Әмiршi инелiк</td>
-<td>Anax imperator</td>
-<td>Дозорщик-император</td>
-</tr>
-<tr>
-<td colspan="2">145</td>
-<td>Оңтүстiк Азиялық тiк қарынды инелiк</td>
-<td>Orthetrum Sabina</td>
+<td>16</td>
+<td>Оңтүстiказиялық тiкқарын инелiк</td>
+<td>Orthetrum sabina</td>
 <td>Прямобрюх южноазиатский</td>
 </tr>
 <tr>
-<td colspan="2">146</td>
+<td>17</td>
 <td>Селисия қара инелiгi</td>
 <td>Selysiothemis nigra</td>
 <td>Селисия черная</td>
 </tr>
 <tr>
-<td colspan="5">
+<td colspan="4">
 Дәуiттер отряды
-Mantoptera
-Отряд - Богомоловые
+Ordo Mantodea
+Отряд Богомоловые
 </td>
 </tr>
 <tr>
-<td colspan="2">147</td>
-<td>Қысқа қанатты Боливария дәуiтi</td>
+<td>18</td>
+<td>Қысқақанатты боливария</td>
 <td>Bolivaria brachyptera</td>
 <td>Боливария короткокрылая</td>
 </tr>
 <tr>
-<td colspan="2">148</td>
+<td>19</td>
 <td>Ағаш дәуiтi</td>
 <td>Hierodula tenuidentata</td>
 <td>Богомол древесный</td>
 </tr>
 <tr>
-<td colspan="5">
-Тең қанаттылар отряды
-Orthoptera
-Отряд - Прямокрылые
+<td colspan="4">
+Тікқанаттылар отряды
+Ordo Orthoptera
+Отряд Прямокрылые
 </td>
 </tr>
 <tr>
-<td colspan="2">149</td>
+<td>20</td>
 <td>Түйiршiктi деракантина</td>
-<td>Deracanthina granulate</td>
-<td>Деракантина гранулированная</td>
+<td>Deracanthina granulata</td>
+<td>Гуловидка бугорчатая</td>
 </tr>
 <tr>
-<td colspan="2">150</td>
-<td>Дамалаканта вакка шегiрткесi</td>
+<td>21</td>
+<td>Дамалаканта вакка шекшегі</td>
 <td>Damalacantha vacca</td>
-<td>Дамалаканта Вакка</td>
+<td>Толстун пустынный</td>
 </tr>
 <tr>
-<td colspan="2">151</td>
-<td>Дала шегiрткесi</td>
-<td>Sagapedo</td>
+<td>22</td>
+<td>Дала шекшегі</td>
+<td>Saga pedo</td>
 <td>Дыбка степная</td>
 </tr>
 <tr>
-<td colspan="2">152</td>
-<td>Сервилль Севчугi</td>
+<td>23</td>
+<td>Сервилль севчугi</td>
 <td>Onconotus servillei</td>
 <td>Севчук Сервилля</td>
 </tr>
 <tr>
-<td colspan="2">153</td>
-<td>Қоңыр қанатты шегiртке</td>
-<td>Ceraeocercus fuscipermis</td>
+<td>24</td>
+<td>Қоңырқанатты шекшек</td>
+<td>Ceraeocercus fuscipennis</td>
 <td>Кузнечик темнокрылый</td>
 </tr>
 <tr>
-<td colspan="5">
-Tiк қанаттылар отряды
-Homoptera
-Отряд - Равнокрылые
+<td colspan="4">
+Жартылай қаттықанаттылар отряды
+Ordo Hemiptera
+Отряд Полужесткокрылые
 </td>
 </tr>
 <tr>
-<td colspan="2">154</td>
-<td>Якобсон филлоргериусы (сымыры)</td>
+<td>25</td>
+<td>Қысқақанатты коранус</td>
+<td>Coranus subapterus</td>
+<td>Коранус коротококрылый</td>
+</tr>
+<tr>
+<td>26</td>
+<td>Қандыағаш қандаласы</td>
+<td>Arma custos</td>
+<td>Арма ольховая</td>
+</tr>
+<tr>
+<td>27</td>
+<td>Көк зикрона</td>
+<td>Zicrona caerulea</td>
+<td>Зикрона синяя</td>
+</tr>
+<tr>
+<td>28</td>
+<td>Якобсон филлоргериусы</td>
 <td>Phyllorgerius jacobsoni</td>
 <td>Филлоргериус Якобсона</td>
 </tr>
 <tr>
-<td colspan="2">155</td>
-<td>Виктория карминдi сымыры</td>
-<td>Рorphyrophora victoriae</td>
-<td>Карминоносный червец Виктории</td>
-</tr>
-<tr>
-<td colspan="2">156</td>
-<td>Кармин бояуын өндipушi ақ мия сымыры</td>
-<td>Рorphyrophora sophorae</td>
-<td>Карминоносный червец горчаковый</td>
-</tr>
-<tr>
-<td colspan="2">157</td>
-<td>Кармин айлаулықтар сымыры</td>
-<td>Porphyrophora arnebiae</td>
-<td>Карминоносный червец бурачниковый</td>
-</tr>
-<tr>
-<td colspan="2">158</td>
-<td>Карминдi поляк сымыры</td>
-<td>Рorphyrophora polonica</td>
-<td>Карминосный червец польский</td>
-</tr>
-<tr>
-<td colspan="2">159</td>
+<td>29</td>
 <td>Ұзынша сымыр</td>
 <td>Parafairmairia elongata</td>
 <td>Червец удлиненный</td>
 </tr>
 <tr>
-<td colspan="2">160</td>
-<td>Iciк түзгiш сымыр</td>
-<td>Acanthococcus orbiculus</td>
+<td>30</td>
+<td>Беріштүзгiш сымыр</td>
+<td>Kotejacoccus orbiculus</td>
 <td>Червец галловый</td>
 </tr>
 <tr>
-<td colspan="5">
-Қатты қанаттылар отряды
-Coleoptera
-Отряд - Жесткокрылые
+<td colspan="4">
+Қаттықанаттылар отряды
+Ordo Coleoptera
+Отряд Жесткокрылые
 </td>
 </tr>
 <tr>
-<td colspan="2">161</td>
-<td>Кeшкiлiк барылдауық қоңызы</td>
-<td>Cicindela nox</td>
+<td>31</td>
+<td>Күңгірттүсті барылдауық қоңызы</td>
+<td>Cylindera nox</td>
 <td>Скакун сумеречный</td>
 </tr>
 <tr>
-<td colspan="2">162</td>
-<td>Семенов барылдауық қоңызы</td>
-<td>Callisthenes semenovi</td>
-<td>Красотел Семенова</td>
-</tr>
-<tr>
-<td colspan="2">163</td>
-<td>Тор қанатты барылдауық қоңыз</td>
-<td>Callisthenes reticulates</td>
+<td>32</td>
+<td>Торқанатты әдемі барылдауық қоңыз</td>
+<td>Calosoma reticulatum</td>
 <td>Красотел сетчатый</td>
 </tr>
 <tr>
-<td colspan="2">164</td>
+<td>33</td>
 <td>Геблер барылдауық қоңызы</td>
 <td>Carabus gebleri</td>
 <td>Жужелица Геблера</td>
 </tr>
 <tr>
-<td colspan="2">165</td>
+<td>34</td>
 <td>Михайлов барылдауық қоңызы</td>
 <td>Carabus michailovi</td>
 <td>Жужелица Михайлова</td>
 </tr>
 <tr>
-<td colspan="2">166</td>
+<td>35</td>
 <td>Линденманн барылдауық қоңызы</td>
 <td>Carabus lindemanni</td>
 <td>Жужелица Линдеманна</td>
 </tr>
 <tr>
-<td colspan="2">167</td>
+<td>36</td>
 <td>Iле барылдауық қоңызы</td>
 <td>Carabus iliensis</td>
 <td>Жужелица илийская</td>
 </tr>
 <tr>
-<td colspan="2">168</td>
+<td>37</td>
 <td>Хике барылдауық қоңызы</td>
 <td>Carabus hiekei</td>
 <td>Жужелица Хике</td>
 </tr>
 <tr>
-<td colspan="2">169</td>
+<td>38</td>
 <td>Сольский барылдауық қоңызы</td>
 <td>Carabus solskyi</td>
 <td>Жужелица Сольского</td>
 </tr>
 <tr>
-<td colspan="2">170</td>
-<td>Ұл бала барылдауық қоңызы</td>
+<td>39</td>
+<td>Балауса барылдауық қоңызы</td>
 <td>Carabus puer</td>
 <td>Жужелица-мальчик</td>
 </tr>
 <tr>
-<td colspan="2">171</td>
+<td>40</td>
 <td>Керемет барылдауық қоңызы</td>
 <td>Carabus imperialis</td>
 <td>Жужелица восхитительная</td>
 </tr>
 <tr>
-<td colspan="2">172</td>
+<td>41</td>
 <td>Бұғы қоңыз</td>
 <td>Lucanus cervus</td>
 <td>Жук-олень</td>
 </tr>
 <tr>
-<td colspan="2">173</td>
+<td>42</td>
 <td>Балауса бұғы қоңыз</td>
-<td>Dorcus parallelopipedus</td>
+<td>Dorcus parallelipipedus</td>
 <td>Оленек</td>
 </tr>
 <tr>
-<td colspan="2">174</td>
-<td>Жылжымалы мүйiздi қоңыз</td>
-<td>Bolboceras armiger</td>
+<td>43</td>
+<td>Мүйiздi болбосерас қиқоңызы</td>
+<td>Odonteus armiger</td>
 <td>Подвижнорогий навозник</td>
 </tr>
 <tr>
-<td colspan="2">175</td>
+<td>44</td>
 <td>Чичерин летрус қоңызы</td>
-<td>Lethrus tschitsherini</td>
+<td>Lethrus tschitscherini</td>
 <td>Кравчик Чичерина</td>
 </tr>
 <tr>
-<td colspan="2">176</td>
+<td>45</td>
 <td>Еуропа кнемизус қоңызы</td>
 <td>Cnemisus rufescens</td>
 <td>Кнемизус европейский</td>
 </tr>
 <tr>
-<td colspan="2">177</td>
+<td>46</td>
 <td>Кәдiмгi гаплозома қоңызы</td>
 <td>Haplosoma ordinatum</td>
 <td>Гаплозома обычная</td>
 </tr>
 <tr>
-<td colspan="2">178</td>
-<td>Балқаш тамыр жегiш қоңызы</td>
-<td>Dorcadion Balchashense</td>
-<td>Корнеед балхашский</td>
-</tr>
-<tr>
-<td colspan="2">179</td>
-<td>Гангльбауэр тамыр жегiш қоңызы</td>
+<td>47</td>
+<td>Гангльбауэр тамыржегiш қоңызы</td>
 <td>Dorcadion ganglbaueri</td>
 <td>Корнеед Гангльбауэра</td>
 </tr>
 <tr>
-<td colspan="2">180</td>
-<td>Үлкен тамыр жегiш қоңыз</td>
+<td>48</td>
+<td>Үлкен тамыржегiш қоңыз</td>
 <td>Dorcadion grande</td>
 <td>Корнеед большой</td>
 </tr>
 <tr>
-<td colspan="2">181</td>
-<td>Iле отын кескiш қоңызы</td>
-<td>Aromia pruinosa</td>
+<td>49</td>
+<td>Iле отыншы қоңызы</td>
+<td>Turkaromia pruinosa</td>
 <td>Дровосек мускусный</td>
 </tr>
 <tr>
-<td colspan="2">182</td>
-<td>Галузо отын кескiш қоңызы</td>
-<td>Asias galusoi</td>
-<td>Дровосек Галузо</td>
-</tr>
-<tr>
-<td colspan="2">183</td>
-<td>Жыңғыл отын кескiш қоңызы</td>
-<td>Hesperophanes heudeni</td>
+<td>50</td>
+<td>Жыңғыл отыншы қоңызы</td>
+<td>Hesperophanes heydeni</td>
 <td>Дровосек тамарисковый</td>
 </tr>
 <tr>
-<td colspan="2">184</td>
-<td>Үлкен тораңғы қоңызы</td>
-<td>Capnodis militaris metallica</td>
+<td>51</td>
+<td>Үлкен тораңғы зерқоңызы</td>
+<td>Capnodis miliaris metallica</td>
 <td>Большая туранговая златка</td>
 </tr>
 <tr>
-<td colspan="2">185</td>
-<td>Тянь-Шань қанқызы</td>
-<td>Coccinella tianshanica</td>
-<td>Коровка тянь-шанская</td>
+<td>52</td>
+<td>Седаков қанқызы</td>
+<td>Coccinella sedakovii</td>
+<td>Коровка Седакова</td>
 </tr>
 <tr>
-<td colspan="2">186</td>
-<td>Қос нүктелi қанқызы</td>
+<td>53</td>
+<td>Қоснүктелi қанқызы</td>
 <td>Chilocorus bipustulatus</td>
 <td>Хилокорус двуточечный</td>
 </tr>
 <tr>
-<td colspan="2">187</td>
-<td>Нүктелi қанқызы</td>
-<td>Stethorus punctillum</td>
-<td>Точечная коровка</td>
-</tr>
-<tr>
-<td colspan="5">
-Жарғақ қанаттылар отряды
-Hymenoptera
-Отряд - Перепончатокрылые
+<td colspan="4">
+Жарғаққанаттылар отряды
+Ordo Hymenoptera
+Отряд Перепончатокрылые
 </td>
 </tr>
 <tr>
-<td colspan="2">188</td>
+<td>54</td>
 <td>Алып сколия</td>
-<td>Scolia maculata</td>
+<td>Megascolia maculata</td>
 <td>Сколия-гигант</td>
 </tr>
 <tr>
-<td colspan="2">189</td>
+<td>55</td>
 <td>Дала сколиясы</td>
 <td>Scolia hirta</td>
 <td>Сколия степная</td>
 </tr>
 <tr>
-<td colspan="2">190</td>
-<td>Шестаков Сцелифроны</td>
+<td>56</td>
+<td>Шестаков сцелифроны</td>
 <td>Sceliphron shestakovi</td>
 <td>Сцелифрон Шестакова</td>
 </tr>
 <tr>
-<td colspan="2">191</td>
-<td>Сары қанатты сфекс</td>
+<td>57</td>
+<td>Сарықанатты сфекс</td>
 <td>Sphex flavipennis</td>
 <td>Сфекс желтокрылый</td>
 </tr>
 <tr>
-<td colspan="2">192</td>
+<td>58</td>
 <td>Харберхауэр приониксi</td>
 <td>Prionyx haberhaueri</td>
 <td>Прионикс Хаберхауэра</td>
 </tr>
 <tr>
-<td colspan="2">193</td>
+<td>59</td>
 <td>Қаралы прионикс</td>
 <td>Prionyx macula lugens</td>
 <td>Прионикс траурный</td>
 </tr>
 <tr>
-<td colspan="2">194</td>
+<td>60</td>
 <td>Тау лестифорусы</td>
 <td>Lestiphorus oreophilus</td>
 <td>Лестифорус горолюбивый</td>
 </tr>
 <tr>
-<td colspan="2">195</td>
+<td>61</td>
 <td>Жирен гоплит</td>
-<td>Hoplitis (Megalosmia) fulva</td>
+<td>Hoplitis fulva</td>
 <td>Гоплит рыжий</td>
 </tr>
 <tr>
-<td colspan="2">196</td>
-<td>Ақ бауыр металлинелла</td>
+<td>62</td>
+<td>Ақбауыр металлинелла</td>
 <td>Metallinella leucogastra</td>
 <td>Металлинелла белобрюхая</td>
 </tr>
 <tr>
-<td colspan="2">197</td>
-<td>Дөңгеленген парарофитес</td>
-<td>Pararophites orbinus</td>
+<td>63</td>
+<td>Жұмыр парарофитес</td>
+<td>Pararophites orobinus</td>
 <td>Парарофитес округлый</td>
 </tr>
 <tr>
-<td colspan="2">198</td>
-<td>Жiңiшке аяқты клизодон</td>
-<td>Clisodon gracilipes</td>
-<td>Клизодон тонконогий</td>
+<td>64</td>
+<td>Жiңiшкеаяқты антофора</td>
+<td>Anthophora gracilipes</td>
+<td>Антофора тонконогая</td>
 </tr>
 <tr>
-<td colspan="2">199</td>
-<td>Жирен-қызыл проксилокопа</td>
-<td>Proxylocopa (Proxylocopa) rufa</td>
-<td>Проксилокопа рыжевато-красная</td>
+<td>65</td>
+<td>Жирен-қызыл ксилокопа</td>
+<td>Xylocopa rufa</td>
+<td>Ксилокопа рыжевато-красная</td>
 </tr>
 <tr>
-<td colspan="2">200</td>
-<td>Жылтыр бауырлы проксилокопа</td>
-<td>Proxylocopa (Ancylocopa) nitidiventris</td>
-<td>Проксилокопа блестящебрюхая</td>
+<td>66</td>
+<td>Жылтырбауыр ксилокопа</td>
+<td>Xylocopa nitidiventris</td>
+<td>Ксилокопа блестящебрюхая</td>
 </tr>
 <tr>
-<td colspan="5">
-Қос қанаттылар отряды
-Diptera
-Отряд - Двукрылые
+<td colspan="4">
+Қабыршаққанаттылар отряды
+Ordo Lepidoptera
+Отряд Чешуекрылые
 </td>
 </tr>
 <tr>
-<td colspan="2">201</td>
-<td>Бөгетi құмытысы</td>
-<td>Atraphaxiola bogutensis</td>
-<td>Атрафаксиола богутинская</td>
-</tr>
-<tr>
-<td colspan="2">202</td>
-<td>Жетiлмеген эфедромия</td>
-<td>Ephedromia debilopalpis</td>
-<td>Эфедромия недоразвитощупиковая</td>
-</tr>
-<tr>
-<td colspan="2">203</td>
-<td>Азия стенфаниоласы</td>
-<td>Stefaniola asiatica</td>
-<td>Стефаниола азиатская</td>
-</tr>
-<tr>
-<td colspan="2">204</td>
-<td>Керемет стенфаниола</td>
-<td>Stefaniola lepidosa B.</td>
-<td>Стефаниола великолепная</td>
-</tr>
-<tr>
-<td colspan="2">205</td>
-<td>Түрлi мүйiздi псектросема</td>
-<td>Psectrosema diversicornis</td>
-<td>Псектросема разнороговая</td>
-</tr>
-<tr>
-<td colspan="5">
-Қабыршақ қанаттылар отряды
-Lepidoptera
-Отряд - Чешуекрылые
-</td>
-</tr>
-<tr>
-<td colspan="2">206</td>
+<td>67</td>
 <td>Түрiкмен ала көбелегi</td>
-<td>Zygaena turchmena</td>
+<td>Zygaena truchmena</td>
 <td>Пестрянка туркменская</td>
 </tr>
 <tr>
-<td colspan="2">207</td>
-<td>Тораңғы филерема көбелегi</td>
-<td>Laothoe philerema</td>
-<td>Бражник туранговый</td>
-</tr>
-<tr>
-<td colspan="2">208</td>
+<td>68</td>
 <td>Тоғай айдарлы көбелегi</td>
-<td>Paragluphisia oxiana</td>
+<td>Gluphisia oxiana</td>
 <td>Хохлатка тугайная</td>
 </tr>
 <tr>
-<td colspan="2">209</td>
+<td>69</td>
 <td>Жолақты тораңғы көбелегi</td>
 <td>Catocala optima</td>
 <td>Лента орденская туранговая</td>
 </tr>
 <tr>
-<td colspan="2">210</td>
+<td>70</td>
 <td>Мамықты хаймоптена көбелегi</td>
 <td>Cheimoptena pennigera</td>
 <td>Хаймоптена оперенная</td>
 </tr>
 <tr>
-<td colspan="2">211</td>
+<td>71</td>
 <td>Алексанор көбелегi</td>
 <td>Papilio alexanor</td>
 <td>Парусник Алексанор</td>
 </tr>
 <tr>
-<td colspan="2">212</td>
+<td>72</td>
 <td>Поликсена</td>
 <td>Zerynthia polyxena</td>
 <td>Поликсена</td>
 </tr>
 <tr>
-<td colspan="2">213</td>
-<td>Бедромиус</td>
-<td>Parnassius boedromius</td>
-<td>Бедромиус</td>
-</tr>
-<tr>
-<td colspan="2">214</td>
-<td>Патриций</td>
-<td>Parnassius patricius</td>
-<td>Патриций</td>
-</tr>
-<tr>
-<td colspan="2">215</td>
+<td>73</td>
 <td>Алау түстi микрозегрис</td>
 <td>Microzegris pyrothoe</td>
 <td>Микрозегрис пламенный</td>
 </tr>
 <tr>
-<td colspan="2">216</td>
-<td>Вискотт сары көбелегi</td>
-<td>Colias wiscotti draconis</td>
+<td>74</td>
+<td>Вискотт сары көбелегі</td>
+<td>Colias wiskotti draconis</td>
 <td>Желтушка Вискотта</td>
 </tr>
 <tr>
-<td colspan="2">217</td>
+<td>75</td>
 <td>Ершов сары көбелегi</td>
-<td>Colias erschovi</td>
+<td>Colias erschoffi</td>
 <td>Желтушка Ершова</td>
 </tr>
 <tr>
-<td colspan="2">218</td>
+<td>76</td>
 <td>Монғол барқыт түстi көбелегi</td>
 <td>Coenonympha mongolica</td>
 <td>Сенница монгольская</td>
 </tr>
 <tr>
-<td colspan="2">219</td>
-<td>Энейс Мулл көбелегi</td>
+<td>77</td>
+<td>Энейс мулл көбелегi</td>
 <td>Oeneis mulla</td>
-<td>Энейс Мулла</td>
+<td>Энейс мулла</td>
 </tr>
 <tr>
-<td colspan="2">220</td>
+<td>78</td>
 <td>Мирмекида көгiлдiр көбелегi</td>
 <td>Aricia chinensis myrmecias</td>
 <td>Голубянка Мирмекида</td>
 </tr>
 <tr>
-<td colspan="2">221</td>
+<td>79</td>
 <td>Арғали көгiлдiр көбелегi</td>
 <td>Glaucopsyche argali</td>
 <td>Голубянка Аргали</td>
 </tr>
 <tr>
-<td colspan="2">222</td>
+<td>80</td>
 <td>Бавия көгiлдiр көбелегi</td>
-<td>Scolitantides bavius</td>
+<td>Pseudophilotes bavius</td>
 <td>Голубянка Бавия</td>
 </tr>
 <tr>
-<td colspan="2">223</td>
+<td>81</td>
 <td>Панопа көгiлдiр көбелегi</td>
-<td>Palaeophilotes panope</td>
+<td>Pseudophilotes panope</td>
 <td>Голубянка Панопа</td>
 </tr>
 <tr>
-<td colspan="2">224</td>
+<td>82</td>
 <td>Татьяна көгiлдiр көбелегi</td>
 <td>Otnjukovia tatjana</td>
 <td>Голубянка Татьяна</td>
 </tr>
+<tr>
+<td colspan="4">
+Хордалылар типі
+Омыртқалылар кіші түрі
+Миногалар класы
+Миногатәрізділер отряды
+Typus chordata
+Subtypus vertebrates
+Classis petromyzonti
+Ordo petromyzoniformes
+Тип хордовые
+Подтип позвоночные
+Класс – круглоротые
+Отряд миногообразные
+</td>
+</tr>
+<tr>
+<td>83</td>
+<td>Каспий тiлтiсi</td>
+<td>Caspiomyzon wagneri</td>
+<td>Каспийская минога</td>
+</tr>
+<tr>
+<td colspan="4">
+Сәулеқанатты балықтар класы
+Бекіретәрізділер отряды
+Classis Аctinopteri
+Ordo Acipenseriformes
+Класс Лучепёрые рыбы
+Отряд Осетрообразные
+</td>
+</tr>
+<tr>
+<td>84</td>
+<td>Ciбip бeкipeci</td>
+<td>Acipenser baeri</td>
+<td>Сибирский осетр</td>
+</tr>
+<tr>
+<td>85</td>
+<td>Кәдімгі бeкipe</td>
+<td>Acipenser nudiventris</td>
+<td>Шип</td>
+</tr>
+<tr>
+<td>86</td>
+<td>Сырдария тасбекiресi</td>
+<td>Pseudoscaphirhynchus fedtschenkoi</td>
+<td>Сырдарьинский лжелопатонос</td>
+</tr>
+<tr>
+<td colspan="4">
+Майшабақтәрізділер отряды
+Ordo Clupeiformes
+Отряд Сельдеобразные
+</td>
+</tr>
+<tr>
+<td>87</td>
+<td>Еділ майшабағы</td>
+<td>Alosa volgensis</td>
+<td>Волжская многотычинковая сельдь</td>
+</tr>
+<tr>
+<td colspan="4">
+Албырттәрізділер отряды
+Ordo Salmoniformes
+Отряд Лососеобразные
+</td>
+</tr>
+<tr>
+<td>88</td>
+<td>Каспий албырты</td>
+<td>Salmo caspius</td>
+<td>Каспийский лосось</td>
+</tr>
+<tr>
+<td>89</td>
+<td>Арал албырты</td>
+<td>Salmo trutta</td>
+<td>Аральский лосось</td>
+</tr>
+<tr>
+<td>90</td>
+<td>Таймен</td>
+<td>Hucho taimen</td>
+<td>Таймень</td>
+</tr>
+<tr>
+<td>91</td>
+<td>Сылан</td>
+<td>Stenodus nelma</td>
+<td>Нельма</td>
+</tr>
+<tr>
+<td>92</td>
+<td>Ақбалық</td>
+<td>Stenodus leucichthys</td>
+<td>Белорыбица</td>
+</tr>
+<tr>
+<td colspan="4">
+Тұқытәрізділер отряды
+Ordo Cypriniformes
+Отряд Карпообразные
+</td>
+</tr>
+<tr>
+<td>93</td>
+<td>Шортантәрізді ақмарқа</td>
+<td>Aspioluсius esocinus</td>
+<td>Щуковидный жерех</td>
+</tr>
+<tr>
+<td>94</td>
+<td>Сүйрікқанат</td>
+<td>Capoetobrama kuschakewitschi</td>
+<td>Остролучка</td>
+</tr>
+<tr>
+<td>95</td>
+<td>Арал қаязы</td>
+<td>Luciobarbus brachycephalus</td>
+<td>Аральский усач</td>
+</tr>
+<tr>
+<td>96</td>
+<td>Түркiстан қаязы</td>
+<td>Luciobarbus capito</td>
+<td>Туркестанский усач</td>
+</tr>
+<tr>
+<td>97</td>
+<td>Іле қара-балығы</td>
+<td>Schizothorax pseudoaksaiensis</td>
+<td>Илейская маринка</td>
+</tr>
+<tr>
+<td colspan="4">
+Алабұғатәрізділер отряды
+Ordo Perciformes
+Отряд Окунеобразные
+</td>
+</tr>
+<tr>
+<td>98</td>
+<td>Балқаш алабұғасы (Балқаш-іле популяциясы)</td>
+<td>Perca schrenkii</td>
+<td>Балкашский окунь (Балкаш-илейская популяция)</td>
+</tr>
+<tr>
+<td>99</td>
+<td>Шатқал тас тасалағышы</td>
+<td>Cottus jaxartensis</td>
+<td>Чаткальский подкаменщик</td>
+</tr>
+<tr>
+<td colspan="4">
+Қосмекендiлер класы
+Құйрықты қосмекендiлер отряды
+Classis Amphibia
+Ordo Caudata
+Класс Земноводные
+Отряд Хвостатые
+</td>
+</tr>
+<tr>
+<td>100</td>
+<td>Жетiсу бақатiсi</td>
+<td>Ranodon sibiricus</td>
+<td>Семиреченский лягушкозуб</td>
+</tr>
+<tr>
+<td colspan="4">
+Құйрықсыз қосмекенділер отряды
+Ordo Anura
+Отряд Бесхвостые
+</td>
+</tr>
+<tr>
+<td>101</td>
+<td>Певцов құрбақасы</td>
+<td>Bufotes pewzowi</td>
+<td>Жаба Певцова</td>
+</tr>
+<tr>
+<td>102</td>
+<td>Қызылаяқ бақа</td>
+<td>Rana asiatica</td>
+<td>Центральноазиатская лягушка</td>
+</tr>
+<tr>
+<td colspan="4">
+Бауырымен жорғалаушылар класы
+Қабыршақтылар отряды
+Classis Reptilia
+Ordo Squamata
+Класс Пресмыкающиеся
+Отряд Чешуйчатые
+</td>
+</tr>
+<tr>
+<td>103</td>
+<td>Алфераки батбаты</td>
+<td>Phrynocephalus alpherakii</td>
+<td>Круглоголовка Алфераки</td>
+</tr>
+<tr>
+<td>104</td>
+<td>Зайсан батбаты</td>
+<td>Phrynocephalus melanurus</td>
+<td>Зайсанская круглоголовка</td>
+</tr>
+<tr>
+<td>105</td>
+<td>Сұр келес</td>
+<td>Varanus griseus</td>
+<td>Серый варан</td>
+</tr>
+<tr>
+<td>106</td>
+<td>Сарылан</td>
+<td>Pseudopus apodus</td>
+<td>Желтопузик</td>
+</tr>
+<tr>
+<td>107</td>
+<td>Жоңғар кесірті</td>
+<td>Eremias dzungarica</td>
+<td>Джунгарская ящурка</td>
+</tr>
+<tr>
+<td>108</td>
+<td>Тянь-шань кесірті</td>
+<td>Eremias stummeri</td>
+<td>Тянь-Шаньская ящурка</td>
+</tr>
+<tr>
+<td>109</td>
+<td>Шұбар кесiрт</td>
+<td>Eremias vermiculata</td>
+<td>Центральноазиатская ящурка</td>
+</tr>
+<tr>
+<td>110</td>
+<td>Қызылжолақ абжылан</td>
+<td>Platyceps rhodorachis</td>
+<td>Краснополосый полоз</td>
+</tr>
+<tr>
+<td>111</td>
+<td>Сарықұрсақ абжылан</td>
+<td>Dolichophis caspius</td>
+<td>Желтобрюхий полоз</td>
+</tr>
+<tr>
+<td>112</td>
+<td>Паллас абжыланы</td>
+<td>Elaphe sauromates</td>
+<td>Палласов полоз</td>
+</tr>
+<tr>
+<td>113</td>
+<td>Жолақты абжылан</td>
+<td>Orientocoluber spinalis</td>
+<td>Полосатый полоз</td>
+</tr>
+<tr>
+<td colspan="4">
+Құстар класы
+Ескекаяқтылар отряды
+Classis Aves
+Pelecaniformes
+Класс Птицы
+Отряд Веслоногие
+</td>
+</tr>
+<tr>
+<td>114</td>
+<td>Қызғылт бiрқазан</td>
+<td>Pelecanus onocrotalus</td>
+<td>Розовый пеликан</td>
+</tr>
+<tr>
+<td>115</td>
+<td>Бұйра бiрқазан</td>
+<td>Pelecanus crispus</td>
+<td>Кудрявый пеликан</td>
+</tr>
+<tr>
+<td colspan="4">
+Дегелектәрізділер отряды
+Ordo Ciconiiformes
+Отряд Аистообразные
+</td>
+</tr>
+<tr>
+<td>116</td>
+<td>Сарықұтан</td>
+<td>Ardeola ralloides</td>
+<td>Желтая цапля</td>
+</tr>
+<tr>
+<td>117</td>
+<td>Кiші аққұтан</td>
+<td>Egretta garzetta</td>
+<td>Малая белая цапля</td>
+</tr>
+<tr>
+<td>118</td>
+<td>Жалбағай</td>
+<td>Platalea leucorodia</td>
+<td>Колпица</td>
+</tr>
+<tr>
+<td>119</td>
+<td>Қарабай</td>
+<td>Plegadis falcinellus</td>
+<td>Каравайка</td>
+</tr>
+<tr>
+<td>120</td>
+<td>Түркiстан ақдегелегi</td>
+<td>Ciconia ciconia asiatica</td>
+<td>Туркестанский белый аист</td>
+</tr>
+<tr>
+<td>121</td>
+<td>Қара дегелек</td>
+<td>Ciconia nigra</td>
+<td>Черный аист</td>
+</tr>
+<tr>
+<td colspan="4">
+Қоқиқазтәрізділер отряды
+Ordo Phoenicopteriformes
+Отряд Фламингообразные
+</td>
+</tr>
+<tr>
+<td>122</td>
+<td>Қызғылт қоқиқаз</td>
+<td>Phoenicopterus roseus</td>
+<td>Розовый фламинго</td>
+</tr>
+<tr>
+<td colspan="4">
+Қазтәрізділер отряды
+Ordo Anseriformes
+Отряд Гусеобразные
+</td>
+</tr>
+<tr>
+<td>123</td>
+<td>Шиқылдақ қаз</td>
+<td>Anser erythropus</td>
+<td>Пискулька</td>
+</tr>
+<tr>
+<td>124</td>
+<td>Қутұмсық қаз</td>
+<td>Anser cygnoides</td>
+<td>Сухонос</td>
+</tr>
+<tr>
+<td>125</td>
+<td>Қызылжемсаулы қарашақаз</td>
+<td>Branta ruficollis</td>
+<td>Краснозобая казарка</td>
+</tr>
+<tr>
+<td>126</td>
+<td>Сұңқылдақ аққу</td>
+<td>Cygnus cygnus</td>
+<td>Лебедь-кликун</td>
+</tr>
+<tr>
+<td>127</td>
+<td>Кiшi аққу</td>
+<td>Cygnus bewickii</td>
+<td>Малый лебедь</td>
+</tr>
+<tr>
+<td>128</td>
+<td>Мәрмәр шүрегей</td>
+<td>Marmaronetta angustirostris</td>
+<td>Мраморный чирок</td>
+</tr>
+<tr>
+<td>129</td>
+<td>Алакөз сүңгуір</td>
+<td>Aythya nyroca</td>
+<td>Белоглазый нырок</td>
+</tr>
+<tr>
+<td>130</td>
+<td>Дөнтұмсық тұрпан</td>
+<td>Melanitta deglandi</td>
+<td>Горбоносый турпан</td>
+</tr>
+<tr>
+<td>131</td>
+<td>Тұрпан</td>
+<td>Melanitta fusca</td>
+<td>Турпан</td>
+</tr>
+<tr>
+<td>132</td>
+<td>Ақбас үйрек</td>
+<td>Oxyura leucocephala</td>
+<td>Савка</td>
+</tr>
+<tr>
+<td colspan="4">
+Қаршығатәрізділер отряды
+Ordo Accipitriformes
+Отряд Ястребообразные
+</td>
+</tr>
+<tr>
+<td>133</td>
+<td>Балықшы тұйғын</td>
+<td>Pandion haliaetus</td>
+<td>Скопа</td>
+</tr>
+<tr>
+<td>134</td>
+<td>Жыланшы қыран</td>
+<td>Circaetus gallicus</td>
+<td>Змееяд</td>
+</tr>
+<tr>
+<td>135</td>
+<td>Бақалтақ қыран</td>
+<td>Hieraaetus pennatus</td>
+<td>Орел-карлик</td>
+</tr>
+<tr>
+<td>136</td>
+<td>Дала қыраны</td>
+<td>Aquila nipalensis</td>
+<td>Степной орел</td>
+</tr>
+<tr>
+<td>137</td>
+<td>Қарақұс</td>
+<td>Aquila heliaca</td>
+<td>Могильник</td>
+</tr>
+<tr>
+<td>138</td>
+<td>Бүркiт</td>
+<td>Aquila chrysaetos</td>
+<td>Беркут</td>
+</tr>
+<tr>
+<td>139</td>
+<td>Ақбас (ақиық) субүркiт</td>
+<td>Haliaeetus leucoryphus</td>
+<td>Орлан-долгохвост</td>
+</tr>
+<tr>
+<td>140</td>
+<td>Аққұйрық субүркiті</td>
+<td>Haliaeetus albicilla</td>
+<td>Орлан-белохвост</td>
+</tr>
+<tr>
+<td>141</td>
+<td>Сақалтай</td>
+<td>Gypaetus barbatus</td>
+<td>Бородач</td>
+</tr>
+<tr>
+<td>142</td>
+<td>Жұртшы</td>
+<td>Neophron percnopterus</td>
+<td>Стервятник</td>
+</tr>
+<tr>
+<td>143</td>
+<td>Құмай</td>
+<td>Gyps himalayensis</td>
+<td>Кумай</td>
+</tr>
+<tr>
+<td>144</td>
+<td>Ақбас құмай</td>
+<td>Gyps fulvus</td>
+<td>Белоголовый сип</td>
+</tr>
+<tr>
+<td>145</td>
+<td>Тазқара</td>
+<td>Aegypius monachus</td>
+<td>Чёрный гриф</td>
+</tr>
+<tr>
+<td colspan="4">
+Сұнқартәрізділер отряды
+Ordo Falconiformes
+Отряд Соколообразные
+</td>
+</tr>
+<tr>
+<td>146</td>
+<td>Ақсұңқар</td>
+<td>Falco rusticolus</td>
+<td>Кречет</td>
+</tr>
+<tr>
+<td>147</td>
+<td>Ителгi</td>
+<td>Falco cherrug</td>
+<td>Балобан</td>
+</tr>
+<tr>
+<td>148</td>
+<td>Бидайық</td>
+<td>Falco pelegrinoides</td>
+<td>Шахин</td>
+</tr>
+<tr>
+<td>149</td>
+<td>Лашын</td>
+<td>Falco peregrinus</td>
+<td>Сапсан</td>
+</tr>
+<tr>
+<td colspan="4">
+Тауықтәрізділер отряды
+Ordo Galliformes
+Отряд Курообразные
+</td>
+</tr>
+<tr>
+<td>150</td>
+<td>Алтай ұлары</td>
+<td>Tetraogallus altaicus</td>
+<td>Алтайский улар</td>
+</tr>
+<tr>
+<td colspan="4">
+Тырнатәрізділер отряды
+Ordo Gruiformes
+Отряд Журавлеобразные
+</td>
+</tr>
+<tr>
+<td>151</td>
+<td>Ақтырна</td>
+<td>Grus leucogeranus</td>
+<td>Стерх</td>
+</tr>
+<tr>
+<td>152</td>
+<td>Сұр тырна</td>
+<td>Grus grus</td>
+<td>Серый журавль</td>
+</tr>
+<tr>
+<td>153</td>
+<td>Ақбас тырна</td>
+<td>Anthropoides virgo</td>
+<td>Журавль-красавка</td>
+</tr>
+<tr>
+<td>154</td>
+<td>Көкмаңдай</td>
+<td>Porphyrio роrphyrio</td>
+<td>Султанка</td>
+</tr>
+<tr>
+<td>155</td>
+<td>Дуадақ</td>
+<td>Otis tarda</td>
+<td>Дрофа</td>
+</tr>
+<tr>
+<td>156</td>
+<td>Безгелдек</td>
+<td>Tetrax tetrax</td>
+<td>Стрепет</td>
+</tr>
+<tr>
+<td>157</td>
+<td>Жорға дуадақ</td>
+<td>Chlamydotis macqueenii</td>
+<td>Джек</td>
+</tr>
+<tr>
+<td colspan="4">
+Татреңтәрізділер отряды
+Ordo Charadriiformes
+Отряд Ржанкообразные
+</td>
+</tr>
+<tr>
+<td>158</td>
+<td>Тарғақ</td>
+<td>Chettusia gregaria</td>
+<td>Кречетка</td>
+</tr>
+<tr>
+<td>159</td>
+<td>Орақтұмсық</td>
+<td>Ibidorhyncha struthersii</td>
+<td>Серпоклюв</td>
+</tr>
+<tr>
+<td>160</td>
+<td>Құртамыш шалшықшы</td>
+<td>Numenius minutus</td>
+<td>Кроншнеп-малютка</td>
+</tr>
+<tr>
+<td>161</td>
+<td>Сүйiртұмсықты шалшықшы</td>
+<td>Numenius tenuirostris</td>
+<td>Тонкоклювый кроншнеп</td>
+</tr>
+<tr>
+<td>162</td>
+<td>Азиялық тарбақ шырғалақ</td>
+<td>Limnodromus semipalmatus</td>
+<td>Азиатский бекасовидный веретенник</td>
+</tr>
+<tr>
+<td>163</td>
+<td>Қарабас өгiзшағала</td>
+<td>Larus ichthyaetus</td>
+<td>Черноголовый хохотун</td>
+</tr>
+<tr>
+<td>164</td>
+<td>Мойнақ шағала</td>
+<td>Larus relictus</td>
+<td>Реликтовая чайка</td>
+</tr>
+<tr>
+<td colspan="4">
+Бұлдырықтәрізділер отряды
+Ordo Pterocletiformes
+Отряд Рябкообразные
+</td>
+</tr>
+<tr>
+<td>165</td>
+<td>Қарабауыр бұлдырық</td>
+<td>Pterocles orientalis</td>
+<td>Чернобрюхий рябок</td>
+</tr>
+<tr>
+<td>166</td>
+<td>Ақбауыр бұлдырық</td>
+<td>Pterocles alchata</td>
+<td>Белобрюхий рябок</td>
+</tr>
+<tr>
+<td>167</td>
+<td>Қылаңтөс бұлдырық</td>
+<td>Syrrhaptes paradoxus</td>
+<td>Саджа</td>
+</tr>
+<tr>
+<td colspan="4">
+Кептертәрізділер отряды
+Ordo Columbiformes
+Отряд Голубеобразные
+</td>
+</tr>
+<tr>
+<td>168</td>
+<td>Қоңыр кептер</td>
+<td>Columba eversmanni</td>
+<td>Бурый голубь</td>
+</tr>
+<tr>
+<td colspan="4">
+Жапалақтәрізділер отряды
+Ordo Strigiformes
+Отряд Совообразные
+</td>
+</tr>
+<tr>
+<td>169</td>
+<td>Yкi</td>
+<td>Bubo bubo</td>
+<td>Филин</td>
+</tr>
+<tr>
+<td colspan="4">
+Торғайтәрізділер отряды
+Ordo Passeriformes
+Отряд Воробьинообразные
+</td>
+</tr>
+<tr>
+<td>170</td>
+<td>Iле сексеуіл жорғаторғайы</td>
+<td>Podoces panderi ilensis</td>
+<td>Илийская саксаульная сойка</td>
+</tr>
+<tr>
+<td>171</td>
+<td>Көкқұс</td>
+<td>Myophonus caeruleus</td>
+<td>Синяя птица</td>
+</tr>
+<tr>
+<td>172</td>
+<td>Үлкен құралай</td>
+<td>Carpodacus rubicilla</td>
+<td>Большая чечевица</td>
+</tr>
+<tr>
+<td colspan="4">
+Сүтқоректiлер класы
+Жәндікқоректілер отряды
+Classis Mammalia
+Ordo Insectivora
+Класс Млекопитающие
+Отряд Насекомоядные
+</td>
+</tr>
+<tr>
+<td>173</td>
+<td>Көптiстi жертесер</td>
+<td>Suncus etruscus</td>
+<td>Белозубка малютка</td>
+</tr>
+<tr>
+<td>174</td>
+<td>Жұпар</td>
+<td>Desmana moschata</td>
+<td>Выхухоль</td>
+</tr>
+<tr>
+<td colspan="4">
+Қолқанаттылар отряды
+Ordo Chiroptera
+Отряд Рукокрылые
+</td>
+</tr>
+<tr>
+<td>175</td>
+<td>Иконников жарқанаты</td>
+<td>Myotis ikonnikovi</td>
+<td>Ночница Иконникова</td>
+</tr>
+<tr>
+<td>176</td>
+<td>Азия жалпаққұлақты жарқанаты</td>
+<td>Barbastella leucomelas</td>
+<td>Азиатская широкоушка</td>
+</tr>
+<tr>
+<td>177</td>
+<td>Бобринский жарқанаты</td>
+<td>Eptesicus bobrinskii</td>
+<td>Кожанок Бобринского</td>
+</tr>
+<tr>
+<td>178</td>
+<td>Ақбауыр жарқанат</td>
+<td>Otonycteris hemprichii</td>
+<td>Белобрюхий стрелоух</td>
+</tr>
+<tr>
+<td>179</td>
+<td>Бүрмеерiндi кеңқұлақ жарқанат</td>
+<td>Tadarida teniotis</td>
+<td>Широкоухий складчатогуб</td>
+</tr>
+<tr>
+<td colspan="4">
+Жыртқыштар отряды
+Ordo Carnivora
+Отряд Хищные
+</td>
+</tr>
+<tr>
+<td>180</td>
+<td>Қызыл қасқыр</td>
+<td>Cuon alpinus</td>
+<td>Красный волк</td>
+</tr>
+<tr>
+<td>181</td>
+<td>Тянь-шань қоңыр аюы</td>
+<td>Ursus arctos isabellinus</td>
+<td>Тянь-Шаньский бурый медведь</td>
+</tr>
+<tr>
+<td>182</td>
+<td>Тас сусары</td>
+<td>Martes foina</td>
+<td>Каменная куница</td>
+</tr>
+<tr>
+<td>183</td>
+<td>Орман сусары</td>
+<td>Martes martes</td>
+<td>Лесная куница</td>
+</tr>
+<tr>
+<td>184</td>
+<td>Еуропа күзенi</td>
+<td>Mustela lutreola</td>
+<td>Европейская норка</td>
+</tr>
+<tr>
+<td>185</td>
+<td>Шұбар күзен</td>
+<td>Vormela peregusna</td>
+<td>Перевязка</td>
+</tr>
+<tr>
+<td>186</td>
+<td>Итаю</td>
+<td>Mellivora capensis</td>
+<td>Медоед</td>
+</tr>
+<tr>
+<td>187</td>
+<td>Ортаазиялық өзен кәмшаты</td>
+<td>Lutra lutra seistanica</td>
+<td>Среднеазиатская речная выдра</td>
+</tr>
+<tr>
+<td>188</td>
+<td>Қабылан</td>
+<td>Acinonyx jubatus</td>
+<td>Гепард</td>
+</tr>
+<tr>
+<td>189</td>
+<td>Жолбарыс</td>
+<td>Panthera tigris</td>
+<td>Тигр</td>
+</tr>
+<tr>
+<td>190</td>
+<td>Парсы алабарысы</td>
+<td>Panthera pardus saxicolor</td>
+<td>Переднеазиатский леопард</td>
+</tr>
+<tr>
+<td>191</td>
+<td>Барыс</td>
+<td>Panthera uncia</td>
+<td>Снежный барс</td>
+</tr>
+<tr>
+<td>192</td>
+<td>Шағыл мысығы</td>
+<td>Felis margarita</td>
+<td>Барханный кот</td>
+</tr>
+<tr>
+<td>193</td>
+<td>Қамыс мысығы</td>
+<td>Felis chaus</td>
+<td>Камышовый кот</td>
+</tr>
+<tr>
+<td>194</td>
+<td>Сабаншы</td>
+<td>Otocolobus manul</td>
+<td>Манул</td>
+</tr>
+<tr>
+<td>195</td>
+<td>Қарақал</td>
+<td>Caracal caracal</td>
+<td>Каракал</td>
+</tr>
+<tr>
+<td>196</td>
+<td>Түркiстан сiлеусiнi</td>
+<td>Lynx lynx isabellinus</td>
+<td>Туркестанская рысь</td>
+</tr>
+<tr>
+<td>197</td>
+<td>Каспий итбалығы</td>
+<td>Pusa caspica</td>
+<td>Каспийский тюлень</td>
+</tr>
+<tr>
+<td colspan="4">
+Тақтұяқтылар отряды
+Ordo Perissodactyla
+Отряд Непарнокопытные
+</td>
+</tr>
+<tr>
+<td>198</td>
+<td>Керқұлан</td>
+<td>Equus ferus przewalskii</td>
+<td>Лошадь Пржевальского</td>
+</tr>
+<tr>
+<td>199</td>
+<td>Түрiкмен құланы</td>
+<td>Equus hemionus kulan</td>
+<td>Туркменский кулан</td>
+</tr>
+<tr>
+<td colspan="4">
+Жұптұяқтылар отряды
+Ordo Artiodactyla
+Отряд Парнокопытные
+</td>
+</tr>
+<tr>
+<td>200</td>
+<td>Тоғай кермаралы</td>
+<td>Cervus hanglu bactrianus</td>
+<td>Тугайный олень</td>
+</tr>
+<tr>
+<td>201</td>
+<td>Қарақұйрық</td>
+<td>Gazella subgutturosa</td>
+<td>Джейран</td>
+</tr>
+<tr>
+<td>202</td>
+<td>Ycтipт арқары</td>
+<td>Ovis vignei arkal</td>
+<td>Устюртский горный баран</td>
+</tr>
+<tr>
+<td>203</td>
+<td>Алтай арқары</td>
+<td>Ovis ammon ammon</td>
+<td>Алтайский горный баран</td>
+</tr>
+<tr>
+<td>204</td>
+<td>Қызылқұм арқары</td>
+<td>Ovis ammon severtzovi</td>
+<td>Кызылкумский горный баран</td>
+</tr>
+<tr>
+<td>205</td>
+<td>Қазақстан арқары</td>
+<td>Ovis ammon collium</td>
+<td>Казахстанский горный баран</td>
+</tr>
+<tr>
+<td>206</td>
+<td>Тянь-шань арқары</td>
+<td>Ovis ammon karelini</td>
+<td>Тянь-Шаньский горный баран</td>
+</tr>
+<tr>
+<td>207</td>
+<td>Қаратау арқары</td>
+<td>Ovis ammon nigrimontana</td>
+<td>Каратауский горный баран</td>
+</tr>
+<tr>
+<td colspan="4">
+Кеміргіштер отряды
+Ordo Rodentia
+Отряд Грызуны
+</td>
+</tr>
+<tr>
+<td>208</td>
+<td>Көк суыр</td>
+<td>Marmota menzbieri</td>
+<td>Сурок Мензбира</td>
+</tr>
+<tr>
+<td>209</td>
+<td>Үндi жайрасы</td>
+<td>Hystrix indica</td>
+<td>Индийский дикобраз</td>
+</tr>
+<tr>
+<td>210</td>
+<td>Жалман</td>
+<td>Selevinia betpakdalensis</td>
+<td>Селевиния</td>
+</tr>
+<tr>
+<td>211</td>
+<td>Бессаусақты ергежейлi қосаяқ</td>
+<td>Cardiocranius paradoxus</td>
+<td>Пятипалый карликовый тушканчик</td>
+</tr>
+<tr>
+<td>212</td>
+<td>Гептнер ергежейлi қосаяғы</td>
+<td>Salpingotus heptneri</td>
+<td>Карликовый тушканчик Гептнера</td>
+</tr>
+<tr>
+<td>213</td>
+<td>Боз ергежейлi қосаяқ</td>
+<td>Salpingotus pallidus</td>
+<td>Бледный карликовый тушканчик</td>
+</tr>
+<tr>
+<td>214</td>
+<td>Майқұйрық ергежейлi қосаяқ</td>
+<td>Salpingotus crasicauda</td>
+<td>Жирнохвостый карликовый тушканчик</td>
+</tr>
+<tr>
+<td>215</td>
+<td>Жайық көртышқаны</td>
+<td>Spalax uralensis</td>
+<td>Уральский слепыш</td>
+</tr>
+<tr>
+<td>216</td>
+<td>Роборовский атжалманы</td>
+<td>Phodopus roborovskii</td>
+<td>Хомячок Роборовского</td>
+</tr>
+<tr>
+<td>217</td>
+<td>Сары алақоржын</td>
+<td>Eolagurus luteus</td>
+<td>Желтая пеструшка</td>
+</tr>
 </table>
+
+________________________
