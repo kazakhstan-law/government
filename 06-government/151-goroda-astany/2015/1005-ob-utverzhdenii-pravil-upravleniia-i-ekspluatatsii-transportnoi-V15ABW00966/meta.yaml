@@ -24,3 +24,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/95421/kaz/05.10.2015
   rus: https://zan.gov.kz/client/#!/doc/95421/rus/05.10.2015
+repealed_on: 2026-10-02
+repealed_by:
+  code: '230114'
+  key: G26ABW5033A-230114
+  requisite: Постановление акимата города Астаны от 14 сентября 2026 года № 503-3171
+  title:
+    rus: Об утверждении Правил управления и эксплуатации транспортной инфраструктуры столицы
+    kaz: Елорданың көлік инфрақұрылымын басқару және пайдалану қағидаларын бекіту туралы
+  link: https://zan.gov.kz/client/#!/doc/230114/rus
