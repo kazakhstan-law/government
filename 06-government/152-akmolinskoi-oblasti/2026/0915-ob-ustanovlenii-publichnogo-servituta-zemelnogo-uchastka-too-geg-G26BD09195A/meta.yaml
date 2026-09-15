@@ -1,0 +1,25 @@
+key: G26BD09195A
+akn: /akn/kz/act/2026-09-15/G26BD09195A
+act_code: '234978'
+requisite: Постановление акимата Аршалынского района Акмолинской области от 15 сентября 2026 года № А-09/195
+title:
+  rus: Об установлении публичного сервитута земельного участка ТОО «GEGreenEnergy»
+  kaz: «GE Green Energy» ЖШС жер учаскесіне ашық сервитут белгілеу туралы
+form: ПОСТ
+type_codes:
+- ПОСТ
+approved_on: 2026-09-15
+in_force_from: 2026-09-15
+approved_by:
+- '152005000001'
+versions:
+- date: 2026-09-15
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-09-15
+  rus: 2026-09-15
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/234978/kaz/15.09.2026
+  rus: https://zan.gov.kz/client/#!/doc/234978/rus/15.09.2026
