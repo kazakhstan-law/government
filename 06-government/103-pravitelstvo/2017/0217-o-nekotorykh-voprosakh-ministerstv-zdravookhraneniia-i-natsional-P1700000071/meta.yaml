@@ -600,17 +600,25 @@ versions:
   cause:
     code: '227638'
     key: P2600000604
+- date: 2026-10-07
+  portal_date: 2026-10-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '230720'
+    key: P2600000864
 version_date:
-  kaz: 2026-09-01
-  rus: 2026-09-01
+  kaz: 2026-10-01
+  rus: 2026-10-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/109803/kaz/01.09.2026
-  rus: https://zan.gov.kz/client/#!/doc/109803/rus/01.09.2026
+  kaz: https://zan.gov.kz/client/#!/doc/109803/kaz/01.10.2026
+  rus: https://zan.gov.kz/client/#!/doc/109803/rus/01.10.2026
 caused_by:
-  code: '227638'
-  key: P2600000604
-  requisite: Постановление Правительства Республики Казахстан от 10 июля 2026 года № 604
+  code: '230720'
+  key: P2600000864
+  requisite: Постановление Правительства Республики Казахстан от 1 октября 2026 года № 864
   title:
-    rus: О некоторых вопросах государственного управления
-    kaz: Мемлекеттік басқарудың кейбір мәселелері туралы
-  link: https://zan.gov.kz/client/#!/doc/227638/rus
+    rus: О внесении изменений в некоторые решения Правительства Республики Казахстан
+    kaz: Қазақстан Республикасы Үкіметінің кейбір шешімдеріне өзгерістер енгізу туралы
+  link: https://zan.gov.kz/client/#!/doc/230720/rus
