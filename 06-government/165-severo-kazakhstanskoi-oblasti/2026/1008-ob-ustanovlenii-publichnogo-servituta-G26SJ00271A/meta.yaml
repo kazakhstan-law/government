@@ -1,0 +1,25 @@
+key: G26SJ00271A
+akn: /akn/kz/act/2026-10-08/G26SJ00271A
+act_code: '232810'
+requisite: Постановление акимата Мамлютского района Северо-Казахстанской области от 8 октября 2026 года № 271
+title:
+  rus: Об установлении публичного сервитута
+  kaz: Қауымдық сервитут белгілеу туралы
+form: ПОСТ
+type_codes:
+- ПОСТ
+approved_on: 2026-10-08
+in_force_from: 2026-12-18
+approved_by:
+- '165009000001'
+versions:
+- date: 2026-10-08
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-10-08
+  rus: 2026-10-08
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/232810/kaz/08.10.2026
+  rus: https://zan.gov.kz/client/#!/doc/232810/rus/08.10.2026
