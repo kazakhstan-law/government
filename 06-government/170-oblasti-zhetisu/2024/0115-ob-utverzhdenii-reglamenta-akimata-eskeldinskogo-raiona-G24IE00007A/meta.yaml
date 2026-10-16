@@ -23,3 +23,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/192741/kaz/15.01.2024
   rus: https://zan.gov.kz/client/#!/doc/192741/rus/15.01.2024
+repealed_on: 2026-12-05
+repealed_by:
+  code: '232552'
+  key: G26IE00220A
+  requisite: Постановление акимата Ескельдинского района области Жетісу от 16 октября 2026 года № 220
+  title:
+    rus: Об утверждении регламента акимата Ескельдинского района
+    kaz: Ескелді ауданы әкімдігінің регламентін бекіту туралы
+  link: https://zan.gov.kz/client/#!/doc/232552/rus
