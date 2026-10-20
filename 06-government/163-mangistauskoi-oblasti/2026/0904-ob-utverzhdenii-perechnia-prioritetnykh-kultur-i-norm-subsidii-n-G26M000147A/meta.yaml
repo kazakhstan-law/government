@@ -23,3 +23,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/230002/kaz/04.09.2026
   rus: https://zan.gov.kz/client/#!/doc/230002/rus/04.09.2026
+repealed_on: 2026-10-30
+repealed_by:
+  code: '232019'
+  key: G26M000180A
+  requisite: Постановление акимата Мангистауской области от 20 октября 2026 года № 180
+  title:
+    rus: О признании утратившим силу постановления акимата Мангистауской области
+    kaz: Маңғыстау облысы әкімдігі қаулысының күші жойылды деп тану туралы
+  link: https://zan.gov.kz/client/#!/doc/232019/rus
