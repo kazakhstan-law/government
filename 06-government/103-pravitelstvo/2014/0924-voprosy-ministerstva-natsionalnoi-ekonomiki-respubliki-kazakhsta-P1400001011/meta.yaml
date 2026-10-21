@@ -750,12 +750,19 @@ versions:
   cause:
     code: '230566'
     key: P2600000859
+- date: 2026-10-21
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '230566'
+    key: P2600000859
 version_date:
-  kaz: 2026-09-29
-  rus: 2026-09-29
+  kaz: 2026-10-21
+  rus: 2026-10-21
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/83353/kaz/29.09.2026
-  rus: https://zan.gov.kz/client/#!/doc/83353/rus/29.09.2026
+  kaz: https://zan.gov.kz/client/#!/doc/83353/kaz/21.10.2026
+  rus: https://zan.gov.kz/client/#!/doc/83353/rus/21.10.2026
 caused_by:
   code: '230566'
   key: P2600000859
