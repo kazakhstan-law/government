@@ -24,3 +24,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/106315/kaz/15.08.2016
   rus: https://zan.gov.kz/client/#!/doc/106315/rus/15.08.2016
+repealed_on: 2026-11-09
+repealed_by:
+  code: '232250'
+  key: G26BC11248A
+  requisite: Постановление акимата Аккольского района Акмолинской области от 3 ноября 2026 года № А-11/248
+  title:
+    rus: Об определении перечня приоритетных направлений расходов районного бюджета
+    kaz: Аудандық бюджет шығыстарының басым бағыттарының тізбесін айқындау туралы
+  link: https://zan.gov.kz/client/#!/doc/232250/rus
