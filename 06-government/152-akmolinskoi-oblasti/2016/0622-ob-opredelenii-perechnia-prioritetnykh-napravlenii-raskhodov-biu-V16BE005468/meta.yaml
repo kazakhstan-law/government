@@ -24,3 +24,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/105258/kaz/22.06.2016
   rus: https://zan.gov.kz/client/#!/doc/105258/rus/22.06.2016
+repealed_on: 2026-12-24
+repealed_by:
+  code: '234114'
+  key: G26BE11205A
+  requisite: Постановление акимата Атбасарского района Акмолинской области от 6 ноября 2026 года № а-11/205
+  title:
+    rus: Об определении перечня приоритетных направлений расходов бюджета района
+    kaz: Аудан бюджеті шығыстарының басым бағыттарының тізбесін анықтау туралы
+  link: https://zan.gov.kz/client/#!/doc/234114/rus
