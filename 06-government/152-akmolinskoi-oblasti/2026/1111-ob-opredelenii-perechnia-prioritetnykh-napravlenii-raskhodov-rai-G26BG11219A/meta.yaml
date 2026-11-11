@@ -1,0 +1,26 @@
+key: G26BG11219A
+akn: /akn/kz/act/2026-11-11/G26BG11219A
+act_code: '233036'
+requisite: Постановление акимата Буландынского района Акмолинской области от 11 ноября 2026 года № А-11/219
+title:
+  rus: Об определении перечня приоритетных направлений расходов районного бюджета
+  kaz: Аудандық бюджет шығыстарының басым бағыттарының тізбесін анықтау туралы
+form: ПОСТ
+type_codes:
+- ПОСТ
+- ПРЧ
+approved_on: 2026-11-11
+in_force_from: 2026-11-11
+approved_by:
+- '152008000001'
+versions:
+- date: 2026-11-11
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-11-11
+  rus: 2026-11-11
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/233036/kaz/11.11.2026
+  rus: https://zan.gov.kz/client/#!/doc/233036/rus/11.11.2026
