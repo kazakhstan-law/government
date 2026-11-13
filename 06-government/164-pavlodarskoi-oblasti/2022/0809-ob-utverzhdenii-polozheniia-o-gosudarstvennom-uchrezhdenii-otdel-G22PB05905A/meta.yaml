@@ -18,9 +18,17 @@ versions:
   languages:
   - kaz
   - rus
+- date: 2026-11-13
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '232718'
 version_date:
-  kaz: 2022-08-09
-  rus: 2022-08-09
+  kaz: 2026-11-13
+  rus: 2026-11-13
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/171983/kaz/09.08.2022
-  rus: https://zan.gov.kz/client/#!/doc/171983/rus/09.08.2022
+  kaz: https://zan.gov.kz/client/#!/doc/171983/kaz/13.11.2026
+  rus: https://zan.gov.kz/client/#!/doc/171983/rus/13.11.2026
+caused_by:
+  code: '232718'
