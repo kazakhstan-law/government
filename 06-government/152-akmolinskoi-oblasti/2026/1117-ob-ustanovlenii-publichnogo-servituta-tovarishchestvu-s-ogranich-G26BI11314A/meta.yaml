@@ -1,0 +1,25 @@
+key: G26BI11314A
+akn: /akn/kz/act/2026-11-17/G26BI11314A
+act_code: '233725'
+requisite: Постановление акимата Ерейментауского района Акмолинской области от 17 ноября 2026 года № а-11/314
+title:
+  rus: Об установлении публичного сервитута товариществу с ограниченной ответственностью «QazReagent»
+  kaz: «QazReagent» жауапкершілігі шектеулі серіктестігіне жария сервитут белгілеу туралы
+form: ПОСТ
+type_codes:
+- ПОСТ
+approved_on: 2026-11-17
+in_force_from: 2027-01-02
+approved_by:
+- '152011000001'
+versions:
+- date: 2026-11-17
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-11-17
+  rus: 2026-11-17
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/233725/kaz/17.11.2026
+  rus: https://zan.gov.kz/client/#!/doc/233725/rus/17.11.2026
