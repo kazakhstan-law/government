@@ -1,0 +1,25 @@
+key: G26NF00154A
+akn: /akn/kz/act/2026-11-23/G26NF00154A
+act_code: '232568'
+requisite: Постановление акимата Амангельдинского района Костанайской области от 23 ноября 2026 года № 154
+title:
+  rus: Об установлении публичного сервитута товариществу с ограниченной ответственностью «Steel Corp»
+  kaz: «Steel Corp» жауапкершілігі шектеулі серіктестігіне қауымдық сервитут белгілеу туралы
+form: ПОСТ
+type_codes:
+- ПОСТ
+approved_on: 2026-11-23
+in_force_from: 2026-12-05
+approved_by:
+- '162004000001'
+versions:
+- date: 2026-11-23
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-11-23
+  rus: 2026-11-23
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/232568/kaz/23.11.2026
+  rus: https://zan.gov.kz/client/#!/doc/232568/rus/23.11.2026
