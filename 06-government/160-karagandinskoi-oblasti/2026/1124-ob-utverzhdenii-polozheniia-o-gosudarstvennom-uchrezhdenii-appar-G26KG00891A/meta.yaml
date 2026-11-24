@@ -1,0 +1,25 @@
+key: G26KG00891A
+akn: /akn/kz/act/2026-11-24/G26KG00891A
+act_code: '232784'
+requisite: Постановление акимата города Сарани Карагандинской области от 24 ноября 2026 года № 89/1
+title:
+  rus: Об утверждении Положения о государственном учреждении «Аппарат акима города Сарани»
+  kaz: «Саран қаласы әкімінің аппараты» мемлекеттік мекемесі туралы ережені бекіту туралы
+form: ПОСТ
+type_codes:
+- ПОСТ
+approved_on: 2026-11-24
+in_force_from: 2026-11-24
+approved_by:
+- '160003000001'
+versions:
+- date: 2026-11-24
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-11-24
+  rus: 2026-11-24
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/232784/kaz/24.11.2026
+  rus: https://zan.gov.kz/client/#!/doc/232784/rus/24.11.2026
