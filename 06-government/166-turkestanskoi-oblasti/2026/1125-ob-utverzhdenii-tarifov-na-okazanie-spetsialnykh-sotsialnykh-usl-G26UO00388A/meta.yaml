@@ -1,0 +1,25 @@
+key: G26UO00388A
+akn: /akn/kz/act/2026-11-25/G26UO00388A
+act_code: '232666'
+requisite: Постановление акимата Шардаринского района Туркестанской области от 25 ноября 2026 года № 388
+title:
+  rus: Об утверждении тарифов на оказание специальных социальных услуг на 2027 год
+  kaz: 2027 жылға арналған арнаулы әлеуметтік қызметтер көрсету тарифтерін бекіту туралы
+form: ПОСТ
+type_codes:
+- ПОСТ
+approved_on: 2026-11-25
+in_force_from: 2026-12-11
+approved_by:
+- '166013000001'
+versions:
+- date: 2026-11-25
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-11-25
+  rus: 2026-11-25
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/232666/kaz/25.11.2026
+  rus: https://zan.gov.kz/client/#!/doc/232666/rus/25.11.2026
