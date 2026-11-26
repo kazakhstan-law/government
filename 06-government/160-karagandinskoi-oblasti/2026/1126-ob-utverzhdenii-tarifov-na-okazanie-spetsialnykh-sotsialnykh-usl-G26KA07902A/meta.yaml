@@ -1,0 +1,25 @@
+key: G26KA07902A
+akn: /akn/kz/act/2026-11-26/G26KA07902A
+act_code: '232681'
+requisite: Постановление акимата города Караганды от 26 ноября 2026 года № 79/02
+title:
+  rus: Об утверждении тарифов на оказание специальных социальных услуг на 2027 год
+  kaz: 2027 жылға арнаулы әлеуметтік қызметтер көрсетуге арналған тарифтерді бекіту туралы
+form: ПОСТ
+type_codes:
+- ПОСТ
+approved_on: 2026-11-26
+in_force_from: 2026-12-12
+approved_by:
+- '160002000001'
+versions:
+- date: 2026-11-26
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-11-26
+  rus: 2026-11-26
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/232681/kaz/26.11.2026
+  rus: https://zan.gov.kz/client/#!/doc/232681/rus/26.11.2026
