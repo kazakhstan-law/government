@@ -1,0 +1,25 @@
+key: G26UG00660A
+akn: /akn/kz/act/2026-11-27/G26UG00660A
+act_code: '233085'
+requisite: Постановление акимата Мактааральского района Туркестанской области от 27 ноября 2026 года № 660
+title:
+  rus: Об утверждении тарифов на специальные социальные услуги на 2027 год
+  kaz: 2027 жылға арналған арнаулы әлеуметтік қызметтердің тарифтерін бекіту туралы
+form: ПОСТ
+type_codes:
+- ПОСТ
+approved_on: 2026-11-27
+in_force_from: 2026-12-11
+approved_by:
+- '166005000001'
+versions:
+- date: 2026-11-27
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-11-27
+  rus: 2026-11-27
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/233085/kaz/27.11.2026
+  rus: https://zan.gov.kz/client/#!/doc/233085/rus/27.11.2026
