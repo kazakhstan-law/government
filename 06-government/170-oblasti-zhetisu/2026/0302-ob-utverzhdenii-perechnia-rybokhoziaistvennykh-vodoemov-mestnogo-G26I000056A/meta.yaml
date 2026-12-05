@@ -17,9 +17,25 @@ versions:
   languages:
   - kaz
   - rus
+- date: 2026-12-05
+  portal_date: 2026-11-13
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '232550'
+    key: G26I000302A
 version_date:
-  kaz: 2026-03-02
-  rus: 2026-03-02
+  kaz: 2026-11-13
+  rus: 2026-11-13
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/222841/kaz/02.03.2026
-  rus: https://zan.gov.kz/client/#!/doc/222841/rus/02.03.2026
+  kaz: https://zan.gov.kz/client/#!/doc/222841/kaz/13.11.2026
+  rus: https://zan.gov.kz/client/#!/doc/222841/rus/13.11.2026
+caused_by:
+  code: '232550'
+  key: G26I000302A
+  requisite: Постановление акимата области Жетісу от 13 ноября 2026 года № 302
+  title:
+    rus: О внесении изменения в постановление акимата области Жетісу от 02 марта 2026 года № 56 «Об утверждении перечня рыбохозяйственных водоемов местного значения»
+    kaz: «Жергілікті маңызы бар балық шаруашылығы су айдындарының тізбесін бекіту туралы» Жетісу облысы әкімдігінің 2026 жылғы 02 наурыздағы № 56 қаулысына өзгеріс енгізу туралы
+  link: https://zan.gov.kz/client/#!/doc/232550/rus
