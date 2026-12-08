@@ -52,17 +52,24 @@ versions:
   cause:
     code: '229254'
     key: G26P029333M
+- date: 2026-12-08
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '233333'
+    key: G26P000062M
 version_date:
-  kaz: 2026-08-21
-  rus: 2026-08-21
+  kaz: 2026-12-08
+  rus: 2026-12-08
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/218626/kaz/21.08.2026
-  rus: https://zan.gov.kz/client/#!/doc/218626/rus/21.08.2026
+  kaz: https://zan.gov.kz/client/#!/doc/218626/kaz/08.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/218626/rus/08.12.2026
 caused_by:
-  code: '229254'
-  key: G26P029333M
-  requisite: Решение Павлодарского областного маслихата от 21 августа 2026 года № 293/33
+  code: '233333'
+  key: G26P000062M
+  requisite: Решение Павлодарского областного маслихата от 8 декабря 2026 года № 6/2
   title:
     rus: О внесении изменений в решение Павлодарского областного маслихата от 8 декабря 2025 года № 229/26 «Об областном бюджете на 2026-2028 годы»
     kaz: Павлодар облыстық мәслихатының 2025 жылғы 8 желтоқсандағы «2026-2028 жылдарға арналған облыстық бюджет туралы» № 229/26 шешіміне өзгерістер енгізу туралы
-  link: https://zan.gov.kz/client/#!/doc/229254/rus
+  link: https://zan.gov.kz/client/#!/doc/233333/rus
