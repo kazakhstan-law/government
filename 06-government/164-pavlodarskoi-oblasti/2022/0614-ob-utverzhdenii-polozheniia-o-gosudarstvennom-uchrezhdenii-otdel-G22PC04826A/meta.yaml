@@ -18,9 +18,25 @@ versions:
   languages:
   - kaz
   - rus
+- date: 2026-12-14
+  portal_date: 2026-11-30
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '232687'
+    key: G26PC91511A
 version_date:
-  kaz: 2022-06-14
-  rus: 2022-06-14
+  kaz: 2026-11-30
+  rus: 2026-11-30
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/169652/kaz/14.06.2022
-  rus: https://zan.gov.kz/client/#!/doc/169652/rus/14.06.2022
+  kaz: https://zan.gov.kz/client/#!/doc/169652/kaz/30.11.2026
+  rus: https://zan.gov.kz/client/#!/doc/169652/rus/30.11.2026
+caused_by:
+  code: '232687'
+  key: G26PC91511A
+  requisite: Постановление акимата города Экибастуза Павлодарской области от 30 ноября 2026 года № 915/11
+  title:
+    rus: О внесении дополнения в Положение о государственном учреждении «Отдел сельского хозяйства акимата города Экибастуза»
+    kaz: «Екібастұз қаласы әкімдігінің ауыл шаруашылығы бөлімі» мемлекеттік мекемесі туралы Ережеге толықтыру енгізу туралы
+  link: https://zan.gov.kz/client/#!/doc/232687/rus
