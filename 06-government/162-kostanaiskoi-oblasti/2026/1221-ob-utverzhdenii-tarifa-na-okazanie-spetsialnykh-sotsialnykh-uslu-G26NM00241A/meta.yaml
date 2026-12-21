@@ -1,0 +1,25 @@
+key: G26NM00241A
+akn: /akn/kz/act/2026-12-21/G26NM00241A
+act_code: '234215'
+requisite: Постановление акимата Карасуского района Костанайской области от 21 декабря 2026 года № 241
+title:
+  rus: Об утверждении тарифа на оказание специальных социальных услуг на 2027 год
+  kaz: 2027 жылға арналған арнаулы әлеуметтік көрсетілетін қызметтер тарифін бекіту туралы
+form: ПОСТ
+type_codes:
+- ПОСТ
+approved_on: 2026-12-21
+in_force_from: 2027-01-01
+approved_by:
+- '162011000001'
+versions:
+- date: 2026-12-21
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-12-21
+  rus: 2026-12-21
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/234215/kaz/21.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/234215/rus/21.12.2026
