@@ -1,0 +1,25 @@
+key: G26BC12285A
+akn: /akn/kz/act/2026-12-23/G26BC12285A
+act_code: '234250'
+requisite: Постановление акимата Аккольского района Акмолинской области от 23 декабря 2026 года № А-12/285
+title:
+  rus: Об установлении публичного сервитута
+  kaz: Қауымдық сервитутты белгілеу туралы
+form: ПОСТ
+type_codes:
+- ПОСТ
+approved_on: 2026-12-23
+in_force_from: 2027-01-04
+approved_by:
+- '152004000001'
+versions:
+- date: 2026-12-23
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-12-23
+  rus: 2026-12-23
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/234250/kaz/23.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/234250/rus/23.12.2026
